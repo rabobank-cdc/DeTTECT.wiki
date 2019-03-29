@@ -1,0 +1,24 @@
+In this YAML file you can administrate information you have on threat actor groups.
+
+Sample file: groups.yaml
+
+Current version: version 1.0
+
+**File content:**
+
+| Name      | Type                    | Required | Description                                                                                                                                                                                                              |
+|:----------|:------------------------|:---------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| version   | string                  | yes      | Version of this group administration file. Current version is 1.0.                                                                                                                                                       |
+| file_type | string                  | yes      | Used to indicate what type of YAML file it is. Possible values: data-source-administration, technique-administration and group-administration. For data source administration the value should be: group-administration. |
+| groups    | list with group objects | yes      | Contains all the information on threat actor groups. See the description of the group object below.                                                                                                                      |
+
+
+**Group object:**
+
+| Name         | Type                    | Required | Description                                                                                                         |
+|:-------------|:------------------------|:---------|:--------------------------------------------------------------------------------------------------------------------|
+| group_name   | string                  | yes      | The name of the threat actor.                                                                                       |
+| campaign     | string                  | no       | The name of a possible specific threat actor campaign.                                                              |
+| technique_id | list of techniques IDs  | yes      | Techniques used by this threat actor (within this campaign).                                                        |
+| software_id  | list of software IDs    | no       | Software used by this threat actor (within this campaign).                                                          |
+| enabled      | boolean (True or False) | true     | Enable or disable the group. Having it disabled will cause it from not being loaded by the Blue ATT&CK Python tool. |
