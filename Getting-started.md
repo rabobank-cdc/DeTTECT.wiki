@@ -99,7 +99,7 @@ Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator)
 python blue_attack.py d -ft sample-data/techniques-administration-endpoints.yaml -l
 ```
 
-__Threat actor group heatmap__
+__Threat actor group heat map__
 
 Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on threat actor groups in ATT&CK. Please note that like all data there is bias. As very well explained by MITRE: [Building an ATT&CK Sightings Ecosystem](https://medium.com/mitre-attack/building-an-attack-sightings-ecosystem-b43d52cac151).
 
