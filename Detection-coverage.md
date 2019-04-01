@@ -7,7 +7,7 @@ It is very important for blue teams to have a good understanding on where they h
 - Where the detection resides.
 - A possible comment.
 
-To generate a layer file for the ATT&CK Navigator based on the technique  administration file you can run the following command:
+To generate a layer file for the [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) based on the technique  administration file you can run the following command:
 ```
 python blue_attack.py d -ft sample-data/techniques-administration-endpoints.yaml -l
 ```

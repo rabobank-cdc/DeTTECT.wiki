@@ -4,16 +4,19 @@ The group functionality of Blue ATT&CK can be used for multiple purposes:
 - Create your heat maps based on intelligence you get from your own intelligence team or based on techniques that have been performed in red team exercises.
 - Compare techniques used by threat actors with your level of visibility or detection to uncover possible improvements.
 
+Read the help for `group` on all available functionality. Such as on how to compare threat actor groups: `python blue_attack.py g -h`
+
+\
 The following information on threat actors can be recorded in [YAML group administration files](YAML-administration-groups).
 
 - The name of the threat actor.
 - A possible threat actor campaign name.
 - Techniques used by this threat actor.
 - Software used by this threat actor.
-- A flag to indicate if the group must be enabled when used in Blue ATT&CK.
+- A flag to indicate if the group must be enabled when the YAML file is loaded by Blue ATT&CK.
 
 \
-The generated layer file below contains a heat map based on all threat actor data within ATT&CK. The darker the color in the heat map, the more often the technique is being used among groups.
+The generated layer file below contains a heat map based on all threat actor data within ATT&CK. The darker the colour in the heat map, the more often the technique is being used among groups.
 
 ```
 python blue_attack.py g

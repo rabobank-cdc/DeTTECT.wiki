@@ -1,6 +1,6 @@
 In this YAML file you can administrate information you have on threat actor groups.
 
-Sample file: groups.yaml
+Sample file: [groups.yaml](https://github.com/rabobank-cdc/Blue-ATTACK/blob/master/sample-data/groups.yaml)
 
 Current version: version 1.0
 

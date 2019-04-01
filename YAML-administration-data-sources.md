@@ -1,6 +1,6 @@
-In this YAML file you can administrate your available data sources and score its quality. For more information on data quality can be found [here](Data-quality).
+In this YAML file you can administrate your available data sources and score its quality. More information on data quality can be found [here](Data-quality).
 
-Sample file: data-sources-endpoints.yaml
+Sample file: [data-sources-endpoints.yaml](https://github.com/rabobank-cdc/Blue-ATTACK/blob/master/sample-data/data-sources-endpoints.yaml)
 
 Current version: version 1.0
 
@@ -10,7 +10,7 @@ Current version: version 1.0
 |---|---|---|---|
 |version|string|yes|Version of this data source administration file. Current version is 1.0.|
 |file_type|string|yes|Used to indicate what type of YAML file it is. Possible values: data-source-administration, technique-administration and group-administration. For data source administration the value should be: data-source-administration.|
-|name|string|yes|Describes for what type of assets you are describing the data sources for. E.g. "endpoints". It is just a name which will be used in different places in the output.|
+|name|string|yes|Describes for what type of assets you are describing the data sources for. E.g. "endpoints". It is just a name which will be used in different places of the output.|
 |platform|string|yes|Indicates the type of platform you are describing the data sources for. Possible values in the list are the MITRE ATT&CK platform values: Linux, macOS, Windows or all.|
 |data_sources|list with data source objects|yes|Contains all the data sources available. See the description of the data source object below.|
 
@@ -27,6 +27,8 @@ Current version: version 1.0
 |data_quality|data quality object|yes|The scores on the five different data quality dimensions. See the description of the data quality object below.|
 
 **Data quality object:**
+
+The five data quality dimensions are explained [here](Data-quality-scoring).
 
 |Name|Type|Required|Description|
 |---|---|---|---|

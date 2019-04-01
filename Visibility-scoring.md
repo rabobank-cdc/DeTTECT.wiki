@@ -1,4 +1,4 @@
-Blue ATT&CK describes 5 scores for visibility. A score may not always be a perfect fit. Use the score that fits the best. The scores are explained in the table below: [visibility score](visibility-scoring#Visibility-scores). These scoring tables are also including in the following Excel file: [scoring_table.xlsx](https://github.com/rabobank-cdc/Blue-ATTACK/raw/master/scoring_table.xlsx).
+Blue ATT&CK describes 5 scores for visibility. A score may not always be a perfect fit. Use the score that fits best. The scores are explained in the table below: [visibility score](visibility-scoring#Visibility-scores). This scoring table is also including in the following Excel file: [scoring_table.xlsx](https://github.com/rabobank-cdc/Blue-ATTACK/raw/master/scoring_table.xlsx).
 
 ## Visibility scores
 
