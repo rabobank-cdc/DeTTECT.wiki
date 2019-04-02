@@ -55,6 +55,15 @@ general comment we would like to make: use the tool in the way it works best for
 score what you know at time and what you want to communicate to others
 or want to verify/compare.
 
+__Score data quality__
+
+Start with scoring the quality of your data sources. This will later on be very useful in scoring visibility. More on scoring data quality can be found here: [Data sources](data-sources).
+
+You can generate an Excel sheet containing all your data sources, attributes, notes and data quality scores:
+```
+python blue_attack.py ds -f sample-data/data-sources-endpoints.yaml -e
+```
+
 __Map data sources__
 
 Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on data sources defined in
@@ -74,10 +83,10 @@ file based on your data sources administration:
 python blue_attack.py ds -f sample-data/data-sources-endpoints.yaml -y
 ```
 
-Within this YAML file, you can score visibility per technique based on expert
-knowledge (in this same YAML file you can also score detection). There
+Within this YAML file, you can score visibility per technique based on expert knowledge and the previously defined quality of your data sources (in this same YAML file you can also score detection). There
 are several reasons why manual scoring is required. For example:
 - You may have 1 data source available from the total 3 data sources mentioned within a particular ATT&CK technique. However, in some cases that single data source could not be sufficient for detection on that technique. And hence the visibility scoring based on number of data sources needs to be adjusted.
+- The quality of a particular data source is considered too low to be useful for visibility.
 - You do have a certain level of visibility on a technique. But, this is based on a data source currently not mentioned within MITRE ATT&CK for that particular technique.
 
 Visibility scores are rated from 0 to 4. The explanation on the scores can be found here: [visibility scoring](Visibility-scoring). Use the score that fits best.

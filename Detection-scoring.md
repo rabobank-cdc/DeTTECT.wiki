@@ -21,9 +21,9 @@ These scoring tables are also included in the following Excel file: [scoring_tab
 |Score|Score name|Degree of detection|Timing|Coverage of the technique|Opportunities to bypass detection|False Negatives|False Positives|
 |---|---|---|---|---|---|---|---|
 |-1|None|None|N/A|None|N/A|N/A|N/A|
-|0|Forensics / context|None|Possibly not realtime|None|N/A|N/A|N/A|
-|1|Basic|Signature based|Possibly not realtime|Small number of aspects of the technique|Bypassing (evasion/obfuscation) could be possible|High|Possibly high|
-|2|Fair|(Correlation) rule(s)|Possibly not realtime|More aspects of the technique compared to "1/Basic"|Bypassing (evasion/obfuscation) could be possible|Less high|May be present|
-|3|Good|More complex analytics|Realtime|Many known aspects of the technique|Bypassing (evasion/obfuscation) could be possible|Present|May be present but are easy to recognize and can possibly be filtered out.|
-|4|Very good|More complex analytics|Realtime|Almost all known aspects of the technique|Bypassing (evarion/obfuscation) is hard|Low|May be present but are easy to recognize and can possibly be filtered out.|
-|5|Excellent|More complex analytics|Realtime|All known aspects of the technique|Bypassing (evarion/obfuscation) is hard|Very low|May be present but are easy to recognize and can possibly be filtered out.|
+|0|Forensics / context|None|Possibly not real time|None|N/A|N/A|N/A|
+|1|Basic|Signature based|Possibly not real time|Small number of aspects of the technique|Bypassing (evasion/obfuscation) could be possible|High|Possibly high|
+|2|Fair|(Correlation) rule(s)|Possibly not real time|More aspects of the technique compared to "1/Basic"|Bypassing (evasion/obfuscation) could be possible|Less high|May be present|
+|3|Good|More complex analytics|Real time|Many known aspects of the technique|Bypassing (evasion/obfuscation) could be possible|Present|May be present but are easy to recognize and can possibly be filtered out.|
+|4|Very good|More complex analytics|Real time|Almost all known aspects of the technique|Bypassing (evasion/obfuscation) is hard|Low|May be present but are easy to recognize and can possibly be filtered out.|
+|5|Excellent|More complex analytics|Real time|All known aspects of the technique|Bypassing (evasion/obfuscation) is hard|Very low|May be present but are easy to recognize and can possibly be filtered out.|
