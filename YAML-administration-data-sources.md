@@ -1,6 +1,6 @@
 In this YAML file you can administrate your available data sources and score its quality. More information on data quality can be found [here](Data-quality).
 
-Sample file: [data-sources-endpoints.yaml](https://github.com/rabobank-cdc/Blue-ATTACK/blob/master/sample-data/data-sources-endpoints.yaml)
+Sample file: [data-sources-endpoints.yaml](https://github.com/rabobank-cdc/DeTTACT/blob/master/sample-data/data-sources-endpoints.yaml)
 
 Current version: version 1.0
 

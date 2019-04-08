@@ -6,7 +6,7 @@ A starting point to score your visibility could be to create a YAML techniques a
 
 To generate a layer file for the [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) based on the technique  administration file you can run the following command:
 ```
-python blue_attack.py v -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -l
+python dettact.py v -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -l
 ```
 
-<img src="images/example_visibility.png" alt="Blue ATT&CK - Visibility coverage">
+<img src="images/example_visibility.png" alt="DeTT&CT - Visibility coverage">

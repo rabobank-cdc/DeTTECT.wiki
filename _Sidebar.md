@@ -1,7 +1,7 @@
 **Overview**
 ---
 
-1. [Home](https://github.com/rabobank-cdc/Blue-ATTACK/wiki)
+1. [Home](https://github.com/rabobank-cdc/DeTTACT/wiki)
 2. [Introduction](Introduction)
 3. [Installation and requirements](Installation-and-requirements)
 4. [Getting started / How to](Getting-started)

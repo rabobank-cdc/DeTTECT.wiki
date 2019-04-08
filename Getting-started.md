@@ -2,12 +2,12 @@ The Python tool supports a command line mode and an interactive mode for easy us
 
 ## Command line
 
-Besides a few optional arguments, Blue ATT&CK has five modes which are described in the help text below. Please note that each mode has dedicated help function. For example, the help function for `group` can be shown using the following command `python blue_attack.py group -h`
+Besides a few optional arguments, DeTT&CT has five modes which are described in the help text below. Please note that each mode has dedicated help function. For example, the help function for `group` can be shown using the following command `python dettact.py group -h`
 
 ```
-usage: blue_attack.py [-h] [--version] [-i]  ...
+usage: dettact.py [-h] [--version] [-i]  ...
 
-Create MITRE ATT&CK layers for visibility, detection and groups.
+Detect Tactics, Techniques & Combat Threats
 
 optional arguments:
   -h, --help         show this help message and exit
@@ -33,9 +33,9 @@ MODE:
 When using the interactive mode, a menu will be shown that allows you to browse through all functionality interactively.
 
 ```
-          -= Blue ATT&CK =-
--- Mapping your blue team to ATT&CK --
-             version 1.0
+                  -= DeTT&CT =-
+-- Detect Tactics, Techniques & Combat Threats --
+                   version 1.0
 
 Select a mode:
 1. Data source mapping
@@ -61,7 +61,7 @@ Start with scoring the quality of your data sources. This will later on be very 
 
 You can generate an Excel sheet containing all your data sources, attributes, notes and data quality scores:
 ```
-python blue_attack.py ds -f sample-data/data-sources-endpoints.yaml -e
+python dettact.py ds -f sample-data/data-sources-endpoints.yaml -e
 ```
 
 __Map data sources__
@@ -73,14 +73,14 @@ This gives you a rough overview on your visibility coverage. Often, this
 is the first step in getting an overview on your actual visibility
 coverage.
 ```
-python blue_attack.py ds -f sample-data/data-sources-endpoints.yaml -l
+python dettact.py ds -f sample-data/data-sources-endpoints.yaml -l
 ```
 
 A next step can be to determine the exact visibility per technique. To
 help you with this, you can generate a techniques administration YAML
 file based on your data sources administration:
 ```
-python blue_attack.py ds -f sample-data/data-sources-endpoints.yaml -y
+python dettact.py ds -f sample-data/data-sources-endpoints.yaml -y
 ```
 
 Within this YAML file, you can score visibility per technique based on expert knowledge and the previously defined quality of your data sources (in this same YAML file you can also score detection). There
@@ -95,14 +95,14 @@ __Visibility coverage__
 
 Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on the technique administration in the [YAML file](YAML-administration-techniques). The visibility scores defined in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your visibility coverage:
 ```
-python blue_attack.py v -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -l
+python dettact.py v -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -l
 ```
 
 __Detection coverage__
 
 Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on the technique administration defined in the [YAML file](YAML-administration-techniques). The detection scores in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your detection coverage:
 ```
-python blue_attack.py d -ft sample-data/techniques-administration-endpoints.yaml -l
+python dettact.py d -ft sample-data/techniques-administration-endpoints.yaml -l
 ```
 
 __Threat actor group heat map__
@@ -111,34 +111,34 @@ Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator)
 
 The below generated layer file contains a heat map based on all threat actor data within ATT&CK. The darker the colour in the heat map, the more often the technique is being used among groups:
 ```
-python blue_attack.py g
+python dettact.py g
 ```
 
 It is also possible to create a heat map based on a subset of groups present in ATT&CK:
- - `python blue_attack.py g -g 'fin7, cobalt group'`
+ - `python dettact.py g -g 'fin7, cobalt group'`
 
 Or based on threat actor data you store in a [YAML group administration file](YAML-administration-groups):
- - `python blue_attack.py g -g sample-data/groups.yaml`
+ - `python dettact.py g -g sample-data/groups.yaml`
 
 \
-Read the help for `group` on all available functionality. Such as on how to compare threat actor groups: `python blue_attack.py g -h`
+Read the help for `group` on all available functionality. Such as on how to compare threat actor groups: `python dettact.py g -h`
 
 __Compare visibility and detection coverage__
 
 It is possible to compare your visibility and detection coverage in one [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file. This will give you insight in where you have visibility, detection and both.
 
 ```
-python blue_attack.py d -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -o
+python dettact.py d -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -o
 
 # or:
 
-python blue_attack.py v -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -o
+python dettact.py v -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -o
 ```
 
 __Compare group or red team exercise with detection/visibility coverage__
 
-A groups YAML file with either data on a red team exercise or a specific threat actor group can be compared with your detection or visibility. Blue ATT&CK can generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file in which the differences are visually shown with a legend explaining the colours.
+A groups YAML file with either data on a red team exercise or a specific threat actor group can be compared with your detection or visibility. DeTT&CT can generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file in which the differences are visually shown with a legend explaining the colours.
 
 ```
-python blue_attack.py g -g sample-data/groups.yaml -o sample-data/techniques-administration-endpoints.yaml -t detection
+python dettact.py g -g sample-data/groups.yaml -o sample-data/techniques-administration-endpoints.yaml -t detection
 ```

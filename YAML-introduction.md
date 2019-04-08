@@ -2,7 +2,7 @@
 Language" and it is a human readable data serialisation language. Its
 footprint is smaller than XML and it is more readable compared to JSON.
 
-Blue ATT&CK uses YAML files to administrate data sources, visibility,
+DeTT&CT uses YAML files to administrate data sources, visibility,
 techniques and groups. The following file types can be identified:
 
 - Data sources administration -

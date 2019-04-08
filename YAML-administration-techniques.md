@@ -1,6 +1,6 @@
-In this YAML file you can administrate your detection and visibility scores per ATT&CK technique. Among others, based on this information Blue ATT&CK can generate layer files for the [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) to show an overview on your detection and visibility coverage.
+In this YAML file you can administrate your detection and visibility scores per ATT&CK technique. Among others, based on this information DeTT&CT can generate layer files for the [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) to show an overview on your detection and visibility coverage.
 
-Sample file: [techniques-administration-endpoints.yaml](https://github.com/rabobank-cdc/Blue-ATTACK/blob/master/sample-data/techniques-administration-endpoints.yaml)
+Sample file: [techniques-administration-endpoints.yaml](https://github.com/rabobank-cdc/DeTTACT/blob/master/sample-data/techniques-administration-endpoints.yaml)
 
 Current version: version 1.0
 
