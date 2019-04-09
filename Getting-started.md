@@ -1,8 +1,13 @@
-The Python tool supports a command line mode and an interactive mode for easy usage.
+At this section you will find instructions on how to start using the framework: [How to use the framework](Getting-started#How-to-use-the-framework)
+
+The Python tool supports two modes:
+- [Command line](Getting-started#Command-line)
+- [Interactive menu for easy usage](Getting-started#Interactive-menu)
+
 
 ## Command line
 
-Besides a few optional arguments, DeTT&CT has five modes which are described in the help text below. Please note that each mode has dedicated help function. For example, the help function for `group` can be shown using the following command `python dettact.py group -h`
+Besides a few optional arguments, DeTT&CT has five modes which are described in the help text below. Please note that each mode has a dedicated help function. For example, the help function for `group` can be shown using the following command: `python dettact.py group -h`
 
 ```
 usage: dettact.py [-h] [--version] [-i]  ...
@@ -50,10 +55,7 @@ Select a mode:
 
 ## How to use the framework
 
-Below are some examples to further explain how to use the framework. A
-general comment we would like to make: use the tool in the way it works best for you. For example, scoring every single technique within the ATT&CK Matrix can be a lot of work. You therefore may only
-score what you know at time and what you want to communicate to others
-or want to verify/compare.
+Below are some examples to further explain how to use the framework. A general comment we would like to make: use the tool in the way it works best for you. For example, scoring every single technique within the ATT&CK Matrix can be a lot of work. You therefore may only score what you know at that time and what you want to communicate to others or want to verify/compare.
 
 __Score data quality__
 
@@ -76,6 +78,8 @@ coverage.
 python dettact.py ds -f sample-data/data-sources-endpoints.yaml -l
 ```
 
+__Score visibility__
+
 A next step can be to determine the exact visibility per technique. To
 help you with this, you can generate a techniques administration YAML
 file based on your data sources administration:
@@ -85,22 +89,22 @@ python dettact.py ds -f sample-data/data-sources-endpoints.yaml -y
 
 Within this YAML file, you can score visibility per technique based on expert knowledge and the previously defined quality of your data sources (in this same YAML file you can also score detection). There
 are several reasons why manual scoring is required. For example:
-- You may have 1 data source available from the total 3 data sources mentioned within a particular ATT&CK technique. However, in some cases that single data source could not be sufficient for detection on that technique. And hence the visibility scoring based on number of data sources needs to be adjusted.
+- You may have 1 data source available from the total 3 data sources mentioned within a particular ATT&CK technique. However, in some cases that single data source could not be sufficient for detection on that technique. And hence the visibility score based on number of data sources needs to be adjusted.
 - The quality of a particular data source is considered too low to be useful for visibility.
-- You do have a certain level of visibility on a technique. But, this is based on a data source currently not mentioned within MITRE ATT&CK for that particular technique.
+- You do have a certain level of visibility on a technique. But this is based on a data source currently not mentioned within MITRE ATT&CK for that particular technique.
 
 Visibility scores are rated from 0 to 4. The explanation on the scores can be found here: [visibility scoring](Visibility-scoring). Use the score that fits best.
 
 __Visibility coverage__
 
-Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on the technique administration in the [YAML file](YAML-administration-techniques). The visibility scores defined in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your visibility coverage:
+Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on the technique administration in the [YAML file](YAML-administration-techniques). The [visibility scores](Visibility-scoring#visibility-scores) defined in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your visibility coverage:
 ```
 python dettact.py v -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -l
 ```
 
 __Detection coverage__
 
-Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on the technique administration defined in the [YAML file](YAML-administration-techniques). The detection scores in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your detection coverage:
+Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on the technique administration defined in the [YAML file](YAML-administration-techniques). The [detection scores](Detection-scoring#detection-scores) in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your detection coverage:
 ```
 python dettact.py d -ft sample-data/techniques-administration-endpoints.yaml -l
 ```
@@ -121,7 +125,7 @@ Or based on threat actor data you store in a [YAML group administration file](YA
  - `python dettact.py g -g sample-data/groups.yaml`
 
 \
-Read the help for `group` on all available functionality. Such as on how to compare threat actor groups: `python dettact.py g -h`
+Read the help for `group` on all available functionality. Including how threat actor groups can be compared: `python dettact.py g -h`
 
 __Compare visibility and detection coverage__
 

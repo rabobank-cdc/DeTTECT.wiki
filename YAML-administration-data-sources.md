@@ -13,6 +13,7 @@ Current version: version 1.0
 |name|string|yes|Describes for what type of assets you are describing the data sources for. E.g. "endpoints". It is just a name which will be used in different places of the output.|
 |platform|string|yes|Indicates the type of platform you are describing the data sources for. Possible values in the list are the MITRE ATT&CK platform values: Linux, macOS, Windows or all.|
 |data_sources|list with data source objects|yes|Contains all the data sources available. See the description of the data source object below.|
+|exceptions|list with ATT&CK technique IDs|no|Contains a list of ATT&CK technique IDs. <br><br> Adding an ID results in removing that technique from any derived output. For example, it will be excluded when generating a technique YAML administration file using: `python dettact.py ds -f sample-data/data-sources-endpoints.yaml --yaml`|
 
 **Data source object:**
 

@@ -1,4 +1,4 @@
-What is the quality of that data? If the quality of your data is poor, it is either hard to find what you are looking for or the data may even not  be there. That is where scoring your data quality comes in. DeTT&CT offers a standardised [scoring table]((Data-quality-scoring#Data-quality-score)) to score your data's quality based on different aspects. Use the score that fits best. When you have determined the quality of all your data sources, you can start improving.
+What is the quality of the data? If the quality of your data is poor, it is either hard to find what you are looking for or the data may even not  be there. That is where scoring your data quality comes in. DeTT&CT offers a standardised [scoring table](Data-quality-scoring#Data-quality-score) to score your data's quality based on different aspects. Use the score that fits best. When you have determined the quality of all your data sources, you can start improving.
 
 __Data quality dimension__
 
@@ -13,4 +13,4 @@ You can generate an Excel sheet containing all your data sources, attributes, no
 python dettact.py ds -f sample-data/data-sources-endpoints.yaml -e
 ```
 
-<img src="images/data_sources_quality.png" alt="DeTT&CT - Data quality">
+ <img src="images/data_sources_quality.png" alt="DeTT&CT - Data quality">
