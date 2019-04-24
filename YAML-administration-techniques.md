@@ -29,7 +29,7 @@ Current version: version 1.0
 |date_registered|date yyyy-mm-dd|yes|Date of registration of the detection information.|
 |date_implemented|date yyy-mm-dd|yes|Date when the detection was implemented. This date is used to draw a graph indicating the progress of your detection capabilities.|
 |score|int|yes|Score between -1 and 5. Scoring detection is explained in a separate section.|
-|location|list of strings|yes|The location where your detection is residing. E.g. your SIEM product.|
+|location|list of strings|yes|The location where your detection is residing. E.g. your SIEM product or a specific ID or name of a use case/detection.|
 |comment|string|yes|An option to comment on the detection for this technique.|
 
 **Visibility object:**
