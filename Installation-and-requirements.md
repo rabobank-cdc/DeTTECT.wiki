@@ -2,10 +2,9 @@ The DeTT&CT framework consists of a Python tool, YAML administration files and a
 
 ## Requirements:
 
-- Python 3
-- Have the Python packages `attackcti`, `simplejson`, `PyYAML`,
-  `plotly`, `pandas` and `xlsxwriter` installed. See below on how to
-  perform this using the requirements.txt file.
+- Python 3.6 and higher
+- Have the following Python packages installed with its appropriate version: `attackcti`, `simplejson`, `PyYAML`,
+  `plotly`, `pandas` and `xlsxwriter`. See below on how to perform the installation using the `requirements.txt` file.
 
 ## Installation:
 

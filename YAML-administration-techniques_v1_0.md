@@ -2,7 +2,7 @@ In this YAML file you can administrate your detection and visibility scores per 
 
 Sample file: [techniques-administration-endpoints.yaml](https://github.com/rabobank-cdc/DeTTACT/blob/master/sample-data/techniques-administration-endpoints.yaml)
 
-Current version: version 1.0
+Current version: version [1.1](YAML-administration-techniques_v1_1)
 
 **File content:**
 

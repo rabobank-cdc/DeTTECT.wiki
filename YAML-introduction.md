@@ -1,6 +1,4 @@
-[YAML](https://en.wikipedia.org/wiki/YAML) stands for "YAML Ain't Markup
-Language" and it is a human readable data serialisation language. Its
-footprint is smaller than XML and it is more readable compared to JSON.
+[YAML](https://en.wikipedia.org/wiki/YAML) stands for "YAML Ain't Markup Language" and is a human readable data serialisation language. Its footprint is smaller than XML and more readable compared to JSON.
 
 DeTT&CT uses YAML files to administrate data sources, visibility,
 techniques and groups. The following file types can be identified:
@@ -19,5 +17,5 @@ techniques and groups. The following file types can be identified:
 - For a description of the data fields and objects, check the
   documentation pages:
   - [Data sources administration](YAML-administration-data-sources)
-  - [Techniques administration](YAML-administration-techniques)
+  - [Techniques administration](YAML-administration-techniques_v1_1)
   - [Groups administration](YAML-administration-groups)

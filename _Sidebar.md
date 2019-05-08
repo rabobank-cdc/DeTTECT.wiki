@@ -5,6 +5,8 @@
 2. [Introduction](Introduction)
 3. [Installation and requirements](Installation-and-requirements)
 4. [Getting started / How to](Getting-started)
+5. [Changelog](Changelog)
+6. [Future developments](Future-dev)
 
 **Data sources**
 ---
@@ -37,6 +39,6 @@
 
 1. [Introduction](YAML-introduction)
 2. [Data sources](YAML-administration-data-sources)
-3. [Techniques](YAML-administration-techniques)
+3. [Techniques](YAML-administration-techniques_v1_1)
 4. [Groups](YAML-administration-groups)
 

@@ -1,6 +1,6 @@
 What is the quality of the data? If the quality of your data is poor, it is either hard to find what you are looking for or the data may even not  be there. That is where scoring your data quality comes in. DeTT&CT offers a standardised [scoring table](Data-quality-scoring#Data-quality-score) to score your data's quality based on different aspects. Use the score that fits best. When you have determined the quality of all your data sources, you can start improving.
 
-__Data quality dimension__
+__Data quality dimensions__
 
 DeTT&CT describes five different [data quality dimensions](Data-quality-scoring#Data-quality-dimensions): `device completeness`, `data completeness`, `timeliness`, `consistency` and `retention`. Scoring your data quality means scoring each of these dimensions for every data source you have. The [scoring table](Data-quality-scoring#Data-quality-score) will guide you in scoring.
 
