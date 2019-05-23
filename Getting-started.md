@@ -164,7 +164,7 @@ python dettact.py v -ft sample-data/techniques-administration-endpoints.yaml -fd
 ```
 
 ### Which data source are covering the most techniques?
-Using the command `python dettact.py generic --statistics` we can determine which data source within ATT&CK are covering the most number of techniques:
+Using the command `python dettact.py generic --statistics` we can determine which data sources within ATT&CK are covering the most number of techniques:
 
 ```
 Count  Data Source
