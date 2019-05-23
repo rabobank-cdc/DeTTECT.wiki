@@ -1,13 +1,13 @@
-At this section you will find instructions on [how to start using the framework](Getting-started#How-to-use-the-framework).
+At this section you will find instructions on [how to start using the framework](#how-to-use-the-framework).
 
 The Python tool supports two modes:
-- [Command line](Getting-started#Command-line)
-- [Interactive menu for easy usage](Getting-started#Interactive-menu)
+- [Command line](#Command-line)
+- [Interactive menu for easy usage](#Interactive-menu)
 
 
 ## Command line
 
-Besides a few optional arguments, DeTT&CT has five modes which are described in the help text below. Please note that each mode has a dedicated help function. For example, the help function for `group` can be shown using the following command: `python dettact.py group -h`
+Besides a few optional arguments, DeTT&CT has five modes which are described in the help text below. Please note that each mode has a dedicated help function. For example, the help function for `group` can be shown using the following command: `python dettact.py group -h`. An overview on all help texts can be found [here](Help-texts).
 
 ```
 usage: dettact.py [-h] [--version] [-i]  ...
@@ -40,7 +40,7 @@ When using the interactive mode, a menu will be shown that allows you to browse 
 ```
                   -= DeTT&CT =-
 -- Detect Tactics, Techniques & Combat Threats --
-                   version 1.1
+                  version 1.1.1
 
 Select a mode:
 1. Data source mapping
@@ -55,32 +55,41 @@ Select a mode:
 
 ## How to use the framework
 
-Below are some examples to further explain how to use the framework. A general comment we would like to make: use the tool in the way it works best for you. For example, scoring every single technique within the ATT&CK Matrix can be a lot of work. You therefore may only score what you know at that time and what you want to communicate to others or want to verify/compare.
+Below are some examples to further explain how to use the framework. Two general comments we would like to make:
+- Use the tool in the way it works best for you. For example, scoring every single technique within the ATT&CK Matrix can be a lot of work. You therefore may only score what you know at that time and what you want to communicate to others or want to verify/compare.
+- It is recommended to periodically have a good look at your data source and techniques administration to see if any things have changed during the recent time, and therefore need to be updated. It can be useful to draw up a checklist for this, which you can then repeated after X time has passed.
 
-__Score data quality__
 
-Start with scoring the quality of your data sources. This will later on be very useful in scoring visibility. More on scoring data quality can be found here: [Data sources](data-sources).
+Contents:
+- [Score data quality](#Score-data-quality)
+- [Map data sources](#Map-data-sources)
+- [Score visibility](#Score-visibility)
+- [Visibility coverage](#Visibility-coverage)
+- [Determine your detection coverage](#Determine-your-detection-coverage)
+- [Threat actor group heat map](#Threat-actor-group-heat-map)
+- [Compare group or red team exercise with detection/visibility coverage](#Compare-group-or-red-team-exercise-with-detection/visibility-coverage)
+- [Compare visibility and detection coverage](#Compare-visibility-and-detection-coverage)
+- [Which data source are covering the most techniques?](#Which-data-source-are-covering-the-most-techniques?)
 
-You can generate an Excel sheet containing all your data sources, attributes, notes and data quality scores:
+### Score data quality
+
+Start with scoring the quality of your data sources within a data source administration [YAML file](YAML-administration-data-sources). This will later on be very useful in scoring visibility. More on scoring data quality can be found here: [Data sources](data-sources).
+
+Based on the YAML file you can generate an Excel sheet containing all your data sources, attributes, notes and data quality scores:
  - `python dettact.py ds -f sample-data/data-sources-endpoints.yaml -e`
 
  <img src="images/data_sources_quality.png" alt="DeTT&CT - Data quality">
 
 
-__Map data sources__
+### Map data sources
 
-Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on data sources defined in
-the [YAML file](YAML-administration-data-sources). Based on the amount
-of data sources, techniques are mapped and visualised in the layer file.
-This gives you a rough overview on your visibility coverage. Often, this
-is the first step in getting an overview on your actual visibility
-coverage.
+Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on data sources recorded in the [YAML file](YAML-administration-data-sources). Based on the amount of data sources, techniques are mapped and visualised in the layer file. This gives you a rough overview on your visibility coverage. Often, this is the first step in getting an overview on your actual visibility coverage.
 - `python dettact.py ds -f sample-data/data-sources-endpoints.yaml -l`
 
 <img src="images/example_data_sources.png" alt="DeTT&CT - Data sources">
 
 
-__Score visibility__
+### Score visibility
 
 A next step can be to determine the exact visibility per technique. To
 help you with this, you can generate a techniques administration YAML
@@ -97,16 +106,16 @@ are several reasons why manual scoring is required. For example:
 
 Visibility scores are rated from 0 to 4. The explanation on the scores can be found here: [visibility scoring](Visibility-scoring). Use the score that fits best.
 
-__Visibility coverage__
+### Visibility coverage
 
 Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on the technique administration in the [YAML file](YAML-administration-techniques_v1_1). The [visibility scores](Visibility-scoring#visibility-scores) defined in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your visibility coverage:
 ```
 python dettact.py v -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -l
 ```
 
-__Detection coverage__
+### Determine your detection coverage
 
-Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on the technique administration defined in the [YAML file](YAML-administration-techniques_v1_1). The [detection scores](Detection-scoring) in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your detection coverage:
+Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on [detection scores](Detection-scoring) you have [determined](Detection-coverage) per technique in the [YAML administration file](YAML-administration-techniques_v1_1). The detection scores in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your detection coverage:
 ```
 python dettact.py d -ft sample-data/techniques-administration-endpoints.yaml -l
 ```
@@ -114,7 +123,7 @@ python dettact.py d -ft sample-data/techniques-administration-endpoints.yaml -l
 <img src="images/example_detection.png" alt="DeTT&CT - Detection coverage">
 
 
-__Threat actor group heat map__
+### Threat actor group heat map
 
 Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on threat actor group data in ATT&CK. Or your own threat actor data stored in a [YAML file](YAML-administration-groups). Please note that like all data there is bias. As very well explained by MITRE: [Building an ATT&CK Sightings Ecosystem](https://medium.com/mitre-attack/building-an-attack-sightings-ecosystem-b43d52cac151).
 
@@ -135,14 +144,14 @@ Or based on threat actor data you store in a [YAML group administration file](YA
 Read the help for `group` on all available functionality. Including how threat actor groups can be compared: `python dettact.py g -h`
 
 
-__Compare group or red team exercise with detection/visibility coverage__
+### Compare group or red team exercise with detection/visibility coverage
 
 A groups YAML file with either data on a red team exercise or a specific threat actor group can be compared with your detection or visibility. DeTT&CT can generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file in which the differences are visually shown with a legend explaining the colours.
 - `python dettact.py g -g sample-data/groups.yaml -o sample-data/techniques-administration-endpoints.yaml -t detection`
 
 <img src="images/example_group_red_team_overlay_detection.png" alt="DeTT&CT - Compare red team with detection">
 
-__Compare visibility and detection coverage__
+### Compare visibility and detection coverage
 
 It is possible to compare your visibility and detection coverage in one [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file. This will give you insight in where you have visibility, detection and both.
 
@@ -152,4 +161,62 @@ python dettact.py d -ft sample-data/techniques-administration-endpoints.yaml -fd
 # or:
 
 python dettact.py v -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -o
+```
+
+### Which data source are covering the most techniques?
+Using the command `python dettact.py generic --statistics` we can determine which data source within ATT&CK are covering the most number of techniques:
+
+```
+Count  Data Source
+--------------------------------------------------
+169    Process monitoring
+97     Process command-line parameters
+97     File monitoring
+43     API monitoring
+39     Process use of network
+36     Packet capture
+36     Windows Registry
+28     Authentication logs
+27     Netflow/Enclave netflow
+22     Network protocol analysis
+22     Windows event logs
+18     DLL monitoring
+18     Binary file metadata
+13     Loaded DLLs
+9      SSL/TLS inspection
+9      Network intrusion detection system
+9      System calls
+9      Malware reverse engineering
+8      Network device logs
+7      Kernel drivers
+7      Anti-virus
+6      Application logs
+6      Data loss prevention
+4      Web logs
+4      Services
+4      PowerShell logs
+4      Email gateway
+4      Web proxy
+4      Windows Error Reporting
+4      User interface
+4      Host network interface
+3      Web application firewall logs
+3      BIOS
+3      MBR
+3      Third-party application logs
+2      Sensor health and status
+2      Component firmware
+2      DNS records
+2      Detonation chamber
+2      Mail server
+2      Environment variable
+1      Asset management
+1      Browser extensions
+1      Access tokens
+1      Digital certificate logs
+1      Disk forensics
+1      WMI Objects
+1      VBR
+1      Named Pipes
+1      EFI
 ```

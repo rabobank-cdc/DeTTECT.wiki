@@ -1,3 +1,9 @@
+### Version 1.1.1
+- Added a new option '--health' to check a technique administration YAML file on possible errors.
+- Added to possibility to have a group YAML file type that contains a count on how popular a certain technique is.
+  - An example as been added to the directory `threat-actor-data` for the Red Canary's [Threat Detection Report 2019 (1st edition)](https://redcanary.com/resources/guides/threat-detection-report/).
+- Added both the detection and visibility score in the metadata when doing an overlay of detection/visibility on a group.
+
 ### Version 1.1
 - New version (1.1) of the technique administration YAML file introducing the following improvements:
   - A technique can now have multiple `detection` and `visibility` objects. This allows you to have more detailed scores for different type of systems by making use of the new key-value pair `applicable_to`.

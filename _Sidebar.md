@@ -5,6 +5,7 @@
 2. [Introduction](Introduction)
 3. [Installation and requirements](Installation-and-requirements)
 4. [Getting started / How to](Getting-started)
+   - [`dettact.py` - help texts](Help-texts)
 5. [Changelog](Changelog)
 6. [Future developments](Future-dev)
 

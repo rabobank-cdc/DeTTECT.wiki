@@ -8,8 +8,8 @@ See below the list of possible future developments.
 - Changelog:
   - [ ]  Have some kind of a changelog for recording any notable changes in your scores for data source quality, visibility and detection.
   - [ ]  Have those changes for (possible) improvements be reflected in the graphs for detections and data sources.
-- Groups:
-  - [ ]   Have a group YAML file type that contains a count on how popular a certain technique is. This can be very useful to map things such as Red Canary's [Threat Detection Report 2019](https://redcanary.com/resources/guides/threat-detection-report/).
+- ~~Groups:~~
+  - [x]   ~~Have a group YAML file type that contains a count on how popular a certain technique is. This can be very useful to map things such as Red Canary's [Threat Detection Report 2019 (1st edition)](https://redcanary.com/resources/guides/threat-detection-report/).~~
 - ~~Excel output for:~~
   - [x]  ~~Techniques administration YAML file: detection coverage.~~
 - ~~Data quality Excel sheet:~~
