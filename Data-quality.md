@@ -1,4 +1,4 @@
-What is the quality of the data? If the quality of your data is poor, it is either hard to find what you are looking for or the data may even not  be there. That is where scoring your data quality comes in. DeTT&CT offers a standardised [scoring table](Data-quality-scoring#Data-quality-score) to score your data's quality based on different aspects. Use the score that fits best. When you have determined the quality of all your data sources, you can start improving.
+What is the quality of the data? If the quality of your data is poor, it is either hard to find what you are looking for or data may not be there. That is where scoring your data quality comes in. DeTT&CT offers a standardised [scoring table](Data-quality-scoring#Data-quality-score) to score your data's quality based on different aspects. Use the score that fits best. When you have determined the quality of all your data sources, you can start improving.
 
 ### Data quality dimensions
 

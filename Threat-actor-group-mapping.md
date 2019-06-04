@@ -1,7 +1,7 @@
-The group functionality of DeTT&CT allows you to:
+ The group functionality of DeTT&CT allows you to:
 - Get an overall heat map based on all threat actor group data present in ATT&CK. Please note that like all data there is bias. As very well explained by MITRE: [Building an ATT&CK Sightings Ecosystem](https://medium.com/mitre-attack/building-an-attack-sightings-ecosystem-b43d52cac151).
 - Create heat maps based on a subset of groups present in the ATT&CK data of MITRE.
-- Create your heat maps based on intelligence you get from your own intelligence team or based on techniques that have been performed in red team exercises.
+- Create your heat maps based on the intelligence you get from your intelligence team or based on techniques that have been performed in red team exercises.
 - Compare techniques used by threat actors with your level of visibility or detection to uncover possible gaps and improvements.
 - Compare threat actor groups.
 - Visualise the potential capabilities of a threat actor based on the software they use (`--software-group`)
@@ -13,7 +13,7 @@ The following information on threat actors can be recorded in [YAML group admini
 - A possible threat actor campaign name.
 - Techniques used by this threat actor.
 - Software used by this threat actor (also see the option: [`--software-group`](Help-texts#Group))
-- A flag to indicate if the group must be enabled when the YAML file is loaded by DeTT&CT.
+- A flag to indicate if the group must be enabled when DeTT&CT loads the YAML file.
 
 ### Visualise in the ATT&CK Navigator
 

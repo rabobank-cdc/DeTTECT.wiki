@@ -1,4 +1,4 @@
-In this YAML file you can administrate your detection and visibility scores per ATT&CK technique. Among others, based on this information DeTT&CT can generate layer files for the [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) to show an overview on your detection and visibility coverage.
+In this YAML file you can administrate your detection and visibility scores per ATT&CK technique. Among others, based on this information DeTT&CT can generate layer files for the [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) to show an overview of your detection and visibility coverage.
 
 Sample file: [techniques-administration-endpoints.yaml](https://github.com/rabobank-cdc/DeTTACT/blob/master/sample-data/techniques-administration-endpoints.yaml)
 
@@ -8,7 +8,7 @@ Current version: version [1.1](YAML-administration-techniques_v1_1)
 
 |Name|Type|Required|Description|
 |---|---|---|---|
-|version|string|yes|Version of this technique administration file. Current version is 1.0.|
+|version|string|yes|Version of this technique administration file. The current version is 1.0.|
 |file_type|string|yes|Used to indicate what type of YAML file it is. Possible values: data-source-administration, technique-administration and group-administration. For techniques administration the value should be: techniques-administration.|
 |name|string|yes|Describes for what type of assets you are describing the techniques for. E.g. "endpoints".|
 |platform|string|yes|Indicates the type of platform you are describing the techniques for. Possible values in the list are the MITRE ATT&CK platform values: all, Linux, macOS, Windows.|

@@ -7,7 +7,7 @@ The Python tool supports two modes:
 
 ## Command line
 
-Besides a few optional arguments, DeTT&CT has five modes which are described in the help text below. Please note that each mode has a dedicated help function. For example, the help function for `group` can be shown using the following command: `python dettact.py group -h`. An overview on all help texts can be found [here](Help-texts).
+Besides a few optional arguments, DeTT&CT has five modes which are described in the help text below. Please note that each mode has a dedicated help function. For example, the help function for `group` can be shown using the following command: `python dettact.py group -h`. An overview of all help texts can be found [here](Help-texts).
 
 ```
 usage: dettact.py [-h] [--version] [-i]  ...
@@ -56,8 +56,8 @@ Select a mode:
 ## How to use the framework
 
 Below are some examples to further explain how to use the framework. Two general comments we would like to make:
-- Use the tool in the way it works best for you. For example, scoring every single technique within the ATT&CK Matrix can be a lot of work. You therefore may only score what you know at that time and what you want to communicate to others or want to verify/compare.
-- It is recommended to periodically have a good look at your data source and techniques administration to see if any things have changed during the recent time, and therefore need to be updated. It can be useful to draw up a checklist for this, which you can then repeated after X time has passed.
+- Use the tool in the way it works best for you. For example, scoring every single technique within the ATT&CK Matrix can be a lot of work. Therefore you may only score what you know at that time and what you want to communicate with others or want to verify/compare.
+- It is recommended to periodically have a good look at your data source and techniques administration to see if anything has changed during the recent time, and therefore need to be updated. It can be useful to draw up a checklist for this, which you can then repeated after X time has passed.
 
 
 Contents:
@@ -83,7 +83,7 @@ Based on the YAML file you can generate an Excel sheet containing all your data 
 
 ### Map data sources
 
-Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on data sources recorded in the [YAML file](YAML-administration-data-sources). Based on the amount of data sources, techniques are mapped and visualised in the layer file. This gives you a rough overview on your visibility coverage. Often, this is the first step in getting an overview on your actual visibility coverage.
+Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on data sources recorded in the [YAML file](YAML-administration-data-sources). Based on the amount of data sources, techniques are mapped and visualised in the layer file. This gives you a rough overview of your visibility coverage. Often, this is the first step in getting an overview of your actual visibility coverage.
 - `python dettact.py ds -f sample-data/data-sources-endpoints.yaml -l`
 
 <img src="images/example_data_sources.png" alt="DeTT&CT - Data sources">
@@ -100,7 +100,7 @@ python dettact.py ds -f sample-data/data-sources-endpoints.yaml -y
 
 Within this YAML file, you can score visibility per technique based on expert knowledge and the previously defined quality of your data sources (in this same YAML file you can also score detection). There
 are several reasons why manual scoring is required. For example:
-- You may have 1 data source available from the total 3 data sources mentioned within a particular ATT&CK technique. However, in some cases that single data source could not be sufficient for detection on that technique. And hence the visibility score based on number of data sources needs to be adjusted.
+- You may have 1 data source available from the total 3 data sources mentioned within a particular ATT&CK technique. However, in some cases that single data source could not be sufficient for detection on that technique. And hence the visibility score based on the number of data sources needs to be adjusted.
 - The quality of a particular data source is considered too low to be useful for visibility.
 - You do have a certain level of visibility on a technique. But this is based on a data source currently not mentioned within MITRE ATT&CK for that particular technique.
 
@@ -125,9 +125,9 @@ python dettact.py d -ft sample-data/techniques-administration-endpoints.yaml -l
 
 ### Threat actor group heat map
 
-Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on threat actor group data in ATT&CK. Or your own threat actor data stored in a [YAML file](YAML-administration-groups). Please note that like all data there is bias. As very well explained by MITRE: [Building an ATT&CK Sightings Ecosystem](https://medium.com/mitre-attack/building-an-attack-sightings-ecosystem-b43d52cac151).
+Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on threat actor group data in ATT&CK. Or your own threat actor data stored in a [YAML file](YAML-administration-groups). Please note that like all data, there is bias. As very well explained by MITRE: [Building an ATT&CK Sightings Ecosystem](https://medium.com/mitre-attack/building-an-attack-sightings-ecosystem-b43d52cac151).
 
-The below generated layer file contains a heat map based on all threat actor data within ATT&CK. The darker the colour in the heat map, the more often the technique is being used among groups:
+The below-generated layer file contains a heat map based on all threat actor data within ATT&CK. The darker the colour in the heat map, the more often the technique is being used among groups:
  - `python dettact.py g`
 
 <img src="images/example_groups.png" alt="DeTT&CT - Groups heat map">

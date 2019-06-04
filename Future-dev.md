@@ -3,10 +3,10 @@ See below the list of possible future developments.
 
 - Data source quality and visibility:
   - [ ]  Add weights to the data quality dimensions to allow a better calculation of an overall data quality score.
-  - [ ]  Ignore data sources with a poor quality in the logic to derive the rough visibility on ATT&CK techniques.
+  - [ ]  Ignore data sources with poor quality in the logic to derive the rough visibility on ATT&CK techniques.
   - [ ]  Allow for updating your visibility scores (within the technique administration YAML file) based on modifications made in your data source administration.
 - Changelog:
-  - [ ]  Have some kind of a changelog for recording any notable changes in your scores for data source quality, visibility and detection.
+  - [ ]  Have a changelog for recording any notable changes in your scores for data source quality, visibility and detection.
   - [ ]  Have those changes for (possible) improvements be reflected in the graphs for detections and data sources.
 - ~~Groups:~~
   - [x]   ~~Have a group YAML file type that contains a count on how popular a certain technique is. This can be very useful to map things such as Red Canary's [Threat Detection Report 2019 (1st edition)](https://redcanary.com/resources/guides/threat-detection-report/).~~
