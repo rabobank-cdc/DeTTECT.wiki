@@ -1,11 +1,13 @@
 **Overview**
 ---
 
-1. [Home](https://github.com/rabobank-cdc/DeTTACT/wiki)
+1. [Home](https://github.com/rabobank-cdc/DeTTECT/wiki)
 2. [Introduction](Introduction)
 3. [Installation and requirements](Installation-and-requirements)
+   - [Docker](Installation-and-requirements#docker)
+   - [Local installation](Installation-and-requirements#local-installation)
 4. [Getting started / How to](Getting-started)
-   - [`dettact.py` - help texts](Help-texts)
+   - [`dettect.py` - help texts](Help-texts)
 5. [Changelog](Changelog)
 6. [Future developments](Future-dev)
 
