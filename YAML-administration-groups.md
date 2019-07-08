@@ -1,6 +1,6 @@
 In this YAML file you can administrate information you have on threat actor groups.
 
-Sample file: [groups.yaml](https://github.com/rabobank-cdc/DeTTACT/blob/master/sample-data/groups.yaml)
+Sample file: [groups.yaml](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/groups.yaml)
 
 Current version: version 1.0
 
@@ -19,6 +19,6 @@ Current version: version 1.0
 |:-------------|:--------------------------------------------------------|:---------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | group_name   | string                                                  | yes      | The name of the threat actor.                                                                                                                                                                                                                                                                           |
 | campaign     | string                                                  | no       | The name of a possible specific threat actor campaign.                                                                                                                                                                                                                                                  |
-| technique_id | list of techniques IDs (optionally followed by a count) | yes      | Techniques used by this threat actor (within this campaign). <br><br>It is also possible to add a count to a technique. For an example see the first group object in the file: [20190319-RedCanary.yaml](https://github.com/rabobank-cdc/DeTTACT/blob/master/threat-actor-data/20190319-RedCanary.yaml) |
+| technique_id | list of techniques IDs (optionally followed by a count) | yes      | Techniques used by this threat actor (within this campaign). <br><br>It is also possible to add a count to a technique. For an example see the first group object in the file: [20190319-RedCanary.yaml](https://github.com/rabobank-cdc/DeTTECT/blob/master/threat-actor-data/20190319-RedCanary.yaml) |
 | software_id  | list of software IDs                                    | no       | Software used by this threat actor (within this campaign).                                                                                                                                                                                                                                              |
 | enabled      | boolean (True or False)                                 | true     | Enable or disable the group. Having it disabled will cause it from not being loaded by the DeTT&CT Python tool.                                                                                                                                                                                         |

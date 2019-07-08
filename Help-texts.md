@@ -1,4 +1,4 @@
-Below you will find all the help texts present in `dettact.py`:
+Below you will find all the help texts present in `dettect.py`:
 - [Main](#Main)
 - [Datasource](#Datasource)
 - [Visibility](#Visibility)
@@ -7,10 +7,10 @@ Below you will find all the help texts present in `dettact.py`:
 - [Generic](#Generic)
 
 ### Main
-`python dettact.py -h`
+`python dettect.py -h`
 
 ```
-usage: dettact.py [-h] [--version] [-i]  ...
+usage: dettect.py [-h] [--version] [-i]  ...
 
 Detect Tactics, Techniques & Combat Threats
 
@@ -33,14 +33,14 @@ MODE:
     generic (ge)     includes: statistics on ATT&CK data source and updates on
                      techniques, groups and software
 
-Source: https://github.com/rabobank-cdc/DeTTACT
+Source: https://github.com/rabobank-cdc/DeTTECT
 ```
 
 ### Datasource
-`python dettact.py datasource -h`
+`python dettect.py datasource -h`
 
 ```
-usage: dettact.py datasource [-h] -f FILE [-l] [-e] [-g] [-y]
+usage: dettect.py datasource [-h] -f FILE [-l] [-e] [-g] [-y]
 
 Create a heat map based on data sources, output data sources to Excel or
 generate a data source improvement graph.
@@ -57,10 +57,10 @@ optional arguments:
 ```
 
 ### Visibility
-`python dettact.py visibility -h`
+`python dettect.py visibility -h`
 
 ```
-usage: dettact.py visibility [-h] -ft FILE_TECH [-fd FILE_DS] [-a APPLICABLE]
+usage: dettect.py visibility [-h] -ft FILE_TECH [-fd FILE_DS] [-a APPLICABLE]
                              [-l] [-e] [-o] [--health]
 
 Create a heat map based on visibility scores, overlay visibility with
@@ -88,10 +88,10 @@ optional arguments:
 ```
 
 ### Detection
-`python dettact.py detection -h`
+`python dettect.py detection -h`
 
 ```
-usage: dettact.py detection [-h] -ft FILE_TECH [-fd FILE_DS] [-a APPLICABLE]
+usage: dettect.py detection [-h] -ft FILE_TECH [-fd FILE_DS] [-a APPLICABLE]
                             [-l] [-e] [-o] [-g] [--health]
 
 Create a heat map based on detection scores, overlay detections with
@@ -121,10 +121,10 @@ optional arguments:
 ```
 
 ### Group
-`python dettact.py group -h`
+`python dettect.py group -h`
 
 ```
-usage: dettact.py group [-h] [-g GROUPS] [-o OVERLAY]
+usage: dettect.py group [-h] [-g GROUPS] [-o OVERLAY]
                         [-t {group,visibility,detection}] [-a APPLICABLE]
                         [--software-group] [-p {all,Linux,macOS,Windows}]
                         [-s {attack,pre-attack}]
@@ -167,10 +167,10 @@ optional arguments:
 ```
 
 ### Generic
-`python dettact.py generic -h`
+`python dettect.py generic -h`
 
 ```
-usage: dettact.py generic [-h] [-s] [-u {techniques,groups,software}]
+usage: dettect.py generic [-h] [-s] [-u {techniques,groups,software}]
                           [--sort {modified,created}]
 
 Generic functions which will output to stdout.

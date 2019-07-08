@@ -2,7 +2,7 @@ Your data sources are always in motion. The number of data sources are growing, 
 
 To generate a graph based on the data sources administration file, you can run the following command:
 ```
-python dettact.py ds -f sample-data/data-sources-endpoints.yaml -g
+python dettect.py ds -f sample-data/data-sources-endpoints.yaml -g
 ```
 
 <img src="images/example_data_sources_graph.png" alt="DeTT&CT - Data sources graph">

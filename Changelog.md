@@ -14,7 +14,7 @@
   Older technique administration files can be automatically upgraded to this new version. DeTT&CT will prompt you on this if an upgrade is available.
 - It is now possible to export your technique administration for visibility and detections to Excel:
 ```
-python dettact.py d -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml --excel
+python dettect.py d -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml --excel
 File written: output/techniques.xlsx
 ```
 

@@ -11,7 +11,7 @@ Using the [YAML data source administration file](YAML-administration-data-source
 - In which product(s) the data resides.
 - A flag to indicate if the data source can be used to perform (more advanced) data analytics.
 - A possible comment.
-  -  We recommend making use of `|` to have multiline comments in the Excel output. For more info have a look at: https://yaml-multiline.info/ or T1171 in the example file: [techniques-administration-endpoints.yaml](https://github.com/rabobank-cdc/DeTTACT/blob/master/sample-data/techniques-administration-endpoints.yaml).
+  -  We recommend making use of `|` to have multiline comments in the Excel output. For more info have a look at: https://yaml-multiline.info/ or T1171 in the example file: [techniques-administration-endpoints.yaml](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/techniques-administration-endpoints.yaml).
 - Data quality. Explained [here](Data-quality).
 
 
@@ -21,7 +21,7 @@ Based on the data sources defined and scored in the data source administration f
 
 To generate a layer file for the ATT&CK Navigator based on the data sources administration file, you can run the following command:
 ```
-python dettact.py ds -f sample-data/data-sources-endpoints.yaml -l
+python dettect.py ds -f sample-data/data-sources-endpoints.yaml -l
 ```
 
 <img src="images/example_data_sources.png" alt="DeTT&CT - Data sources">

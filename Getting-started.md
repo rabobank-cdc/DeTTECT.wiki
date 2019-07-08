@@ -7,10 +7,10 @@ The Python tool supports two modes:
 
 ## Command line
 
-Besides a few optional arguments, DeTT&CT has five modes which are described in the help text below. Please note that each mode has a dedicated help function. For example, the help function for `group` can be shown using the following command: `python dettact.py group -h`. An overview of all help texts can be found [here](Help-texts).
+Besides a few optional arguments, DeTT&CT has five modes which are described in the help text below. Please note that each mode has a dedicated help function. For example, the help function for `group` can be shown using the following command: `python dettect.py group -h`. An overview of all help texts can be found [here](Help-texts).
 
 ```
-usage: dettact.py [-h] [--version] [-i]  ...
+usage: dettect.py [-h] [--version] [-i]  ...
 
 Detect Tactics, Techniques & Combat Threats
 
@@ -76,7 +76,7 @@ Contents:
 Start with scoring the quality of your data sources within a data source administration [YAML file](YAML-administration-data-sources). This will later on be very useful in scoring visibility. More on scoring data quality can be found here: [Data sources](data-sources).
 
 Based on the YAML file you can generate an Excel sheet containing all your data sources, attributes, notes and data quality scores:
- - `python dettact.py ds -f sample-data/data-sources-endpoints.yaml -e`
+ - `python dettect.py ds -f sample-data/data-sources-endpoints.yaml -e`
 
  <img src="images/data_sources_quality.png" alt="DeTT&CT - Data quality">
 
@@ -84,7 +84,7 @@ Based on the YAML file you can generate an Excel sheet containing all your data 
 ### Map data sources
 
 Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on data sources recorded in the [YAML file](YAML-administration-data-sources). Based on the amount of data sources, techniques are mapped and visualised in the layer file. This gives you a rough overview of your visibility coverage. Often, this is the first step in getting an overview of your actual visibility coverage.
-- `python dettact.py ds -f sample-data/data-sources-endpoints.yaml -l`
+- `python dettect.py ds -f sample-data/data-sources-endpoints.yaml -l`
 
 <img src="images/example_data_sources.png" alt="DeTT&CT - Data sources">
 
@@ -95,7 +95,7 @@ A next step can be to determine the exact visibility per technique. To
 help you with this, you can generate a techniques administration YAML
 file based on your data sources administration:
 ```
-python dettact.py ds -f sample-data/data-sources-endpoints.yaml -y
+python dettect.py ds -f sample-data/data-sources-endpoints.yaml -y
 ```
 
 Within this YAML file, you can score visibility per technique based on expert knowledge and the previously defined quality of your data sources (in this same YAML file you can also score detection). There
@@ -110,14 +110,14 @@ Visibility scores are rated from 0 to 4. The explanation on the scores can be fo
 
 Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on the technique administration in the [YAML file](YAML-administration-techniques_v1_1). The [visibility scores](Visibility-scoring#visibility-scores) defined in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your visibility coverage:
 ```
-python dettact.py v -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -l
+python dettect.py v -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -l
 ```
 
 ### Determine your detection coverage
 
 Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on [detection scores](Detection-scoring) you have [determined](Detection-coverage) per technique in the [YAML administration file](YAML-administration-techniques_v1_1). The detection scores in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your detection coverage:
 ```
-python dettact.py d -ft sample-data/techniques-administration-endpoints.yaml -l
+python dettect.py d -ft sample-data/techniques-administration-endpoints.yaml -l
 ```
 
 <img src="images/example_detection.png" alt="DeTT&CT - Detection coverage">
@@ -128,26 +128,26 @@ python dettact.py d -ft sample-data/techniques-administration-endpoints.yaml -l
 Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on threat actor group data in ATT&CK. Or your own threat actor data stored in a [YAML file](YAML-administration-groups). Please note that like all data, there is bias. As very well explained by MITRE: [Building an ATT&CK Sightings Ecosystem](https://medium.com/mitre-attack/building-an-attack-sightings-ecosystem-b43d52cac151).
 
 The below-generated layer file contains a heat map based on all threat actor data within ATT&CK. The darker the colour in the heat map, the more often the technique is being used among groups:
- - `python dettact.py g`
+ - `python dettect.py g`
 
 <img src="images/example_groups.png" alt="DeTT&CT - Groups heat map">
 
 \
 It is also possible to create a heat map based on a subset of groups present in ATT&CK:
- - `python dettact.py g -g 'fin7, cobalt group'`
+ - `python dettect.py g -g 'fin7, cobalt group'`
 
 Or based on threat actor data you store in a [YAML group administration file](YAML-administration-groups):
- - `python dettact.py g -g sample-data/groups.yaml`
+ - `python dettect.py g -g sample-data/groups.yaml`
 <img src="images/example_group_red_team.png" alt="DeTT&CT - Red team heat map">
 
 \
-Read the help for `group` on all available functionality. Including how threat actor groups can be compared: `python dettact.py g -h`
+Read the help for `group` on all available functionality. Including how threat actor groups can be compared: `python dettect.py g -h`
 
 
 ### Compare group or red team exercise with detection/visibility coverage
 
 A groups YAML file with either data on a red team exercise or a specific threat actor group can be compared with your detection or visibility. DeTT&CT can generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file in which the differences are visually shown with a legend explaining the colours.
-- `python dettact.py g -g sample-data/groups.yaml -o sample-data/techniques-administration-endpoints.yaml -t detection`
+- `python dettect.py g -g sample-data/groups.yaml -o sample-data/techniques-administration-endpoints.yaml -t detection`
 
 <img src="images/example_group_red_team_overlay_detection.png" alt="DeTT&CT - Compare red team with detection">
 
@@ -156,15 +156,15 @@ A groups YAML file with either data on a red team exercise or a specific threat 
 It is possible to compare your visibility and detection coverage in one [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file. This will give you insight in where you have visibility, detection and both.
 
 ```
-python dettact.py d -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -o
+python dettect.py d -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -o
 
 # or:
 
-python dettact.py v -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -o
+python dettect.py v -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -o
 ```
 
 ### Which data source are covering the most techniques?
-Using the command `python dettact.py generic --statistics` we can determine which data sources within ATT&CK are covering the most number of techniques:
+Using the command `python dettect.py generic --statistics` we can determine which data sources within ATT&CK are covering the most number of techniques:
 
 ```
 Count  Data Source

@@ -10,7 +10,7 @@ The administration of your data sources can be done in YAML files and is explain
 
 You can generate an Excel sheet containing all your data sources, attributes, notes and data quality scores:
 ```
-python dettact.py ds -f sample-data/data-sources-endpoints.yaml -e
+python dettect.py ds -f sample-data/data-sources-endpoints.yaml -e
 ```
 
  <img src="images/data_sources_quality.png" alt="DeTT&CT - Data quality">

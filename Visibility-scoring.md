@@ -1,4 +1,4 @@
-DeTT&CT describes 5 scores for visibility. A score may not always be a perfect fit. Use the score that fits best. The scores are explained in the table below: [visibility score](visibility-scoring#Visibility-scores). This scoring table is also included in the following Excel file: [scoring_table.xlsx](https://github.com/rabobank-cdc/DeTTACT/raw/master/scoring_table.xlsx).
+DeTT&CT describes 5 scores for visibility. A score may not always be a perfect fit. Use the score that fits best. The scores are explained in the table below: [visibility score](visibility-scoring#Visibility-scores). This scoring table is also included in the following Excel file: [scoring_table.xlsx](https://github.com/rabobank-cdc/DeTTECT/raw/master/scoring_table.xlsx).
 
 ## Visibility scores
 

@@ -20,7 +20,7 @@ The following information on threat actors can be recorded in [YAML group admini
 The generated layer file below contains a heat map based on all threat actor data within ATT&CK. The darker the colour in the heat map, the more often the technique is being used among groups.
 
 ```
-python dettact.py g
+python dettect.py g
 ```
 
 <img src="images/example_groups.png" alt="DeTT&CT - Group mapping">

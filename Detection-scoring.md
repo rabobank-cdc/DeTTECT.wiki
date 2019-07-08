@@ -2,7 +2,7 @@ DeTT&CT describes seven scores for detection. A score may not always be a perfec
 -  [Description](Detection-scoring#Detection-scores)
 -  [Detection scores by aspects](Detection-scoring#Detection-scores-by-aspects)
 
-These scoring tables are also included in the following Excel file: [scoring_table.xlsx](https://github.com/rabobank-cdc/DeTTACT/raw/master/scoring_table.xlsx).
+These scoring tables are also included in the following Excel file: [scoring_table.xlsx](https://github.com/rabobank-cdc/DeTTECT/raw/master/scoring_table.xlsx).
 
 ## Detection scores
 
