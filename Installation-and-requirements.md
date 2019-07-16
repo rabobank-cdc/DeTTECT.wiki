@@ -7,6 +7,11 @@ First, make sure to have [Docker](https://www.docker.com/get-started) available 
 
 You can choose to get the DeTT&CT docker image from Docker Hub or build it yourself.
 
+Contents:
+- [Get the image](#Image)
+- [Run the DeTT&CT image and interact with your container](#Run-the-DeTT&CT-image-and-interact-with-your-container)
+- [Upgrade to new Docker image](#Upgrade-to-new-Docker-image)
+
 ### Image
 #### Get your image from Docker Hub
 - Download the image: `docker pull rabobankcdc/dettect:latest`
@@ -22,6 +27,15 @@ The below two directories are essential when using DeTT&CT with Docker. These ar
 Within this directory, you can put your data source, technique and group YAML administration files.
 - output \
 Within this directory, the output files from DeTT&CT are written. Such as ATT&CK Navigator layer files.
+
+### Upgrade to new Docker image
+Execute the following steps to upgrade to a new version of DeTT&CT. Please note that the removal of the old container and corresponding image will **not** result in the removal of the input and output directory on your host. So, you can keep using the same input and output directory after the upgrade.
+
+1. Stop the old container when running: `docker stop dettect`
+2. Remove the old container: `docker rm dettect`
+3. Remove the old image. If you have built the image locally, remove "rabobankcdc/" from the image name: `docker image rm rabobankcdc/dettect`
+4. [Pull](#Get-your-image-from-Docker-Hub)  or [Build](Building-the-image-yourself) the new Docker image.
+5. [Run](Run-the-DeTT&CT-image-and-interact-with-your-container) the new Docker image.
 
 #### Run/start the image
 - Execute the appropriate  command to run the image and mount the input and output directories. *The `-v` flag should create the "input" and "output" directories on the host they do not yet exist. If not, you have to create them manually.* **Make sure to remove the namespace "rabobankcdc" when you have built the image yourself.**

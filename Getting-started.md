@@ -40,7 +40,7 @@ When using the interactive mode, a menu will be shown that allows you to browse 
 ```
                   -= DeTT&CT =-
 -- Detect Tactics, Techniques & Combat Threats --
-                  version 1.1.1
+                  version 1.1.2
 
 Select a mode:
 1. Data source mapping

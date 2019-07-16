@@ -1,3 +1,8 @@
+### Version 1.1.2
+- Made compatible with the latest version of `attackcti` (v0.2.6) resulting in the use of ATT&CK STIX objects instead of a custom schema.
+- Upgraded all used Python packages to their latest version.
+- Fixed a bug that caused the campaign name part of a Group YAML file not to be displayed.
+
 ### Version 1.1.1
 - Added a new option '--health' to check a technique administration YAML file on possible errors.
 - Added the possibility to have a group YAML file type that contains a count on how popular a certain technique is.
