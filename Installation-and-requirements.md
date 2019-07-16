@@ -35,7 +35,7 @@ Execute the following steps to upgrade to a new version of DeTT&CT. Please note 
 2. Remove the old container: `docker rm dettect`
 3. Remove the old image. If you have built the image locally, remove "rabobankcdc/" from the image name: `docker image rm rabobankcdc/dettect`
 4. [Pull](#Get-your-image-from-Docker-Hub) or [Build](#Building-the-image-yourself) the new Docker image.
-5. [Run](Run-the-DeTT&CT-image-and-interact-with-your-container) the new Docker image.
+5. [Run](#Run-the-DeTTCT-image-and-interact-with-your-container) the new Docker image.
 
 #### Run/start the image
 - Execute the appropriate  command to run the image and mount the input and output directories. *The `-v` flag should create the "input" and "output" directories on the host they do not yet exist. If not, you have to create them manually.* **Make sure to remove the namespace "rabobankcdc" when you have built the image yourself.**
