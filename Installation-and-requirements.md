@@ -9,7 +9,7 @@ You can choose to get the DeTT&CT docker image from Docker Hub or build it yours
 
 Contents:
 - [Get the image](#Image)
-- [Run the DeTT&CT image and interact with your container](#Run-the-DeTT&CT-image-and-interact-with-your-container)
+- [Run the DeTT&CT image and interact with your container](#Run-the-DeTTCT-image-and-interact-with-your-container)
 - [Upgrade to new Docker image](#Upgrade-to-new-Docker-image)
 
 ### Image
@@ -34,7 +34,7 @@ Execute the following steps to upgrade to a new version of DeTT&CT. Please note 
 1. Stop the old container when running: `docker stop dettect`
 2. Remove the old container: `docker rm dettect`
 3. Remove the old image. If you have built the image locally, remove "rabobankcdc/" from the image name: `docker image rm rabobankcdc/dettect`
-4. [Pull](#Get-your-image-from-Docker-Hub)  or [Build](Building-the-image-yourself) the new Docker image.
+4. [Pull](#Get-your-image-from-Docker-Hub) or [Build](#Building-the-image-yourself) the new Docker image.
 5. [Run](Run-the-DeTT&CT-image-and-interact-with-your-container) the new Docker image.
 
 #### Run/start the image
