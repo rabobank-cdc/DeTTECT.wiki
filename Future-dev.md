@@ -22,4 +22,4 @@ See below the list of possible future developments.
 - Minimal visibility
   - [ ]  Integrate information into the framework on what a minimal set of visibility for a technique should be, before you can say to have useful visibility (e.g. technique X requires at least to have visibility on process monitoring, process command line monitoring and DLL monitoring).
 - Protective controls
-  - [ ]  Add the possibility to administrate and score protective controls.
+  - [ ]  Add the possibility to administrate and score preventive and protective controls.
