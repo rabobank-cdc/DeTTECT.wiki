@@ -67,9 +67,9 @@ Contents:
 - [Visibility coverage](#Visibility-coverage)
 - [Determine your detection coverage](#Determine-your-detection-coverage)
 - [Threat actor group heat map](#Threat-actor-group-heat-map)
-- [Compare group or red team exercise with detection/visibility coverage](#Compare-group-or-red-team-exercise-with-detection/visibility-coverage)
+- [Compare group or red team exercise with detection/visibility coverage](#compare-group-or-red-team-exercise-with-detectionvisibility-coverage)
 - [Compare visibility and detection coverage](#Compare-visibility-and-detection-coverage)
-- [Which data source are covering the most techniques?](#Which-data-source-are-covering-the-most-techniques?)
+- [Which data source are covering the most techniques?](#which-data-source-are-covering-the-most-techniques)
 
 ### Score data quality
 
