@@ -3,11 +3,13 @@
 DeTT&CT uses YAML files to administrate data sources, visibility,
 techniques and groups. The following file types can be identified:
 
-- Data sources administration -
-  `sample-data/data-sources-endpoints.yaml`
-- Technique administration (visibility and detection coverage) -
-  `sample-data/techniques-administration.yaml`
-- Groups administration - `sample-data/groups.yaml`
+- Data sources administration:
+  - [`sample-data/data-sources-endpoints.yaml`](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-endpoints.yaml)
+  - [`sample-data/data-sources-empty.yaml`](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-empty.yaml)
+- Technique administration (visibility and detection coverage)
+  - [`sample-data/techniques-administration.yaml`](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/techniques-administration-endpoints.yaml)
+- Groups administration
+  - [`sample-data/groups.yaml`](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/groups.yaml)
 
 ## Editing YAML files
 
@@ -17,5 +19,5 @@ techniques and groups. The following file types can be identified:
 - For a description of the data fields and objects, check the
   documentation pages:
   - [Data sources administration](YAML-administration-data-sources)
-  - [Techniques administration](YAML-administration-techniques_v1_1)
+  - [Techniques administration](YAML-administration-techniques_v1_2)
   - [Groups administration](YAML-administration-groups)

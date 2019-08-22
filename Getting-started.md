@@ -40,7 +40,7 @@ When using the interactive mode, a menu will be shown that allows you to browse 
 ```
                   -= DeTT&CT =-
 -- Detect Tactics, Techniques & Combat Threats --
-                  version 1.1.2
+                  version 1.2.0
 
 Select a mode:
 1. Data source mapping
@@ -55,28 +55,33 @@ Select a mode:
 
 ## How to use the framework
 
-Below are some examples to further explain how to use the framework. Two general comments we would like to make:
+Below are some examples to further explain how to use the framework. We also wrote a [blog](https://split.to/FkqwE7U) with an introduction on ATT&CK and how to get started with DeTT&CT.
+
+Two general comments we would like to make:
 - Use the tool in the way it works best for you. For example, scoring every single technique within the ATT&CK Matrix can be a lot of work. Therefore you may only score what you know at that time and what you want to communicate with others or want to verify/compare.
 - It is recommended to periodically have a good look at your data source and techniques administration to see if anything has changed during the recent time, and therefore need to be updated. It can be useful to draw up a checklist for this, which you can then repeated after X time has passed.
 
 
-Contents:
-- [Score data quality](#Score-data-quality)
+**Content:**
+- [Add data sources and score data quality](#Add-data-sources-and-score-data-quality)
 - [Map data sources](#Map-data-sources)
 - [Score visibility](#Score-visibility)
 - [Visibility coverage](#Visibility-coverage)
-- [Determine your detection coverage](#Determine-your-detection-coverage)
+- [Auto-update visibility scores and the use of the `score_logbook`](#auto-update-visibility-scores-and-the-use-of-the-score_logbook)
+- [Score detection and determine your detection coverage](#Score-detection-and-determine-your-detection-coverage)
 - [Threat actor group heat map](#Threat-actor-group-heat-map)
 - [Compare group or red team exercise with detection/visibility coverage](#compare-group-or-red-team-exercise-with-detectionvisibility-coverage)
 - [Compare visibility and detection coverage](#Compare-visibility-and-detection-coverage)
 - [Which data source are covering the most techniques?](#which-data-source-are-covering-the-most-techniques)
+- [EQL - exclude/include YAML objects](EQL)
 
-### Score data quality
+### Add data sources and score data quality
 
-Start with scoring the quality of your data sources within a data source administration [YAML file](YAML-administration-data-sources). This will later on be very useful in scoring visibility. More on scoring data quality can be found here: [Data sources](data-sources).
+Start with adding data sources and scoring the quality within a [data source administration YAML file](YAML-administration-data-sources). An example data source administration YAML file can be found [here](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-endpoints.yaml), and an empty data source administration file can be found [here](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-empty.yaml). Both can be used as a template to get started.
+Filling in your data sources and scoring them will, later on, be very useful in scoring visibility. More on scoring data quality can be found here: [Data sources](data-sources).
 
 Based on the YAML file you can generate an Excel sheet containing all your data sources, attributes, notes and data quality scores:
- - `python dettect.py ds -f sample-data/data-sources-endpoints.yaml -e`
+ - `python dettect.py ds -fd sample-data/data-sources-endpoints.yaml -e`
 
  <img src="images/data_sources_quality.png" alt="DeTT&CT - Data quality">
 
@@ -84,38 +89,81 @@ Based on the YAML file you can generate an Excel sheet containing all your data 
 ### Map data sources
 
 Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on data sources recorded in the [YAML file](YAML-administration-data-sources). Based on the amount of data sources, techniques are mapped and visualised in the layer file. This gives you a rough overview of your visibility coverage. Often, this is the first step in getting an overview of your actual visibility coverage.
-- `python dettect.py ds -f sample-data/data-sources-endpoints.yaml -l`
+- `python dettect.py ds -fd sample-data/data-sources-endpoints.yaml -l`
 
 <img src="images/example_data_sources.png" alt="DeTT&CT - Data sources">
 
 
 ### Score visibility
 
-A next step can be to determine the exact visibility per technique. To
-help you with this, you can generate a techniques administration YAML
-file based on your data sources administration:
+A next step can be to [determine](Visibility-coverage) the exact visibility per technique. To help you with this, you can generate a techniques administration YAML file based on your data sources administration:
 ```
-python dettect.py ds -f sample-data/data-sources-endpoints.yaml -y
+python dettect.py ds -fd sample-data/data-sources-endpoints.yaml -y
 ```
 
-Within this YAML file, you can score visibility per technique based on expert knowledge and the previously defined quality of your data sources (in this same YAML file you can also score detection). There
-are several reasons why manual scoring is required. For example:
-- You may have 1 data source available from the total 3 data sources mentioned within a particular ATT&CK technique. However, in some cases that single data source could not be sufficient for detection on that technique. And hence the visibility score based on the number of data sources needs to be adjusted.
+Within the resulting YAML file, you can score visibility per technique based on expert knowledge and the previously defined quality of your data sources (in this same YAML file you can also score detection). There are several reasons why manual scoring is required. For example:
+- You may have 1 data source available from the total 3 data sources mentioned within a particular ATT&CK technique. However, in some cases that single data source could not be sufficient for detection of that technique. And hence, the visibility score based on the number of data sources needs to be adjusted.
 - The quality of a particular data source is considered too low to be useful for visibility.
+  - With the power of an EQL query, you can influence which data sources are included in the process of auto-generating visibility. For example, to exclude data sources with low data quality. For more info see: [Customize the rough visibility score](eql##customize-the-rough-visibility-score).
 - You do have a certain level of visibility on a technique. But this is based on a data source currently not mentioned within MITRE ATT&CK for that particular technique.
+Visibility scores are rated from 0 to 4. The explanation of the scores can be found here: [visibility scores](Visibility-scoring). Use the score that fits best. It is possible to have multiple scores per technique that apply to different kind of systems using the [`applicable_to`](YAML-administration-techniques_v1_2#visibility-object) property. In addition, you can keep track of changes in the scores by having multiple [`score` objects](YAML-administration-techniques_v1_2#score-object) within a [`score_logbook`](YAML-administration-techniques_v1_2#visibility-object)
 
-Visibility scores are rated from 0 to 4. The explanation on the scores can be found here: [visibility scoring](Visibility-scoring). Use the score that fits best.
 
 ### Visibility coverage
 
-Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on the technique administration in the [YAML file](YAML-administration-techniques_v1_1). The [visibility scores](Visibility-scoring#visibility-scores) defined in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your visibility coverage:
+Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on the [technique administration in the YAML file](YAML-administration-techniques_v1_2). The [visibility scores](Visibility-scoring#visibility-scores) defined in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your visibility coverage:
 ```
 python dettect.py v -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml -l
 ```
 
-### Determine your detection coverage
+###  Auto-update visibility scores and the use of the `score_logbook`
+The below is purely hypothetical to explain the effect of adding a data source to your data source administration file and the concept of the `score_logbook`.
 
-Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on [detection scores](Detection-scoring) you have [determined](Detection-coverage) per technique in the [YAML administration file](YAML-administration-techniques_v1_1). The detection scores in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your detection coverage:
+Because we added the data source "Process use of Network" on 2019-07-30 within the [data source administration file](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-endpoints.yaml), we gained more visibility. We can then choose to automatically update our rough visibility scores in our technique administration YAML file using the comment below. Note that manually assigned visibility scores will not be overwritten without your approval and backups are created. Among others, there is also an option to compare every visibility score eligible for an update and then approve or reject the update.
+```
+python dettect.py ds -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml --update
+```
+
+When we, after the update, have a look at for example the ATT&CK technique T1189/Drive-by Compromise in the sample [technique administration file](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/techniques-administration-endpoints.yaml), the rough visibility score increased from 2 to level 3. This change in visibility is recorded in the `score_logbook` within a new `score` object.
+
+Also, this gain in visibility allowed us (again hypothetical) to improve our detection for that technique and hence increase the detection score from 1 to level 3. This chance is also recorded in a `score` object. See below:
+
+```YAML
+- technique_id: T1189
+  technique_name: Drive-by Compromise
+  detection:
+    applicable_to: [all]
+    location: [SIEM UC 123, Tool Model Y]
+    comment: ''
+    score_logbook:
+    - date: 2019-08-05
+      score: 3
+      comment: 'This detection was improved due to the availability of the new log source Process use of network'
+    - date: 2018-11-01
+      score: 1
+      comment: ''
+  visibility:
+    applicable_to: [all]
+    comment: ''
+    score_logbook:
+    - date: 2019-07-30
+      score: 2
+      comment: 'New data source: Process use of network'
+      auto_generated: true
+    - date: 2019-03-01
+      score: 1
+      comment: ''
+      auto_generated: true
+```
+
+Another use-case for the auto-update is when MITRE ATT&CK introduced new techniques, makes changes in the data source listed for a technique or introduces new data sources.
+
+### Score detection and determine your detection coverage
+
+Start with manually determining your detection score per technique in the [technique administration YAML file](YAML-administration-techniques_v1_2). Detection scores are rated from -1 to 5. The explanation of the scores can be found here: [detection scores](Detection-scoring). Use the score that fits best. It is possible to have multiple scores per technique that apply to different kind of systems using the [`applicable_to`](YAML-administration-techniques_v1_2#detection-object) property. In addition, you can keep track of changes in the scores by having multiple [`score` objects](YAML-administration-techniques_v1_2#score-object) within a [`score_logbook`](YAML-administration-techniques_v1_2#detection-object)
+
+
+A next step can be to generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on your scores you have [determined](Detection-coverage) per technique in the [YAML administration file](YAML-administration-techniques_v1_2). The detection scores in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your detection coverage:
 ```
 python dettect.py d -ft sample-data/techniques-administration-endpoints.yaml -l
 ```
@@ -125,9 +173,9 @@ python dettect.py d -ft sample-data/techniques-administration-endpoints.yaml -l
 
 ### Threat actor group heat map
 
-Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on threat actor group data in ATT&CK. Or your own threat actor data stored in a [YAML file](YAML-administration-groups). Please note that like all data, there is bias. As very well explained by MITRE: [Building an ATT&CK Sightings Ecosystem](https://medium.com/mitre-attack/building-an-attack-sightings-ecosystem-b43d52cac151).
+Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file based on threat actor group data in ATT&CK. Or your threat actor data stored in a [YAML file](YAML-administration-groups).
 
-The below-generated layer file contains a heat map based on all threat actor data within ATT&CK. The darker the colour in the heat map, the more often the technique is being used among groups:
+The below-generated layer file contains a heat map based on all threat actor data within ATT&CK. The darker the colour in the heat map, the more often the technique is being used among groups. Please note that like all data, there is bias. As very well explained by MITRE: [Building an ATT&CK Sightings Ecosystem](https://medium.com/mitre-attack/building-an-attack-sightings-ecosystem-b43d52cac151).
  - `python dettect.py g`
 
 <img src="images/example_groups.png" alt="DeTT&CT - Groups heat map">

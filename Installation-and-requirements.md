@@ -1,19 +1,19 @@
 The DeTT&CT framework consists of a Python tool, YAML administration files and a description on how to administrate and score the different aspects.
 
-We provide a [Docker](#docker) image and file for DeTT&CT, or it can be installed [locally](#local-installation).
+We provide a [Docker](#docker) image and Dockerfile for DeTT&CT, or it can be installed [locally](#local-installation).
 
 ## Docker
 First, make sure to have [Docker](https://www.docker.com/get-started) available on your system.
 
 You can choose to get the DeTT&CT docker image from Docker Hub or build it yourself.
 
-Contents:
-- [Get the image](#Image)
-  - [Get your image from Docker Hub](#Get-your-image-from-Docker-Hub)
-  - [Building the image yourself](#Building-the-image-yourself)
-- [Run the DeTT&CT image and interact with your container](#Run-the-DeTTCT-image-and-interact-with-your-container)
-  - [Run/start the image](#Runstart-the-image)
-- [Upgrade to new Docker image](#Upgrade-to-new-Docker-image)
+**Content**
+- [Get the image](#image)
+  - [Get your image from Docker Hub](#get-your-image-from-docker-hub)
+  - [Building the image yourself](#building-the-image-yourself)
+- [Run the DeTT&CT image and interact with your container](#run-the-dettct-image-and-interact-with-your-container)
+  - [Run/start the image](#runstart-the-image)
+- [Upgrade to a new Docker image](#upgrade-to-a-new-docker-image)
 
 ### Image
 #### Get your image from Docker Hub
@@ -32,30 +32,39 @@ Within this directory, you can put your data source, technique and group YAML ad
 Within this directory, the output files from DeTT&CT are written. Such as ATT&CK Navigator layer files.
 
 #### Run/start the image
-- Execute the appropriate  command to run the image and mount the input and output directories. *The `-v` flag should create the "input" and "output" directories on the host they do not yet exist. If not, you have to create them manually.* **Make sure to remove the namespace "rabobankcdc" when you have built the image yourself.**
+When running the image take into account the following:
+  - The `-v` flag should create the "input" and "output" directories on the host if they do not yet exist. If not, you have to create them manually.
+  - Make sure to remove the namespace "rabobankcdc" when you have built the image yourself.
+  - Make sure that you allow sharing of drives between Docker and your host system ([Windows](https://docs.docker.com/docker-for-windows/#shared-drives), [Mac](https://docs.docker.com/docker-for-mac/#file-sharing)).
+---
+Execute the appropriate command to run the image and mount the input and output directories:
+
   - Linux and MacOS: `docker run -v $(pwd)/output:/opt/DeTTECT/output -v $(pwd)/input:/opt/DeTTECT/input --name dettect -it rabobankcdc/dettect:latest /bin/bash`
   - Windows (cmd.exe): `docker run -v %cd%/output:/opt/DeTTECT/output -v %cd%/input:/opt/DeTTECT/input --name dettect -it rabobankcdc/dettect:latest /bin/bash`
   - PowerShell: `docker run -v ${PWD}/output:/opt/DeTTECT/output -v ${PWD}/input:/opt/DeTTECT/input --name dettect -it rabobankcdc/dettect:latest /bin/bash`
 
-- Start the container when it is no longer running: `docker start -i dettect` (this should bring you straight back into the container with an interactive Bash shell)
+Start the container when it is no longer running (this should bring you straight back into the container with an interactive Bash shell)
+ - `docker start -i dettect`
 
-### Upgrade to new Docker image
+### Upgrade to a new Docker image
 Execute the following steps to upgrade to a new version of DeTT&CT. Please note that the removal of the old container and corresponding image will **not** result in the removal of the input and output directory on your host. So, you can keep using the same input and output directory after the upgrade.
 
-1. Stop the old container when running: `docker stop dettect`
+1. Stop the old container when its running: `docker stop dettect`
 2. Remove the old container: `docker rm dettect`
 3. Remove the old image. If you have built the image locally, remove "rabobankcdc/" from the image name: `docker image rm rabobankcdc/dettect`
-4. [Pull](#Get-your-image-from-Docker-Hub) or [Build](#Building-the-image-yourself) the new Docker image.
-5. [Run](#Run-the-DeTTCT-image-and-interact-with-your-container) the new Docker image.
+4. [Pull](#get-your-image-from-docker-hub) or [Build](#building-the-image-yourself) the new Docker image.
+
+5. [Run](#runstart-the-image) the new Docker image.
 
 ## Local installation
 #### Requirements
 
 - Python 3.6 and higher
-- Have the following Python packages installed with its appropriate version: `attackcti`, `simplejson`, `PyYAML`,
+- Have the following Python packages installed with its appropriate version: `attackcti`, `simplejson`, `ruamel.yaml`,
   `plotly`, `pandas` and `xlsxwriter`. See below on how to perform the installation using the `requirements.txt` file.
 
 #### Installation
 
 1. `git clone https://github.com/rabobank-cdc/DeTTECT`
 2. `pip install -r requirements.txt`
+

@@ -2,23 +2,23 @@ In this YAML file you can administrate your detection and visibility scores per 
 
 Sample file: [techniques-administration-endpoints.yaml](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/techniques-administration-endpoints.yaml)
 
-Current version: version [1.1](YAML-administration-techniques_v1_1)
+Current version: version [1.2](YAML-administration-techniques_v1_2)
 
 **File content:**
 
-|Name|Type|Required|Description|
-|---|---|---|---|
-|version|string|yes|Version of this technique administration file. The current version is 1.0.|
-|file_type|string|yes|Used to indicate what type of YAML file it is. Possible values: data-source-administration, technique-administration and group-administration. For techniques administration the value should be: techniques-administration.|
-|name|string|yes|Describes for what type of assets you are describing the techniques for. E.g. "endpoints".|
-|platform|string|yes|Indicates the type of platform you are describing the techniques for. Possible values in the list are the MITRE ATT&CK platform values: all, Linux, macOS, Windows.|
-|techniques|list with technique objects|yes|Administration of detection and visibility for each technique. See the description of the technique object below.|
+| Name       | Type                        | Required | Description                                                                                                                                                                                                                  |
+|:-----------|:----------------------------|:---------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| version    | string                      | yes      | Version of this technique administration file. The current version is 1.0.                                                                                                                                                   |
+| file_type  | string                      | yes      | Used to indicate what type of YAML file it is. Possible values: data-source-administration, technique-administration and group-administration. For techniques administration the value should be: techniques-administration. |
+| name       | string                      | yes      | Describes for what type of assets you are describing the techniques for. E.g. endpoints.                                                                                                                                     |
+| platform   | string                      | yes      | Indicates the type of platform you are describing the techniques for. Possible values in the list are the MITRE ATT&CK platform values: all, Linux, macOS, Windows.                                                          |
+| techniques | list with technique objects | yes      | Administration of detection and visibility for each technique. See the description of the technique object below.                                                                                                            |
 
 **Technique object:**
 
 |Name|Type|Required|Description|
 |---|---|---|---|
-|technique_id|string|yes|The technique ID according to MITRE ATT&CK. E.g. "T1179."|
+|technique_id|string|yes|The technique ID according to MITRE ATT&CK. E.g. T1179.|
 |detection|detection object|yes|Detection object containing information on the detection and score. See the description of the detection object below.|
 |visibility|visibility object|yes|Visibility object containing the visibility score. See the description of the visibility object below.|
 

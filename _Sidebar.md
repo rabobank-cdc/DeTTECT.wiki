@@ -8,13 +8,17 @@
    - [Local installation](Installation-and-requirements#local-installation)
 4. [Getting started / How to](Getting-started)
    - [`dettect.py` - help texts](Help-texts)
+   - [EQL - exclude/include YAML objects](EQL)
 5. [Changelog](Changelog)
 6. [Future developments](Future-dev)
 
 **Data sources**
 ---
 
-1. [Description](Data-sources)
+1. [Introduction](Data-sources)
+   - [What information can be recorded](Data-sources#what-information-can-be-recorded)
+   - [Visualise in the ATT&CK Navigator](Data-sources#visualise-in-the-attck-navigator)
+   - [Excel output](Data-sources#excel-output)
 2. [Data quality](Data-quality)
 3. [Scoring data quality](Data-quality-scoring)
 4. [Improvement graph](Data-sources-graph)
@@ -22,26 +26,37 @@
 **Visibility Coverage**
 ---
 
-1. [Description](Visibility-coverage)
+1. [Introduction](Visibility-coverage)
+   - [Getting started](Visibility-coverage#getting-started)
+   - [What information can be recorded](Visibility-coverage#what-information-can-be-recorded)
+   - [Visualise in the ATT&CK Navigator](Visibility-coverage#visualise-in-the-attck-navigator)
+   - [Excel output](Visibility-coverage#excel-output)
 2. [Scoring visibility](Visibility-scoring)
+3. [Improvement graph](Visibility-graph)
 
 **Detection coverage**
 ---
 
-1. [Description](Detection-coverage)
+1. [Introduction](Detection-coverage)
+   - [Getting started](Detection-coverage#getting-started)
+   - [What information can be recorded](Detection-coverage#what-information-can-be-recorded)
+   - [Visualise in the ATT&CK Navigator](Detection-coverage#visualise-in-the-attck-navigator)
+   - [Excel output](Detection-coverage#excel-output)
 2. [Scoring detection](Detection-scoring)
 3. [Improvement graph](Detection-graph)
 
 **Threat actor group mapping**
 ---
 
-1. [Description](Threat-actor-group-mapping)
+1. [Introduction](Threat-actor-group-mapping)
+   - [What information can be recorded](Threat-actor-group-mapping#visualise-in-the-attck-navigator)
+   - [Visualise in the ATT&CK Navigator](Threat-actor-group-mapping#what-information-can-be-recorded)
 
 **YAML administration files**
 -------------------------
 
 1. [Introduction](YAML-introduction)
 2. [Data sources](YAML-administration-data-sources)
-3. [Techniques](YAML-administration-techniques_v1_1)
+3. [Techniques](YAML-administration-techniques_v1_2)
 4. [Groups](YAML-administration-groups)
 

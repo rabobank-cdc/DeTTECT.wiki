@@ -1,4 +1,4 @@
-DeTT&CT describes five different data quality dimensions: `device completeness`, `data completeness`, `timeliness`, `consistency` and `retention`. These dimensions are explained in the table below: [data quality dimensions](Data-quality-scoring#Data-quality-dimensions).
+DeTT&CT describes five different data quality dimensions: `device completeness`, `data completeness`, `timeliness`, `consistency` and `retention`. These dimensions are explained in the table below: [data quality dimensions](#data-quality-dimensions).
 
 Scoring your data quality means scoring each of these dimensions for every data source you have. ATT&CK has defined around 50 different types of data sources, which we included in this framework. The [scoring table](Data-quality-scoring#Data-quality-scores) will guide you in scoring. The scoring tables are also included in the following Excel file: [scoring_table.xlsx](https://github.com/rabobank-cdc/DeTTECT/raw/master/scoring_table.xlsx).
 

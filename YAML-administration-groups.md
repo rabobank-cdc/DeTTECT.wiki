@@ -4,16 +4,16 @@ Sample file: [groups.yaml](https://github.com/rabobank-cdc/DeTTECT/blob/master/s
 
 Current version: version 1.0
 
-**File content:**
+## File content
 
-| Name      | Type                    | Required | Description                                                                                                                                                                                                              |
-|:----------|:------------------------|:---------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| version   | string                  | yes      | Version of this group administration file. The current version is 1.0.                                                                                                                                                       |
-| file_type | string                  | yes      | Used to indicate what type of YAML file it is. Possible values: data-source-administration, technique-administration and group-administration. For data source administration the value should be: group-administration. |
-| groups    | list with group objects | yes      | Contains all the information on threat actor groups. See the description of the group object below.                                                                                                                      |
+| Name      | Type                    | Required | Description                                                                                                                                                                                                                |
+|:----------|:------------------------|:---------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| version   | string                  | yes      | Version of this group administration file. The current version is 1.0.                                                                                                                                                     |
+| file_type | string                  | yes      | Used to indicate what type of YAML file it is. Possible values: data-source-administration, technique-administration and group-administration. For data source administration the value should be: `group-administration`. |
+| groups    | list with group objects | yes      | Contains all the information on threat actor groups. See the description of the [group object](#Group-object).                                                                                                             |
 
 
-**Group object:**
+## Group object
 
 | Name         | Type                                                    | Required | Description                                                                                                                                                                                                                                                                                             |
 |:-------------|:--------------------------------------------------------|:---------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
