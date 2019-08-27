@@ -1,4 +1,4 @@
-For blue teams it is crucial to know what data log sources you have, what the quality is, and if it can be used to perform data analytics. Having that, you can know if you can find certain attacker behaviours (which make themselves visible in one or more log sources) or if you can build new detections.
+For blue teams it is crucial to know what data (log) sources you have, what the quality is, and if it can be used in data analytics. Having that, you know if you can find certain attacker behaviours (which make themselves visible in one or more data sources) or if you can build new detections.
 
 One of the first steps in using DeTT&CT is making an inventory of your data sources by scoring (as explained [here](data-quality-scoring) and [here](Getting-started#add-data-sources-and-score-data-quality)) the data quality (described [here](data-quality)). ATT&CK has defined around 50 different types of data sources, which we included in this framework.
 

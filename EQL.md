@@ -19,7 +19,7 @@ Within DeTT&CT, EQL provides you powerful options to exclude or include particul
 - [Examples](#examples)
   - [Only include detections implemented at a specific location](#only-include-detections-implemented-at-a-specific-location)
   - [Exclude detections with a low score](#exclude-detections-with-a-low-score)
-  - [Customize the rough visibility score](#customize-the-rough-visibility-score)
+  - [Customise the rough visibility score](#customise-the-rough-visibility-score)
   - [Visualise improvements in detection coverage over time](#visualise-improvements-in-detection-coverage-over-time)
 - [Schema](#schema)
   - [Data sources](#data-sources)
