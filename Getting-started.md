@@ -113,12 +113,12 @@ Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator)
 
 #### Score visibility
 
-A next step can be to [determine](Visibility-coverage) the exact visibility per technique. To help you with this, you can generate a techniques administration YAML file based on your data sources administration which will provide you with rough visibility scores:
+A next step can be to [determine](Visibility-coverage) the exact visibility per technique. To help you with this, you can generate a techniques administration YAML file based on your data source administration, which will provide you with rough visibility scores:
 ```
 python dettect.py ds -fd sample-data/data-sources-endpoints.yaml -y
 ```
 
-Within the resulting YAML file, you can adjust the visibility score per technique based on expert knowledge and the previously defined quality of your data sources (in this same YAML file you can also score detection). There are several reasons why manual scoring is required. For example:
+Within the resulting YAML file, you can choose to adjust the visibility score per technique based on expert knowledge and the previously defined quality of your data sources (in this same YAML file you can also score detection). There are several reasons why manual scoring can be required. For example:
 - You may have 1 data source available from the total 3 data sources mentioned within a particular ATT&CK technique. However, in some cases that single data source could not be sufficient for detection of that technique. And hence, the visibility score based on the number of data sources needs to be adjusted.
 - The quality of a particular data source is considered too low to be useful for visibility.
   - With the power of an EQL query, you can influence which data sources are included in the process of auto-generating visibility scores. For example, to exclude data sources with low data quality. For more info see: [Customize the rough visibility score](eql#customise-the-rough-visibility-score).
