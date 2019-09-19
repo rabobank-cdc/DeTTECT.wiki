@@ -1,3 +1,10 @@
+### Version 1.2.1
+*Released 2019-09-19*
+- Fixed a bug within the YAML visibility update functionality.
+- Improved the way how EQL is integrated into DeTT&CT.
+- Fixed the metadata within the sample file `data-sources-endpoints.yaml` for the data source "Process command-line parameters".
+
+
 ### Version 1.2.0
 *Released 2019-08-22*
 - **Visibility/Detection score logbook**<br> It is now possible to keep track of changes in the visibility and detection score for a particular ATT&CK technique. We have therefore introduced [version 1.2](YAML-administration-techniques_v1_2) of the techniques administration YAML file:
