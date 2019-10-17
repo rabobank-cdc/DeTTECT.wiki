@@ -1,3 +1,11 @@
+### Version 1.2.2
+*Released 2019-10-17*
+- Added two new health checks for the data source administration YAML:
+  - check on invalid technique IDs in the 'exceptions' list.
+  - check on an empty or invalid value for 'platform'.
+
+- Fixed issue #13 reported by @hRun that caused a crash when having empty technique ID entries within the 'exceptions' list of a data source administration YAML file.
+
 ### Version 1.2.1
 *Released 2019-09-19*
 - Fixed a bug within the YAML visibility update functionality.
