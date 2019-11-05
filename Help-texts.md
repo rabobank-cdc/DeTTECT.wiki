@@ -154,7 +154,7 @@ optional arguments:
 ```
 usage: dettect.py group [-h] [-g GROUPS] [-o OVERLAY]
                         [-t {group,visibility,detection}] [--software-group]
-                        [-p {all,Linux,macOS,Windows}]
+                        [-p {all,Windows,Linux,macOS,AWS,GCP,Azure,Azure AD,Office 365,SaaS}]
                         [-s {attack,pre-attack}] [-sd SEARCH_DETECTION]
                         [-sv SEARCH_VISIBILITY] [--all-scores] [--health]
 
@@ -184,7 +184,7 @@ optional arguments:
                         techniques the software supports (does not influence
                         the scores). If overlay group(s) are provided, only
                         software related to those group(s) are included
-  -p {all,Linux,macOS,Windows}, --platform {all,Linux,macOS,Windows}
+  -p {all,Windows,Linux,macOS,AWS,GCP,Azure,Azure AD,Office 365,SaaS}, --platform {all,Windows,Linux,macOS,AWS,GCP,Azure,Azure AD,Office 365,SaaS}
                         specify the platform (default = Windows)
   -s {attack,pre-attack}, --stage {attack,pre-attack}
                         specify the stage (default = attack)
@@ -197,7 +197,7 @@ optional arguments:
   --all-scores          include all 'score' objects from the 'score_logbook'
                         in the EQL search. The default behaviour is to only
                         include the most recent 'score' objects
-  --health              check the technique YAML file for errors
+  --health              check the YAML file(s) for errors
 ```
 
 ### Generic

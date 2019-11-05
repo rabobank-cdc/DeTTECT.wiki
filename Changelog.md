@@ -1,3 +1,13 @@
+### Version 1.2.3
+*Released 2019-11-05*
+- Added the new data sources introduced with the ATT&CK October update to the sample-data file:
+  - AWS CloudTrail logs, AWS OS logs, Azure OS logs, Azure activity logs, OAuth audit logs, Office 365 account logs, Office 365 audit logs, Office 365 trace logs, Stackdriver logs.
+- Added support for new the platforms introduced with the ATT&CK October update: AWS, GCP, Azure, Azure AD, Office 365, SaaS.
+- Added support for using multiple platform values in the data sources administration and techniques administration files.
+- Added a health check for an empty or invalid 'platform' value in the techniques administration file.
+- Updated to support the ATT&CK Navigator layer version 2.2.
+- A small bug fix in the health check
+
 ### Version 1.2.2
 *Released 2019-10-17*
 - Added two new health checks for the data source administration YAML:
