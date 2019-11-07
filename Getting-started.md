@@ -72,7 +72,9 @@ When you have the right data sources with sufficient data quality, and when it i
 
 ### Examples
 
-Below are some examples to further explain how to use the framework. We also wrote a [blog](https://split.to/FkqwE7U) with an introduction on ATT&CK and how to get started with DeTT&CT.
+Below are some examples to further explain how to use the framework. You can also check out our [talk](https://www.youtube.com/watch?v=_kWpekkhomU) at hack.lu 2019, and we wrote a blog with an introduction on ATT&CK and how to get started with DeTT&CT:
+- [mbsecure.nl/blog/2019/5/dettact-mapping-your-blue-team-to-mitre-attack](https://www.mbsecure.nl/blog/2019/5/dettact-mapping-your-blue-team-to-mitre-attack) or
+- [siriussecurity.nl/blog/2019/5/8/mapping-your-blue-team-to-mitre-attack](https://www.siriussecurity.nl/blog/2019/5/8/mapping-your-blue-team-to-mitre-attack).
 
 Two general comments we would like to make:
 - Use the tool in the way it works best for you. For example, scoring every single technique within the ATT&CK Matrix can be a lot of work. Therefore you may only score what you know at that time and what you want to communicate with others or want to verify/compare.
