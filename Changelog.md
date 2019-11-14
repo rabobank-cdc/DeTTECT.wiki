@@ -1,3 +1,10 @@
+### Version 1.2.4
+*Released 2019-11-14*
+
+Fixes for two small bugs that resulted in:
+- An invalid Navigator layer file for a group/threat actor heat map, or when overlaid with a group, visibility or detection coverage.
+- A crash when generating a Group Navigator layer file overlaid with a non-existing ATT&CK Group.
+
 ### Version 1.2.3
 *Released 2019-11-05*
 - Added the new data sources introduced with the ATT&CK October update to the sample-data file:
