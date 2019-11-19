@@ -1,3 +1,10 @@
+### Version 1.2.5
+*Released 2019-11-19*
+
+Fixes for two bugs related to the data source administration YAML file:
+- Using 'all' for key-value pair 'platform' to generate a technique administration YAML file did not work.
+- EQL searches on data source YAML files were broken.
+
 ### Version 1.2.4
 *Released 2019-11-14*
 
