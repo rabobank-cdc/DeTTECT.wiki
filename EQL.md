@@ -33,9 +33,6 @@ When including/excluding certain YAML objects take into account that the result 
 #### Including historic scores / `--all-scores`
 When you want to visualise how detection/visibility scores looked like in a certain period (e.g. to show how you have improved) using visuals created in the ATT&CK navigator. Be sure to use the option `--all-scores`. Otherwise only the most recent scores will be included in the EQL query. So, looking back in time use the options `--all-scores`.
 
-#### Custom YAML key-value pairs
-Searching on YAML key-value pairs you have added yourself to a techniques administration file, is not supported. It is supported for data source YAML administration files.
-
 #### Group YAML file
 We have no support, yet, for performing EQL queries on Group YAML files.
 

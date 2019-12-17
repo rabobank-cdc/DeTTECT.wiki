@@ -2,7 +2,7 @@ What is the quality of the data? If the quality of your data is poor, either it 
 
 ### Data quality dimensions
 
-DeTT&CT describes five different [data quality dimensions](Data-quality-scoring#Data-quality-dimensions): `device completeness`, `data completeness`, `timeliness`, `consistency` and `retention`. Scoring your data quality means scoring each of these dimensions for every data source you have. The [scoring table](Data-quality-scoring#Data-quality-score) will guide you in scoring.
+DeTT&CT describes five different [data quality dimensions](Data-quality-scoring#Data-quality-dimensions): `device completeness`, `data field completeness`, `timeliness`, `consistency` and `retention`. Scoring your data quality means scoring each of these dimensions for every data source you have. The [scoring table](Data-quality-scoring#Data-quality-score) will guide you in scoring.
 
 The administration of your data sources can be done in YAML files and is described in [YAML administration data sources](YAML-administration-data-sources).
 

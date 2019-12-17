@@ -40,7 +40,7 @@ When using the interactive mode, a menu will be shown that allows you to browse 
 ```
                   -= DeTT&CT =-
 -- Detect Tactics, Techniques & Combat Threats --
-                  version 1.2.5
+                  version 1.2.6
 
 Select a mode:
 1. Data source mapping
@@ -115,9 +115,9 @@ Generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator)
 
 #### Score visibility
 
-A next step can be to [determine](Visibility-coverage) the exact visibility per technique. To help you with this, you can generate a techniques administration YAML file based on your data source administration, which will provide you with rough visibility scores:
+A next step can be to [determine](Visibility-coverage) the exact visibility per technique. To help you with this, you can generate a techniques administration YAML file based on your data source administration, which will provide you with rough visibility scores. By default the argument `--yaml` will only include techniques in the resulting YAML for which the visibility score is greater than 0. To include all ATT&CK techniques that apply to the platform(s) specified in the data source YAML file, add the argument: `--yaml-all-techniques`.
 ```
-python dettect.py ds -fd sample-data/data-sources-endpoints.yaml -y
+python dettect.py ds -fd sample-data/data-sources-endpoints.yaml --yaml
 ```
 
 Within the resulting YAML file, you can choose to adjust the visibility score per technique based on expert knowledge and the previously defined quality of your data sources (in this same YAML file you can also score detection). There are several reasons why manual scoring can be required. For example:

@@ -63,6 +63,11 @@ optional arguments:
   -y, --yaml            generate a technique administration YAML file with
                         visibility scores based on the number of available
                         data sources
+  -ya, --yaml-all-techniques
+                        include all ATT&CK techniques in the generated YAML
+                        file (when the argument -y, --yaml) is provided) that
+                        are apply to the platform(s) specified in the data
+                        source YAML file
   -u, --update          update the visibility scores within a technique
                         administration YAML file based on changes within any
                         of the data sources. Past visibility scores are
@@ -70,6 +75,7 @@ optional arguments:
                         assigned scores are not updated without your approval.
                         The updated visibility scores are calculated in the
                         same way as with the option: -y, --yaml
+  --health              check the YAML file(s) for errors
 ```
 
 ### Visibility

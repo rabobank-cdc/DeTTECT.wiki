@@ -1,3 +1,22 @@
+### Version 1.2.6
+*Released 2019-12-17*
+
+- It is now possible to perform an EQL search on custom key-value pairs of a technique administration YAML file.
+- Added new functionality to support a platform key-value pair in a [group YAML file](YAML-administration-groups#file-content).
+- Added a new feature to the data source menu to include all ATT&CK techniques in the generated YAML file (when the argument -y, --yaml is provided) that apply to the platform(s) specified in the data source YAML file:
+  - `--yaml-all-techniques`
+- Revoked ATT&CK STIX objects are now removed from the results that are retrieved from the ATT&CK TAXII server.
+- Added new functionality to make sure the metadata in a Navigator layer file is compliant with the expected data structure.
+- Upgraded all used Python packages to their latest version.
+- Several other small improvements.
+- Health checks:
+  - Added a check for when the data source YAML administration file is missing one of the ATT&CK data sources.
+  - Added a check for an empty item in the key-value pair 'location' (in a detection) and 'applicable_to'.
+- Bug fixes:
+  - A bug that could result in an invalid message in the Excel for a missing ATT&CK data source.
+  - An Excel export for a technique administration YAML file would cause a crash when having an empty/None value for a detection or visibility comment. Reported by @Sreeman.
+  - Within specific circumstances a wrong colour for visibility was used when detection coverage is overlaid with visibility. Reported by @Sreeman.
+
 ### Version 1.2.5
 *Released 2019-11-19*
 

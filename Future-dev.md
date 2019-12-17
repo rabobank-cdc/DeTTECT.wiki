@@ -6,7 +6,7 @@ See below the list of possible future developments.
   - [x]  ~~Ignore data sources with poor quality in the logic to derive the rough visibility on ATT&CK techniques.~~
      - ~~(*With the introduction of EQL queries, this can be influenced by the user in multiple ways.*)~~
   - [x]  ~~Allow for updating your visibility scores (within the technique administration YAML file) based on modifications made in your data source administration.~~
-- Changelog:
+- Scoring changelog:
   - [x]  ~~Have a changelog for recording any notable changes in your scores for visibility, detection~~ and data source quality.
   - [ ]  Have those changes for (possible) improvements be reflected in the graphs for detections and data sources.
 - ~~Groups:~~
@@ -19,7 +19,7 @@ See below the list of possible future developments.
   - [x]  ~~Create an option within the tool to migrate an old administration YAML file version to a new version (such as adding specific key-value pairs).~~
 - MITRE ATT&CK updates
   - [ ]  Have a smart way of knowing what to update in your data source and technique administration files once MITRE publishes updates.
-  - [ ]  Data sources: check for missing data sources in data sources administration files.
+  - [x]  ~~Data sources: check for missing data sources in data sources administration files.~~
 - Minimal visibility
   - [ ]  Integrate information into the framework on what a minimal set of visibility for a technique should be, before you can say to have useful visibility (e.g. technique X requires at least to have visibility on process monitoring, process command line monitoring and DLL monitoring).
 - Protective controls
