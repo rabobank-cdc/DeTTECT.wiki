@@ -14,8 +14,8 @@
   - Added a check for an empty item in the key-value pair 'location' (in a detection) and 'applicable_to'.
 - Bug fixes:
   - A bug that could result in an invalid message in the Excel for a missing ATT&CK data source.
-  - An Excel export for a technique administration YAML file would cause a crash when having an empty/None value for a detection or visibility comment. Reported by @Sreeman.
-  - Within specific circumstances a wrong colour for visibility was used when detection coverage is overlaid with visibility. Reported by @Sreeman.
+  - An Excel export for a technique administration YAML file would cause a crash when having an empty/None value for a detection or visibility comment. Reported by @Sreemanshanker.
+  - Within specific circumstances a wrong colour for visibility was used when detection coverage is overlaid with visibility. Reported by @Sreemanshanker.
 
 ### Version 1.2.5
 *Released 2019-11-19*
