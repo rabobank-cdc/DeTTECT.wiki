@@ -1,3 +1,15 @@
+### Version 1.2.7
+*Released 2020-02-10*
+
+- The automatic scoring of visibility (based on the number of available data sources) is now more accurate. This was mainly necessary after the introduction of the cloud platforms and data sources in the 2019 October ATT&CK update.
+  - On [this](Data-sources-per-platform) page you can find which data sources are applicable per platform. We created this specifically for DeTT&CT and is thus not part of ATT&CK.
+- Upgraded all used Python packages to their latest version.
+- Several small improvements.
+- Bug fixes:
+  - A data source administration YAML file without the `exceptions` key-value pair resulted in an error. Reported by @s4vgR.
+  - A group YAML file without the `software_id` key-value pair resulted in an error. Reported by @mavjs.
+  - Within specific circumstances, an invalid health error message was shown.
+
 ### Version 1.2.6
 *Released 2019-12-17*
 
@@ -55,7 +67,6 @@ Fixes for two small bugs that resulted in:
 - Improved the way how EQL is integrated into DeTT&CT.
 - Fixed the metadata within the sample file `data-sources-endpoints.yaml` for the data source "Process command-line parameters".
 
-
 ### Version 1.2.0
 *Released 2019-08-22*
 - **Visibility/Detection score logbook**<br> It is now possible to keep track of changes in the visibility and detection score for a particular ATT&CK technique. We have therefore introduced [version 1.2](YAML-administration-techniques_v1_2) of the techniques administration YAML file:
@@ -75,9 +86,11 @@ Fixes for two small bugs that resulted in:
   - You can influence the way how data sources (based on their characteristics you have administrated) are excluded or included in the process to draft a rough overview of your visibility coverage.
 
   Be aware that the option `'-a, --applicable'` has been removed and is now replaced by an EQL query. For example, to only include 'client endpoints' the EQL query for that is:
+
   ```shell
   --search-detection "techniques where arrayContains(detection.applicable_to, 'client endpoints')"
   ```
+
   More information on how to use EQL within DeTT&CT is provided [here](EQL).
 
 - **Several smaller improvements**
@@ -116,10 +129,10 @@ Fixes for two small bugs that resulted in:
   - Added the key-value pair `applicable_to` to the `detection` and `visibility` object. This allows you to specify a list of the type of system(s) to which it applies. For example: crown jewel X, endpoints, etc. You can use the value `['all']` to have the detection or visibility be applicable to all type of systems.
   - Added the key-value pair `technique_name`, containing the techniques' name (e.g. "Process Injection"), to every technique ID.
 
-
   Older technique administration files can be automatically upgraded to this new version. DeTT&CT will prompt you on this if an upgrade is available.
 
 - **Excel output**<br><br>It is now possible to export your technique administration for visibility and detections to Excel:
+
 ```
 python dettect.py d -ft sample-data/techniques-administration-endpoints.yaml -fd sample-data/data-sources-endpoints.yaml --excel
 File written: output/techniques.xlsx

@@ -2,7 +2,23 @@ At this section you will find instructions on [how to start using the framework]
 
 The Python tool supports two modes:
 - [Command line](#command-line)
-- [Interactive menu for easy usage](#interactive-menu)
+- [Interactive menu](#interactive-menu)
+- [How to use the framework](#how-to-use-the-framework)
+  - [Definitions](#definitions)
+    - [Data source](#data-source)
+    - [Visibility](#visibility)
+    - [Detection](#detection)
+  - [Examples](#examples)
+    - [Add data sources and score data quality](#add-data-sources-and-score-data-quality)
+    - [Map data sources](#map-data-sources)
+    - [Score visibility](#score-visibility)
+    - [Visibility coverage](#visibility-coverage)
+    - [Auto-update visibility scores and the use of the `score_logbook`](#auto-update-visibility-scores-and-the-use-of-the-scorelogbook)
+    - [Score detection and determine your detection coverage](#score-detection-and-determine-your-detection-coverage)
+    - [Threat actor group heat map](#threat-actor-group-heat-map)
+    - [Compare group or red team exercise with detection/visibility coverage](#compare-group-or-red-team-exercise-with-detectionvisibility-coverage)
+    - [Compare visibility and detection coverage](#compare-visibility-and-detection-coverage)
+    - [Which data source are covering the most techniques?](#which-data-source-are-covering-the-most-techniques)
 
 
 ## Command line
@@ -40,7 +56,7 @@ When using the interactive mode, a menu will be shown that allows you to browse 
 ```
                   -= DeTT&CT =-
 -- Detect Tactics, Techniques & Combat Threats --
-                  version 1.2.6
+                  version 1.2.7
 
 Select a mode:
 1. Data source mapping
@@ -82,21 +98,29 @@ Two general comments we would like to make:
 
 
 **Content:**
-- [Add data sources and score data quality](#add-data-sources-and-score-data-quality)
-- [Map data sources](#map-data-sources)
-- [Score visibility](#score-visibility)
-- [Visibility coverage](\#visibility-coverage)
-- [Auto-update visibility scores and the use of the `score_logbook`](#auto-update-visibility-scores-and-the-use-of-the-score_logbook)
-- [Score detection and determine your detection coverage](#score-detection-and-determine-your-detection-coverage)
-- [Threat actor group heat map](#threat-actor-group-heat-map)
-- [Compare group or red team exercise with detection/visibility coverage](#compare-group-or-red-team-exercise-with-detectionvisibility-coverage)
-- [Compare visibility and detection coverage](#compare-visibility-and-detection-coverage)
-- [Which data source are covering the most techniques?](#which-data-source-are-covering-the-most-techniques)
-- [EQL - exclude/include YAML objects](EQL)
+- [Command line](#command-line)
+- [Interactive menu](#interactive-menu)
+- [How to use the framework](#how-to-use-the-framework)
+  - [Definitions](#definitions)
+    - [Data source](#data-source)
+    - [Visibility](#visibility)
+    - [Detection](#detection)
+  - [Examples](#examples)
+    - [Add data sources and score data quality](#add-data-sources-and-score-data-quality)
+    - [Map data sources](#map-data-sources)
+    - [Score visibility](#score-visibility)
+    - [Visibility coverage](#visibility-coverage)
+    - [Auto-update visibility scores and the use of the `score_logbook`](#auto-update-visibility-scores-and-the-use-of-the-scorelogbook)
+    - [Score detection and determine your detection coverage](#score-detection-and-determine-your-detection-coverage)
+    - [Threat actor group heat map](#threat-actor-group-heat-map)
+    - [Compare group or red team exercise with detection/visibility coverage](#compare-group-or-red-team-exercise-with-detectionvisibility-coverage)
+    - [Compare visibility and detection coverage](#compare-visibility-and-detection-coverage)
+    - [Which data source are covering the most techniques?](#which-data-source-are-covering-the-most-techniques)
 
 #### Add data sources and score data quality
 
-Start with adding data sources and scoring the quality within a [data source administration YAML file](YAML-administration-data-sources). An example data source administration YAML file can be found [here](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-endpoints.yaml), and an empty data source administration file can be found [here](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-empty.yaml). Both can be used as a template to get started.
+Start with adding data sources and scoring the quality within a [data source administration YAML file](YAML-administration-data-sources). An example data source administration YAML file can be found [here](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-endpoints.yaml), and an empty data source administration file can be found [here](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-empty.yaml). Both can be used as a template to get started. Also, take into account which data sources are applicable per platform as described on this [page](Data-sources-per-platform).
+
 Filling in your data sources and scoring them will, later on, be very useful in scoring visibility. More on scoring data quality can be found here: [Data sources](data-sources).
 
 Based on the YAML file you can generate an Excel sheet containing all your data sources, attributes, notes and data quality scores:
@@ -233,52 +257,61 @@ python dettect.py v -ft sample-data/techniques-administration-endpoints.yaml -fd
 ```
 
 #### Which data source are covering the most techniques?
-Using the command `python dettect.py generic --statistics` we can determine which data sources within ATT&CK are covering the most number of techniques:
+Using the command `python dettect.py generic -ds` we can determine which data sources within ATT&CK are covering the most number of techniques:
 
 ```
 Count  Data Source
 --------------------------------------------------
-169    Process monitoring
-97     Process command-line parameters
-97     File monitoring
-43     API monitoring
+178    Process monitoring
+107    File monitoring
+103    Process command-line parameters
+49     API monitoring
 39     Process use of network
-36     Packet capture
+37     Packet capture
 36     Windows Registry
-28     Authentication logs
-27     Netflow/Enclave netflow
+30     Authentication logs
+28     Netflow/Enclave netflow
+26     Windows event logs
 22     Network protocol analysis
-22     Windows event logs
-18     DLL monitoring
+18     DLL monitoringge
 18     Binary file metadata
+17     Azure activity logs
+15     AWS CloudTrail logs
+13     Stackdriver logs
 13     Loaded DLLs
-9      SSL/TLS inspection
+10     SSL/TLS inspection
+9      PowerShell logs
 9      Network intrusion detection system
 9      System calls
 9      Malware reverse engineering
+8      Anti-virus
 8      Network device logs
+7      Office 365 account logs
+7      Application logs
 7      Kernel drivers
-7      Anti-virus
-6      Application logs
 6      Data loss prevention
+5      Web proxy
+5      Email gateway
+4      Mail server
 4      Web logs
 4      Services
-4      PowerShell logs
-4      Email gateway
-4      Web proxy
 4      Windows Error Reporting
 4      User interface
 4      Host network interface
+3      DNS records
+3      OAuth audit logs
 3      Web application firewall logs
 3      BIOS
 3      MBR
 3      Third-party application logs
+2      Office 365 trace logs
 2      Sensor health and status
 2      Component firmware
-2      DNS records
 2      Detonation chamber
-2      Mail server
 2      Environment variable
+1      Azure OS logs
+1      AWS OS logs
+1      Office 365 audit logs
 1      Asset management
 1      Browser extensions
 1      Access tokens

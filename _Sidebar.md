@@ -19,9 +19,10 @@
    - [What information can be recorded](Data-sources#what-information-can-be-recorded)
    - [Visualise in the ATT&CK Navigator](Data-sources#visualise-in-the-attck-navigator)
    - [Excel output](Data-sources#excel-output)
-2. [Data quality](Data-quality)
-3. [Scoring data quality](Data-quality-scoring)
-4. [Improvement graph](Data-sources-graph)
+2. [Data sources per platform](Data-sources-per-platform)
+3. [Data quality](Data-quality)
+4. [Scoring data quality](Data-quality-scoring)
+5. [Improvement graph](Data-sources-graph)
 
 **Visibility Coverage**
 ---

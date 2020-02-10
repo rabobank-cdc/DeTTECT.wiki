@@ -14,7 +14,7 @@ Using the [YAML data source administration file](YAML-administration-data-source
   -  We recommend making use of `|` to have multiline comments in the Excel output. For more info have a look at: https://yaml-multiline.info/ or T1171 in the example file: [techniques-administration-endpoints.yaml](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/techniques-administration-endpoints.yaml).
 - Data quality. Explained [here](Data-quality).
 
-An example data source administration YAML file can be found [here](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-endpoints.yaml), and an empty data source administration file can be found [here](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-empty.yaml). Both can be used as a template to get started.
+An example data source administration YAML file can be found [here](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-endpoints.yaml), and an empty data source administration file can be found [here](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-empty.yaml). Both can be used as a template to get started. Also, take into account which data sources are applicable per platform as described on this [page](Data-sources-per-platform).
 
 
 ### Visualise in the ATT&CK Navigator
