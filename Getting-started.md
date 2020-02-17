@@ -3,23 +3,6 @@ At this section you will find instructions on [how to start using the framework]
 The Python tool supports two modes:
 - [Command line](#command-line)
 - [Interactive menu](#interactive-menu)
-- [How to use the framework](#how-to-use-the-framework)
-  - [Definitions](#definitions)
-    - [Data source](#data-source)
-    - [Visibility](#visibility)
-    - [Detection](#detection)
-  - [Examples](#examples)
-    - [Add data sources and score data quality](#add-data-sources-and-score-data-quality)
-    - [Map data sources](#map-data-sources)
-    - [Score visibility](#score-visibility)
-    - [Visibility coverage](#visibility-coverage)
-    - [Auto-update visibility scores and the use of the `score_logbook`](#auto-update-visibility-scores-and-the-use-of-the-scorelogbook)
-    - [Score detection and determine your detection coverage](#score-detection-and-determine-your-detection-coverage)
-    - [Threat actor group heat map](#threat-actor-group-heat-map)
-    - [Compare group or red team exercise with detection/visibility coverage](#compare-group-or-red-team-exercise-with-detectionvisibility-coverage)
-    - [Compare visibility and detection coverage](#compare-visibility-and-detection-coverage)
-    - [Which data source are covering the most techniques?](#which-data-source-are-covering-the-most-techniques)
-
 
 ## Command line
 
@@ -96,26 +79,17 @@ Two general comments we would like to make:
 - Use the tool in the way it works best for you. For example, scoring every single technique within the ATT&CK Matrix can be a lot of work. Therefore you may only score what you know at that time and what you want to communicate with others or want to verify/compare.
 - It is recommended to periodically have a good look at your data source and techniques administration to see if anything has changed during the recent time, and therefore need to be updated. It can be useful to draw up a checklist for this, which you can then repeated after X time has passed.
 
-
 **Content:**
-- [Command line](#command-line)
-- [Interactive menu](#interactive-menu)
-- [How to use the framework](#how-to-use-the-framework)
-  - [Definitions](#definitions)
-    - [Data source](#data-source)
-    - [Visibility](#visibility)
-    - [Detection](#detection)
-  - [Examples](#examples)
-    - [Add data sources and score data quality](#add-data-sources-and-score-data-quality)
-    - [Map data sources](#map-data-sources)
-    - [Score visibility](#score-visibility)
-    - [Visibility coverage](#visibility-coverage)
-    - [Auto-update visibility scores and the use of the `score_logbook`](#auto-update-visibility-scores-and-the-use-of-the-scorelogbook)
-    - [Score detection and determine your detection coverage](#score-detection-and-determine-your-detection-coverage)
-    - [Threat actor group heat map](#threat-actor-group-heat-map)
-    - [Compare group or red team exercise with detection/visibility coverage](#compare-group-or-red-team-exercise-with-detectionvisibility-coverage)
-    - [Compare visibility and detection coverage](#compare-visibility-and-detection-coverage)
-    - [Which data source are covering the most techniques?](#which-data-source-are-covering-the-most-techniques)
+  - [Add data sources and score data quality](#add-data-sources-and-score-data-quality)
+  - [Map data sources](#map-data-sources)
+  - [Score visibility](#score-visibility)
+  - [Visibility coverage](#visibility-coverage)
+  - [Auto-update visibility scores and the use of the `score_logbook`](#auto-update-visibility-scores-and-the-use-of-the-scorelogbook)
+  - [Score detection and determine your detection coverage](#score-detection-and-determine-your-detection-coverage)
+  - [Threat actor group heat map](#threat-actor-group-heat-map)
+  - [Compare group or red team exercise with detection/visibility coverage](#compare-group-or-red-team-exercise-with-detectionvisibility-coverage)
+  - [Compare visibility and detection coverage](#compare-visibility-and-detection-coverage)
+  - [Which data source are covering the most techniques?](#which-data-source-are-covering-the-most-techniques)
 
 #### Add data sources and score data quality
 
