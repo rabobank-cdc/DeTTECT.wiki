@@ -1,7 +1,7 @@
 ### Version 1.3
 *Released 2020-04-18*
 
-- YAML files can now be edited by loading them into the [DeTT&C Editor](https://rabobank-cdc.github.io/dettect-editor). It's no longer necessary to edit YAML files using a text editor!
+- YAML files can now be edited by loading them into the [DeTT&CT Editor](https://rabobank-cdc.github.io/dettect-editor). It's no longer necessary to edit YAML files using a text editor!
   - All code in the Editor is running within the browser. Therefore, the content of your YAML file is not send to a server.
   - The Editor is hosted on GitHub and can be found [here](https://rabobank-cdc.github.io/dettect-editor). The Editor can also be run locally using the following command: `python dettect.py editor`
   - With a few exceptions, all key-value pairs within a data source, techniques or group YAML file can be edited. More info can be found [here](Future-dev#dettct-editor).
