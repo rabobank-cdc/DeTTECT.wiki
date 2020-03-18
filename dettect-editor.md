@@ -1,4 +1,4 @@
-The data source, technique and group YAML files can be edited using the [DeTT&CT Editor](https://rabobank-cdc.github.ioo/dettect-editor).
+The data source, technique and group YAML files can be edited using the [DeTT&CT Editor](https://rabobank-cdc.github.io/dettect-editor).
 
 <p>
   <img src="images/dettect_editor_data_sources.png" width="280" />
@@ -7,7 +7,7 @@ The data source, technique and group YAML files can be edited using the [DeTT&CT
 </p>
 
 ### How to run
-The Editor is hosted on GitHub and can be found [here](https://rabobank-cdc.github.ioo/dettect-editor). In addition, the Editor can be run locally using the following command: `python dettect.py editor`. Hosting the Editor on your own webserver is possible by copying the content of the [`dist`](https://github.com/rabobank-cdc/DeTTECT/tree/master/editor/dist) directory to the root folder of the server.
+The Editor is hosted on GitHub and can be found [here](https://rabobank-cdc.github.io/dettect-editor). In addition, the Editor can be run locally using the following command: `python dettect.py editor`. Hosting the Editor on your own webserver is possible by copying the content of the [`dist`](https://github.com/rabobank-cdc/DeTTECT/tree/master/editor/dist) directory to the root folder of the server.
 
 ### Technology stack
 The Editor is created using the progressive JavaScript framework [Vue.js](https://vuejs.org/) and is entirely client-side. Therefore, the content of your YAML file is not send to a server.
