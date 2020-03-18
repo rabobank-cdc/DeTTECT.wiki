@@ -60,4 +60,5 @@
 2. [Data sources](YAML-administration-data-sources)
 3. [Techniques](YAML-administration-techniques_v1_2)
 4. [Groups](YAML-administration-groups)
+5. [DeTT&CT Editor](DeTTECT-Editor)
 

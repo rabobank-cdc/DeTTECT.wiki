@@ -8,6 +8,7 @@ First, make sure to have [Docker](https://www.docker.com/get-started) available 
 You can choose to get the DeTT&CT docker image from Docker Hub or build it yourself.
 
 **Content**
+<!-- no toc -->
 - [Get the image](#image)
   - [Get your image from Docker Hub](#get-your-image-from-docker-hub)
   - [Building the image yourself](#building-the-image-yourself)
@@ -32,16 +33,18 @@ Within this directory, you can put your data source, technique and group YAML ad
 Within this directory, the output files from DeTT&CT are written. Such as ATT&CK Navigator layer files.
 
 #### Run/start the image
+
 When running the image take into account the following:
   - The `-v` flag should create the "input" and "output" directories on the host if they do not yet exist. If not, you have to create them manually.
-  - Make sure to remove the namespace "rabobankcdc" when you have built the image yourself.
+  - Make sure to remove the namespace `rabobankcdc` from the command line arguments when you have built the image yourself.
   - Make sure that you allow sharing of drives between Docker and your host system ([Windows](https://docs.docker.com/docker-for-windows/#shared-drives), [Mac](https://docs.docker.com/docker-for-mac/#file-sharing)).
+  - The TCP port 8080 within the container is mapped to port 8080 on the host, to allow you to access the DeTT&CT Editor (`-p hostPort:containerPort`). Choose another host port, if port 8080 is already in use. If you do not plan to run the Editor locally, you can  omit the following command line argument `-p 8080:8080`.
 ---
 Execute the appropriate command to run the image and mount the input and output directories:
 
-  - Linux and MacOS: `docker run -v $(pwd)/output:/opt/DeTTECT/output -v $(pwd)/input:/opt/DeTTECT/input --name dettect -it rabobankcdc/dettect:latest /bin/bash`
-  - Windows (cmd.exe): `docker run -v %cd%/output:/opt/DeTTECT/output -v %cd%/input:/opt/DeTTECT/input --name dettect -it rabobankcdc/dettect:latest /bin/bash`
-  - PowerShell: `docker run -v ${PWD}/output:/opt/DeTTECT/output -v ${PWD}/input:/opt/DeTTECT/input --name dettect -it rabobankcdc/dettect:latest /bin/bash`
+  - Linux and MacOS: `docker run -p 8080:8080 -v $(pwd)/output:/opt/DeTTECT/output -v $(pwd)/input:/opt/DeTTECT/input --name dettect -it rabobankcdc/dettect:latest /bin/bash`
+  - Windows (cmd.exe): `docker run -p 8080:8080 -v %cd%/output:/opt/DeTTECT/output -v %cd%/input:/opt/DeTTECT/input --name dettect -it rabobankcdc/dettect:latest /bin/bash`
+  - PowerShell: `docker run -p 8080:8080 -v ${PWD}/output:/opt/DeTTECT/output -v ${PWD}/input:/opt/DeTTECT/input --name dettect -it rabobankcdc/dettect:latest /bin/bash`
 
 Start the container when it is no longer running (this should bring you straight back into the container with an interactive Bash shell)
  - `docker start -i dettect`

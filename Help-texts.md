@@ -1,10 +1,11 @@
 Below you will find all the help texts present in `dettect.py`:
-- [Main](#Main)
-- [Data source](#Datasource)
-- [Visibility](#Visibility)
-- [Detection](#Detection)
-- [Group](#Group)
-- [Generic](#Generic)
+- [Main](#main)
+- [Editor](#editor)
+- [Datasource](#datasource)
+- [Visibility](#visibility)
+- [Detection](#detection)
+- [Group](#group)
+- [Generic](#generic)
 
 ### Main
 `python dettect.py -h`
@@ -22,9 +23,11 @@ optional arguments:
 
 MODE:
   Select the mode to use. Every mode has its own arguments and help info
-  displayed using: {visibility, detection, group, generic} --help
+  displayed using: {editor, datasource, visibility, detection, group,
+  generic} --help
 
 
+    editor (e)       DeTT&CT Editor
     datasource (ds)  data source mapping and quality
     visibility (v)   visibility coverage mapping based on techniques and data
                      sources
@@ -34,6 +37,19 @@ MODE:
                      techniques, groups and software
 
 Source: https://github.com/rabobank-cdc/DeTTECT
+```
+
+### Editor
+`python dettect.py editor -h`
+
+```
+usage: dettect.py editor [-h] [-p PORT]
+
+Start the DeTT&CT Editor for easy editing the YAML administration files.
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -p PORT, --port PORT  port where the webserver listens on (default is 8080)
 ```
 
 ### Datasource
