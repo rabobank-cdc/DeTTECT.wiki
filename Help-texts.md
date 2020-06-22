@@ -18,13 +18,12 @@ Detect Tactics, Techniques & Combat Threats
 optional arguments:
   -h, --help         show this help message and exit
   --version          show program's version number and exit
-  -i, --interactive  launch the interactive menu, which has support for all
-                     modes
+  -i, --interactive  launch the interactive menu, which has support for all modes
 
 MODE:
   Select the mode to use. Every mode has its own arguments and help info
-  displayed using: {editor, datasource, visibility, detection, group,
-  generic} --help
+  displayed using: {editor, datasource, visibility, detection, group, generic}
+  --help
 
 
     editor (e)       DeTT&CT Editor
@@ -57,7 +56,8 @@ optional arguments:
 
 ```
 usage: dettect.py datasource [-h] [-ft FILE_TECH] -fd FILE_DS [-s SEARCH] [-l]
-                             [-e] [-g] [-y] [-u]
+                             [-e] [-g] [-y] [-ya] [-u] [-of OUTPUT_FILENAME]
+                             [-ln LAYER_NAME] [--health]
 
 Create a heat map based on data sources, output data sources to Excel or
 generate a data source improvement graph.
@@ -81,9 +81,9 @@ optional arguments:
                         data sources
   -ya, --yaml-all-techniques
                         include all ATT&CK techniques in the generated YAML
-                        file (when the argument -y, --yaml) is provided) that
-                        are apply to the platform(s) specified in the data
-                        source YAML file
+                        file (when the argument -y, --yaml is provided) that
+                        apply to the platform(s) specified in the data source
+                        YAML file
   -u, --update          update the visibility scores within a technique
                         administration YAML file based on changes within any
                         of the data sources. Past visibility scores are
@@ -91,6 +91,10 @@ optional arguments:
                         assigned scores are not updated without your approval.
                         The updated visibility scores are calculated in the
                         same way as with the option: -y, --yaml
+  -of OUTPUT_FILENAME, --output-filename OUTPUT_FILENAME
+                        set the output filename
+  -ln LAYER_NAME, --layer-name LAYER_NAME
+                        set the name of the Navigator layer
   --health              check the YAML file(s) for errors
 ```
 
@@ -100,7 +104,8 @@ optional arguments:
 ```
 usage: dettect.py visibility [-h] -ft FILE_TECH [-fd FILE_DS]
                              [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
-                             [--all-scores] [-l] [-e] [-o] [--health]
+                             [--all-scores] [-l] [-e] [-o] [-g]
+                             [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [--health]
 
 Create a heat map based on visibility scores, overlay visibility with
 detections, output to Excel or check the health of the technique
@@ -128,7 +133,12 @@ optional arguments:
                         techniques
   -o, --overlay         generate a visibility layer overlaid with detections
                         for the ATT&CK navigator
-  --health              check the technique YAML file for errors
+  -g, --graph           generate a graph with visibility added through time
+  -of OUTPUT_FILENAME, --output-filename OUTPUT_FILENAME
+                        set the output filename
+  -ln LAYER_NAME, --layer-name LAYER_NAME
+                        set the name of the Navigator layer
+  --health              check the YAML file for errors
 ```
 
 ### Detection
@@ -137,7 +147,8 @@ optional arguments:
 ```
 usage: dettect.py detection [-h] -ft FILE_TECH [-fd FILE_DS]
                             [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
-                            [--all-scores] [-l] [-e] [-o] [-g] [--health]
+                            [--all-scores] [-l] [-e] [-o] [-g]
+                            [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [--health]
 
 Create a heat map based on detection scores, overlay detections with
 visibility, generate a detection improvement graph, output to Excel or check
@@ -167,7 +178,11 @@ optional arguments:
   -o, --overlay         generate a detection layer overlaid with visibility
                         for the ATT&CK navigator
   -g, --graph           generate a graph with detections added through time
-  --health              check the technique YAML file for errors
+  -of OUTPUT_FILENAME, --output-filename OUTPUT_FILENAME
+                        set the output filename
+  -ln LAYER_NAME, --layer-name LAYER_NAME
+                        set the name of the Navigator layer
+  --health              check the YAML file(s) for errors
 ```
 
 ### Group
@@ -178,7 +193,8 @@ usage: dettect.py group [-h] [-g GROUPS] [-o OVERLAY]
                         [-t {group,visibility,detection}] [--software-group]
                         [-p {all,Windows,Linux,macOS,AWS,GCP,Azure,Azure AD,Office 365,SaaS}]
                         [-s {attack,pre-attack}] [-sd SEARCH_DETECTION]
-                        [-sv SEARCH_VISIBILITY] [--all-scores] [--health]
+                        [-sv SEARCH_VISIBILITY] [--all-scores]
+                        [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [--health]
 
 Create threat actor group heat maps, compare group(s) and compare group(s)
 with visibility and detection coverage.
@@ -219,6 +235,10 @@ optional arguments:
   --all-scores          include all 'score' objects from the 'score_logbook'
                         in the EQL search. The default behaviour is to only
                         include the most recent 'score' objects
+  -of OUTPUT_FILENAME, --output-filename OUTPUT_FILENAME
+                        set the output filename
+  -ln LAYER_NAME, --layer-name LAYER_NAME
+                        set the name of the Navigator layer
   --health              check the YAML file(s) for errors
 ```
 

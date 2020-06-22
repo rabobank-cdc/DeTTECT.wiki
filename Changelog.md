@@ -1,4 +1,28 @@
-### Version 1.3
+### Version 1.3.1
+*Released 2020-05-XX*
+
+#### CLI
+- All overlays now have shades of colours. When comparing a group with detection coverage the orange colour (a threat actor uses the TTP and you have detection) has shades of orange that reflect the detection level. Also, the green (detection) and blue (visibility) in overlays now have shades of colours.
+- New options:
+  - The output filename for the data source, visibility, detection and group modes can now be specified: `-of OUTPUT_FILENAME, --output-filename OUTPUT_FILENAME`
+  - The name as shown within a Navigator tab can now be specified: `-ln LAYER_NAME, --layer-name LAYER_NAME`
+- Improved the information displayed within the metadata for all type of overlays. For example, when comparing detection coverage with group data.
+- Updated all Python packages.
+- Bug fixes:
+  - The date format in an auto-updated YAML file conflicted with the date format used in the Editor.
+  - The health check crashed when the value for the key-value pair `location` was not a YAML list.
+  - Detections with score=0 (Forensics/Context) were not shown in some layer files.
+
+#### Editor
+- Updated all JavaScript dependencies.
+- Added a Notes text field to the File Details section of Data Sources, Techniques and Groups.
+- Bug fixes:
+  - Within a specific scenario, a YAML file was created with an empty `score_logbook`.
+
+#### Generic
+- Changed the base image in the Dockerfile to `python:3.8-slim-buster` resulting in a smaller image and significant decrease in time to build the image.
+
+### Version 1.3.0
 *Released 2020-03-18*
 
 - YAML files can now be edited by loading them into the [DeTT&CT Editor](https://rabobank-cdc.github.io/dettect-editor). It's no longer necessary to edit YAML files using a text editor!
