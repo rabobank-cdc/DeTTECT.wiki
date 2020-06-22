@@ -1,5 +1,5 @@
 ### Version 1.3.1
-*Released 2020-05-XX*
+*Released 2020-06-22*
 
 #### CLI
 - All overlays now have shades of colours. When comparing a group with detection coverage the orange colour (a threat actor uses the TTP and you have detection) has shades of orange that reflect the detection level. Also, the green (detection) and blue (visibility) in overlays now have shades of colours.
