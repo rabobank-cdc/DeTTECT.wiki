@@ -43,7 +43,7 @@ When using the interactive mode, a menu will be shown that allows you to browse 
 ```
                   -= DeTT&CT =-
 -- Detect Tactics, Techniques & Combat Threats --
-                  version 1.3.1
+                  version 1.4.0
 
 Select a mode:
 1. Data source mapping
@@ -250,63 +250,62 @@ Using the command `python dettect.py generic -ds` we can determine which data so
 ```
 Count  Data Source
 --------------------------------------------------
-178    Process monitoring
-107    File monitoring
-103    Process command-line parameters
-49     API monitoring
-39     Process use of network
-37     Packet capture
-36     Windows Registry
-30     Authentication logs
-28     Netflow/Enclave netflow
-26     Windows event logs
-22     Network protocol analysis
-18     DLL monitoringge
-18     Binary file metadata
-17     Azure activity logs
-15     AWS CloudTrail logs
-13     Stackdriver logs
-13     Loaded DLLs
-10     SSL/TLS inspection
-9      PowerShell logs
-9      Network intrusion detection system
+286    Process monitoring
+182    Process command-line parameters
+162    File monitoring
+72     API monitoring
+63     Packet capture
+60     Process use of network
+57     Netflow/Enclave netflow
+57     Authentication logs
+54     Windows Registry
+47     Network protocol analysis
+45     Windows event logs
+34     DLL monitoring
+30     Azure activity logs
+26     AWS CloudTrail logs
+24     SSL/TLS inspection
+23     Stackdriver logs
+23     Loaded DLLs
+23     Binary file metadata
+20     PowerShell logs
+15     Network device logs
+15     Network intrusion detection system
+12     Mail server
+12     Application logs
+11     Office 365 account logs
+10     Anti-virus
+10     Web logs
+9      Web proxy
 9      System calls
-9      Malware reverse engineering
-8      Anti-virus
-8      Network device logs
-7      Office 365 account logs
-7      Application logs
-7      Kernel drivers
-6      Data loss prevention
-5      Web proxy
-5      Email gateway
-4      Mail server
-4      Web logs
-4      Services
-4      Windows Error Reporting
+8      DNS records
+8      Email gateway
+8      Web application firewall logs
+8      Office 365 audit logs
+7      Host network interface
+7      GCP audit logs
+7      Malware reverse engineering
+7      Data loss prevention
+6      Kernel drivers
+5      Environment variable
+5      Services
+5      BIOS
+4      Sensor health and status
+4      Component firmware
 4      User interface
-4      Host network interface
-3      DNS records
-3      OAuth audit logs
-3      Web application firewall logs
-3      BIOS
+4      Office 365 trace logs
+4      Access tokens
+4      Third-party application logs
+4      OAuth audit logs
+4      Windows Error Reporting
+3      Disk forensics
+3      EFI
+3      Detonation chamber
 3      MBR
-3      Third-party application logs
-2      Office 365 trace logs
-2      Sensor health and status
-2      Component firmware
-2      Detonation chamber
-2      Environment variable
-1      Azure OS logs
-1      AWS OS logs
-1      Office 365 audit logs
-1      Asset management
-1      Browser extensions
-1      Access tokens
+2      WMI Objects
+2      VBR
+2      Asset management
 1      Digital certificate logs
-1      Disk forensics
-1      WMI Objects
-1      VBR
+1      Browser extensions
 1      Named Pipes
-1      EFI
 ```

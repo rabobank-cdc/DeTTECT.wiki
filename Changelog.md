@@ -1,3 +1,23 @@
+### Version 1.4.0
+*Released 2020-07-13*
+
+#### CLI
+- Added support for sub-techniques. This includes:
+  - A new command-line option (`--update-to-sub-techniques`) to update the techniques administration YAML file to the new ATT&CK sub-techniques. Most updates are automated using the crosswalk provided by MITRE. Some manual actions are required for techniques which cannot be automatically migrated. These are listed after: `Messages that need your attention:`.
+  - A function that checks if a techniques administration YAML file needs to be updated to ATT&CK sub-techniques.
+  - Support for the new Navigator Layer 3.0 format.
+- Added a new option (`--local-stix-path LOCAL_STIX_PATH`) to use local STIX objects instead of using the TAXII server. Can be used to use DeTT&CT offline or to use a specific version of STIX objects.
+- When an unknown technique exists in the techniques administration YAML file, DeTT&CT will ignore and continue, but it will also report this.
+
+#### Editor
+- Added support for sub-techniques.
+- Added navigation buttons to easily navigate through the list of data sources and techniques.
+  - Keyboard shortcut: Shift-Up/Down: go to the next or previous item when editing a data source or technique administration YAML file.
+- Updated all JavaScript dependencies.
+
+#### Generic
+- Moved existing threat actor data into a new folder [pre-sub-techniques](https://github.com/rabobank-cdc/DeTTECT/%20threat-actor-data/pre-sub-techniques).
+
 ### Version 1.3.1
 *Released 2020-06-22*
 

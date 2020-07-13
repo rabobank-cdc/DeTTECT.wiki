@@ -7,10 +7,10 @@ A short explanation on how to get started scoring your detections to determine y
 The following can be recorded in the [YAML techniques administration file](YAML-administration-techniques_v1_2):
 
 - The type of system(s) the detection applies to (e.g. crown jewel X, endpoints, etc.).
-  - You can have multiple detections per technique in the YAML file to allow detailed scoring of your detections per type of system. This can be achieved using the [`applicable_to`](YAML-administration-techniques_v1_2#detection-object) property. See T1171 in the example file: [techniques-administration-endpoints.yaml](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/techniques-administration-endpoints.yaml).
+  - You can have multiple detections per technique in the YAML file to allow detailed scoring of your detections per type of system. This can be achieved using the [`applicable_to`](YAML-administration-techniques_v1_2#detection-object) property. See T1557.001 in the example file: [techniques-administration-endpoints.yaml](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/techniques-administration-endpoints.yaml).
 - Where the detection resides.
 - A possible comment.
-  - If you want to have a multiline comment in the Excel output. We recommend making use of `|`. For more info have a look at: https://yaml-multiline.info/ or T1171 in the example file: [techniques-administration-endpoints.yaml](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/techniques-administration-endpoints.yaml).
+  - If you want to have a multiline comment in the Excel output. We recommend making use of `|`. For more info have a look at: https://yaml-multiline.info/ or T1557.001 in the example file: [techniques-administration-endpoints.yaml](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/techniques-administration-endpoints.yaml).
 - The date when the detection was implemented or improved.
 - A detection score. More on this can be found [here](Detection-scoring).
   - You can keep track of changes in the score by having multiple [`score` objects](YAML-administration-techniques_v1_2#score-object) within a [`score_logbook`](YAML-administration-techniques_v1_2#detection-object). See for example ATT&CK technique T1189/Drive-by Compromise in the sample [technique administration file](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/techniques-administration-endpoints.yaml).

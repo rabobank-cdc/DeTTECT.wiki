@@ -1,7 +1,7 @@
 Please note the following regarding the mapping of data sources to platforms:
 - This mapping is not part of ATT&CK, we created this for DeTT&CT to allow more accurate automatic scoring of visibility coverage (i.e. based on the number of available data sources).
 - Some data sources are applicable to a platform, even though there are no ATT&CK techniques for that platform which list that particular data source. These specific mappings do not affect the automatic scoring of visibility, but for completeness we did also map those.
-  - For example, "Disk forensics" which is, at the time of writing, part of the technique "T1109/Component Firmware" that only mentions the platform Windows. We did however, marked that data source to also apply to Linux and macOS.
+  - For example, "Disk forensics" which is, at the time of writing, part of the technique "T1542.002/Component Firmware" that only mentions the platform Windows. We did however, marked that data source to also apply to Linux and macOS.
 
 Please let us know when you have any feedback that could further improve this mapping. Customising the mapping is possible by changing the Python dictionary `DATA_SOURCES` within the file `constants.py`.
 

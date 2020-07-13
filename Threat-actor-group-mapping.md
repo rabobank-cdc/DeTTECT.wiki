@@ -34,7 +34,7 @@ python dettect.py g
 The generated layer file below contains a mapping based on threat actor data stored in a group YAML file.
 
 ```
-python dettect.py g -g sample-data/groups.yml
+python dettect.py g -g sample-data/groups.yaml
 ```
 
 <img src="images/example_group_red_team.png" alt="DeTT&CT - Group mapping">
