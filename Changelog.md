@@ -16,7 +16,7 @@
 - Updated all JavaScript dependencies.
 
 #### Generic
-- Moved existing threat actor data into a new folder [pre-sub-techniques](https://github.com/rabobank-cdc/DeTTECT/threat-actor-data/pre-sub-techniques).
+- Moved existing threat actor data into a new folder [pre-sub-techniques](https://github.com/rabobank-cdc/DeTTECT/tree/master/threat-actor-data/pre-sub-techniques).
 
 ### Version 1.3.1
 *Released 2020-06-22*
