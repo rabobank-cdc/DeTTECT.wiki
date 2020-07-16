@@ -12,7 +12,7 @@
 #### Editor
 - Added support for sub-techniques.
 - Added navigation buttons to easily navigate through the list of data sources and techniques.
-  - Keyboard shortcut: Shift-Up/Down: go to the next or previous item when editing a data source or technique administration YAML file.
+  - Keyboard shortcut: Ctrl+Shift+Up/Down: go to the next or previous item when editing a data source or technique administration YAML file.
 - Updated all JavaScript dependencies.
 
 #### Generic
