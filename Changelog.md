@@ -1,5 +1,5 @@
 ### Version 1.4.1
-*Released 2020-10-XX*
+*Released 2020-10-24*
 
 #### CLI
 - Added a new argument (`-p/--platform`) to the data source, detection and visibility menu that allows you to overwrite, when generating a Navigator layer, the platform value(s) as specified in the YAML file.
