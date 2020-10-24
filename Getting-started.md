@@ -43,7 +43,7 @@ When using the interactive mode, a menu will be shown that allows you to browse 
 ```
                   -= DeTT&CT =-
 -- Detect Tactics, Techniques & Combat Threats --
-                  version 1.4.0
+                  version 1.4.1
 
 Select a mode:
 1. Data source mapping
@@ -215,7 +215,7 @@ The below-generated layer file contains a heat map based on all threat actor dat
 
 \
 It is also possible to create a heat map based on a subset of groups present in ATT&CK:
- - `python dettect.py g -g 'fin7, cobalt group'`
+ - `python dettect.py g -g 'fin7' -g 'cobalt group'`
 
 Or based on threat actor data you store in a [YAML group administration file](YAML-administration-groups):
  - `python dettect.py g -g sample-data/groups.yaml`
