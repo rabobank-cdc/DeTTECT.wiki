@@ -1,3 +1,24 @@
+### Version 1.4.2
+*Released 2020-11-04*
+
+#### CLI
+- Added support for the new platforms `PRE` and `Network`.
+- Updated the [data sources per platform mapping](https://github.com/rabobank-cdc/DeTTECT/wiki/Data-sources-per-platform).
+- Added support for the ATT&CK Navigator version 4.0.
+- Removed support for PRE-ATT&CK from the Group menu (PRE-ATT&CK has been replaced by the new platform `PRE`).
+- Bug fixes:
+  - `all` as a platform value for the argument `-p/--platform`, to include all ATT&CK platforms, was broken.
+  - Issue #36 reported by @sherlon1. A crash could occur when retrieving data sources for a technique, in ATT&CK CTI, which had no data sources.
+  - Two small bug fixes in the data source and technique administration health check.
+- Updated all Python dependencies.
+
+#### Editor
+- Added support for the new platforms `PRE` and `Network`.
+- Updated all JavaScript dependencies.
+
+#### Generic
+- Updated the file [`data-sources-empty.yaml`](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-empty.yaml) to include all ATT&CK data sources.
+
 ### Version 1.4.1
 *Released 2020-10-24*
 

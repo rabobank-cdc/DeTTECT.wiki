@@ -38,12 +38,12 @@ MODE:
 ```
 
 ### Interactive menu
-When using the interactive mode, a menu will be shown that allows you to browse through all functionality interactively.
+When using the interactive mode, a menu will be shown that allows you to browse through all modes interactively. Please be aware that this menu does not support all of the arguments that are available in the CLI.
 
 ```
                   -= DeTT&CT =-
 -- Detect Tactics, Techniques & Combat Threats --
-                  version 1.4.1
+                  version 1.4.2
 
 Select a mode:
 1. Data source mapping
@@ -250,46 +250,51 @@ Using the command `python dettect.py generic -ds` we can determine which data so
 ```
 Count  Data Source
 --------------------------------------------------
-286    Process monitoring
-182    Process command-line parameters
-162    File monitoring
-72     API monitoring
-63     Packet capture
-60     Process use of network
-57     Netflow/Enclave netflow
-57     Authentication logs
-54     Windows Registry
-47     Network protocol analysis
-45     Windows event logs
-34     DLL monitoring
-30     Azure activity logs
-26     AWS CloudTrail logs
+Count  Data Source
+--------------------------------------------------
+290    Process monitoring
+186    Process command-line parameters
+176    File monitoring
+75     Packet capture
+74     API monitoring
+64     Netflow/Enclave netflow
+61     Process use of network
+59     Authentication logs
+55     Windows Registry
+52     Network protocol analysis
+47     Windows event logs
+35     DLL monitoring
+31     AWS CloudTrail logs
+31     Azure activity logs
+26     Stackdriver logs
 24     SSL/TLS inspection
-23     Stackdriver logs
 23     Loaded DLLs
 23     Binary file metadata
-20     PowerShell logs
-15     Network device logs
+22     PowerShell logs
+20     Network device logs
+15     Mail server
 15     Network intrusion detection system
-12     Mail server
+12     GCP audit logs
 12     Application logs
+11     Email gateway
+11     Web logs
 11     Office 365 account logs
 10     Anti-virus
-10     Web logs
 9      Web proxy
 9      System calls
 8      DNS records
-8      Email gateway
 8      Web application firewall logs
 8      Office 365 audit logs
 7      Host network interface
-7      GCP audit logs
 7      Malware reverse engineering
 7      Data loss prevention
 6      Kernel drivers
+5      Network device configuration
+5      Social media monitoring
 5      Environment variable
 5      Services
 5      BIOS
+4      Network device run-time memory
 4      Sensor health and status
 4      Component firmware
 4      User interface
@@ -302,9 +307,12 @@ Count  Data Source
 3      EFI
 3      Detonation chamber
 3      MBR
+2      Network device command history
+2      SSL/TLS certificates
 2      WMI Objects
 2      VBR
 2      Asset management
+1      Domain registration
 1      Digital certificate logs
 1      Browser extensions
 1      Named Pipes

@@ -6,6 +6,8 @@ See below the list of possible future developments.
 - Data sources
   - [ ]  Have the possibility to make use of `applicable_to` for data sources.
   - [ ]  Similar to the technique YAML file have `score_logbook` for data sources.
+- ATT&CK Mitigations
+  - [ ]  Add the possibility to administrate and score preventive and protective controls.
 - Scoring changelog:
   - [x]  ~~Have a changelog for recording any notable changes in your scores for visibility, detection~~ and data source quality.
   - [ ]  Have those changes for (possible) improvements be reflected in the graphs for detections and data sources.
@@ -13,8 +15,6 @@ See below the list of possible future developments.
   - [ ]  Have a smart way of knowing what to update in your data source and technique administration files once MITRE publishes.
 - Minimal visibility
   - [ ]  Integrate knowledge (or the possibility to do this yourself) into the framework that tells you which data sources you should at least have for a technique before you can say to have useful visibility. (E.g. technique X requires at least to have visibility on process monitoring, process command line monitoring and DLL monitoring).
-- Protective controls
-  - [ ]  Add the possibility to administrate and score preventive and protective controls.
 
 ## DeTT&CT Editor
 

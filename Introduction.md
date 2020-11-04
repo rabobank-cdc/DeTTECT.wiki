@@ -3,6 +3,7 @@ The [Cyber Threat Intelligence Repository](https://github.com/mitre/cti) of MITR
 - Groups (threat actors)
 - Software (software used by threat actors)
 - Data sources (visibility required for detection)
+- Mitigations (*Not natively supported, yet, in DeTT&CT. In the meantime, it is possible to record this in custom YAML key-value pairs.*)
 
 The relationship between these types of information can be visualised using the following diagram:
 
