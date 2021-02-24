@@ -250,34 +250,32 @@ Using the command `python dettect.py generic -ds` we can determine which data so
 ```
 Count  Data Source
 --------------------------------------------------
-Count  Data Source
---------------------------------------------------
 290    Process monitoring
 186    Process command-line parameters
 176    File monitoring
 75     Packet capture
 74     API monitoring
 64     Netflow/Enclave netflow
+62     Authentication logs
 61     Process use of network
-59     Authentication logs
 55     Windows Registry
 52     Network protocol analysis
-47     Windows event logs
+50     Windows event logs
 35     DLL monitoring
+32     Azure activity logs
 31     AWS CloudTrail logs
-31     Azure activity logs
 26     Stackdriver logs
 24     SSL/TLS inspection
+23     PowerShell logs
 23     Loaded DLLs
 23     Binary file metadata
-22     PowerShell logs
 20     Network device logs
 15     Mail server
 15     Network intrusion detection system
+13     Web logs
 12     GCP audit logs
 12     Application logs
 11     Email gateway
-11     Web logs
 11     Office 365 account logs
 10     Anti-virus
 9      Web proxy
