@@ -28,7 +28,7 @@ Version 1.1 can be found [here](YAML-administration-techniques_v1_1).
 
 ## Detection object
 
-You can have multiple detection objects within a technique object for different type of systems (e.g. crown jewel X, endpoints, etc.). The key-value pair `applicable_to` indicates the type of system(s) the score applies to. Please note that within the same technique, a system can only be part of one `applicable_to` key-value pair.
+You can have multiple detection objects to assign a score to a technique for different systems (e.g. crown jewel X, endpoints, etc.). The key-value pair `applicable_to` indicates the type of system(s) the score applies to. Please note that a system can only be part of one `applicable_to` key-value pair within the same technique.
 
 | Name          | Type                  | Required | Description                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | :------------ | :-------------------- | :------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -39,7 +39,7 @@ You can have multiple detection objects within a technique object for different 
 
 ## Visibility object
 
-You can have multiple visibility objects within a technique object for different type of systems (e.g. crown jewel X, endpoints, etc.). The key-value pair `applicable_to` indicates the type of system(s) the score applies to. Please note that within the same technique, a system can only be part of one `applicable_to` key-value pair.
+You can have multiple visibility objects to assign a score to a technique for different systems (e.g. crown jewel X, endpoints, etc.). The key-value pair `applicable_to` indicates the type of system(s) the score applies to. Please note that a system can only be part of one `applicable_to` key-value pair within the same technique.
 
 | Name          | Type                  | Required | Description                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | :------------ | :-------------------- | :------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
