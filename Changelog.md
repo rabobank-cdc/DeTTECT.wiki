@@ -1,3 +1,22 @@
+### Version 1.4.3
+*Released 2021-04-30*
+
+#### CLI
+- Added support for the revamped data sources introduced with ATT&CK v9. Please note that this version of DeTT&CT no longer supports the old data source names as they are simply no longer part of the most recent version of ATT&CK. Using them is still possible with version 1.4.2 and a local copy of ATT&CK v8 provided to DeTT&CT with the argument `--local-stix-path`.
+  - You can find more information on ATT&CK v9 and the new data sources on [this](https://medium.com/mitre-attack/attack-april-2021-release-39accaf23c81) blog post from MITRE, the [data source YAML files](https://github.com/mitre-attack/attack-datasources/tree/main/contribution) (also from MITRE) and on [this](Data-sources-per-platform) page on the Wiki.
+  - We currently do not yet support data source to technique mapping (to calculate the rough visibility score per technique) for the PRE platform. Support will be added once MITRE has, in a future release of ATT&CK, defined the data sources for this platform.
+- Added support for the ATT&CK Navigator version 4.3 and layer version 4.2.
+- Bugfix:
+  - Issue #40 reported by @sherlon1. A crash could occur in the interactive menu when doing a group overlay. (*already pushed to master before the release of 1.4.3*)
+
+#### Editor
+- Added support for the revamped data sources introduced with ATT&CK v9.
+- Multiple UI improvements. (*already published before the release of 1.4.3*)
+- Updated all JavaScript dependencies. (*already published one time before the release of 1.4.3, and for a second time with this release*)
+
+#### Generic
+- The sample data source YAML files have not been updated yet to reflect the new data source of ATT&CK v9. We choose to postpone this for a later time to allow a quicker release of v1.4.3.
+
 ### Version 1.4.2
 *Released 2020-11-04*
 

@@ -7,6 +7,8 @@
    - [Docker](Installation-and-requirements#docker)
    - [Local installation](Installation-and-requirements#local-installation)
 4. [Getting started / How to](Getting-started)
+   - [The modes of DeTT&CT](Getting-started)
+   - [How to use the framework](Getting-started#how-to-use-the-framework)
    - [`dettect.py` - help texts](Help-texts)
    - [EQL - exclude/include YAML objects](EQL)
 5. [Changelog](Changelog)

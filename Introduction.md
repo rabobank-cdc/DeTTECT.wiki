@@ -9,9 +9,9 @@ The relationship between these types of information can be visualised using the 
 
 <img src="images/attack_objects.png" alt="MITRE ATT&CK" width=75% height=75%>
 
-You can map the information you have within your organisation on the entities available in ATT&CK. DeTT&CT delivers a framework which does exactly that, and it will help you to administrate your blue team's data sources (including data quality), visibility and detection. It will also provide you with means to administrate threat intelligence that you get from your intelligence team or a third-party provider. This can then also be compared to your current detection or visibility coverage.
+You can map the information you have within your organisation on the objects available in ATT&CK. DeTT&CT delivers a framework that does exactly that, and it will help you administrate your blue team's data sources (including data quality), visibility, and detections. It will also provide you with means to administrate threat intelligence that you get from your intelligence team, a third-party provider or shared within the community. This can then also be compared to your current detection or visibility coverage. Or you could even choose to compare different sets of threat intelligence.
 
-DeTT&CT administrates all this information within different YAML files, and a [scoring table](https://github.com/rabobank-cdc/DeTTECT/raw/master/scoring_table.xlsx) is provided to have a standardised way of scoring your data quality, visibility and detection. A Python tool is used (`dettect.py`) to generate all kind of output:
+DeTT&CT administrates all this information within different YAML files, and a [scoring table](https://github.com/rabobank-cdc/DeTTECT/raw/master/scoring_table.xlsx) is provided to have a standardised way of scoring your data quality, visibility and detections. A Python tool is used (`dettect.py`) to generate different kind of output:
 - ATT&CK Navigator layer files
 - Excel files
 - Graphs

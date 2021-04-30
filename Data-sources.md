@@ -1,6 +1,6 @@
 For blue teams it is crucial to know what data (log) sources you have, what the quality is, and if it can be used in data analytics. Having that, you know if you can find certain attacker behaviours (which make themselves visible in one or more data sources) or if you can build new detections.
 
-One of the first steps in using DeTT&CT is making an inventory of your data sources by scoring (as explained [here](data-quality-scoring) and [here](Getting-started#add-data-sources-and-score-data-quality)) the data quality (described [here](data-quality)). ATT&CK has defined almost 60 different types of data sources, which we included in this framework.
+One of the first steps in using DeTT&CT is making an inventory of your data sources by scoring (as explained [here](data-quality-scoring) and [here](Getting-started#add-data-sources-and-score-data-quality)) the data quality (described [here](data-quality)). ATT&CK has over 30 different data sources, which are further divided into over 90 data components. All of the data components are included in this framework.
 
 
 ### What information can be recorded
