@@ -5,7 +5,6 @@ techniques and groups. The following file types can be identified:
 
 - Data sources administration:
   - [`sample-data/data-sources-endpoints.yaml`](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-endpoints.yaml)
-  - [`sample-data/data-sources-empty.yaml`](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-empty.yaml)
 - Technique administration (visibility and detection coverage)
   - [`sample-data/techniques-administration.yaml`](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/techniques-administration-endpoints.yaml)
 - Groups administration

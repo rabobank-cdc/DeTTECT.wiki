@@ -116,7 +116,7 @@ Two general comments we would like to make:
 
 Depending on the company's needs, you could start with administrating data sources and scoring the quality within a [data source YAML file](YAML-administration-data-sources). In other words, you could also first start with mapping and scoring your detection.
 
-An example data source administration YAML file can be found [here](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-endpoints.yaml), and you can find an empty data source administration file [here](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-empty.yaml). Both can be used as a template to get started. Also, consider which data sources are applicable per platform as described on this [page](Data-sources-per-platform).
+An example data source administration YAML file can be found [here](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/data-sources-endpoints.yaml). Also, consider which data sources are applicable per platform as described on this [page](Data-sources-per-platform).
 
 Filling in your data sources and scoring them will, later on, be very useful in scoring visibility. More on scoring data quality can be found here: [Data sources](data-sources).
 
