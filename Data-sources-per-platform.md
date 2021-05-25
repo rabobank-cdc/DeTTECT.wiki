@@ -1,4 +1,4 @@
-The below mapping from data sources/data components to platforms is created on the information provided by MITRE within the data source YAML files that you can find at [this](https://github.com/mitre-attack/attack-datasources/tree/main/contribution) location on GitHub.
+The below mapping from data sources/data components to platforms is created on the information provided by MITRE within the data source YAML files that you can find at [this](https://github.com/mitre-attack/attack-datasources/tree/main/contribution) location on GitHub. Also, note that the below is only listening data components that are actually referenced by a technique.
 
 Please note that we currently do not yet support data source to technique mapping (to calculate the rough visibility score per technique) for the PRE platform. Support will be added once MITRE has, in a future release of ATT&CK, defined the data sources for this platform.
 
