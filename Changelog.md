@@ -1,3 +1,16 @@
+### Version 1.4.4
+*Released 2021-10-22*
+
+#### CLI
+- Added support for the [ATT&CK v10](https://attack.mitre.org/resources/updates/updates-october-2021/index.html) data sources.
+- Navigator layer files now have better default settings for the score aggregation. (*already published before the release of 1.4.4*)
+- Numerous minor bug fixes. (*already published before the release of 1.4.4*)
+
+#### Editor
+- Added support for the [ATT&CK v10](https://attack.mitre.org/resources/updates/updates-october-2021/index.html) data sources.
+- Numerous minor bug fixes. (*already published before the release of 1.4.4*)
+- Numerous small improvements. (*already published before the release of 1.4.4*)
+
 ### Version 1.4.3
 *Released 2021-04-30*
 
