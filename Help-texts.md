@@ -58,7 +58,7 @@ optional arguments:
 
 ```
 usage: dettect.py datasource [-h] [-ft FILE_TECH] -fd FILE_DS
-                             [-p {all,Windows,Linux,PRE,macOS,AWS,GCP,Azure,Azure AD,Office 365,SaaS,Network}]
+                             [-p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}]
                              [-s SEARCH] [-l] [-e] [-g] [-y] [-ya] [-u]
                              [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [--health]
                              [--local-stix-path LOCAL_STIX_PATH]
@@ -75,7 +75,7 @@ optional arguments:
                         visibility scores)
   -fd FILE_DS, --file-ds FILE_DS
                         path to the data source administration YAML file
-  -p {all,Windows,Linux,PRE,macOS,AWS,GCP,Azure,Azure AD,Office 365,SaaS,Network}, --platform {all,Windows,Linux,PRE,macOS,AWS,GCP,Azure,Azure AD,Office 365,SaaS,Network}
+  -p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}, --platform {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}
                         specify the platform for the Navigator layer file
                         (default = platform(s) specified in the YAML file).
                         Multiple platforms can be provided with extra
@@ -119,7 +119,7 @@ optional arguments:
 
 ```
 usage: dettect.py visibility [-h] -ft FILE_TECH [-fd FILE_DS]
-                             [-p {all,Windows,Linux,PRE,macOS,AWS,GCP,Azure,Azure AD,Office 365,SaaS,Network}]
+                             [-p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}]
                              [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
                              [--all-scores] [-l] [-e] [-o] [-g]
                              [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [--health]
@@ -138,7 +138,7 @@ optional arguments:
   -fd FILE_DS, --file-ds FILE_DS
                         path to the data source administration YAML file (used
                         to add metadata on the involved data sources)
-  -p {all,Windows,Linux,PRE,macOS,AWS,GCP,Azure,Azure AD,Office 365,SaaS,Network}, --platform {all,Windows,Linux,PRE,macOS,AWS,GCP,Azure,Azure AD,Office 365,SaaS,Network}
+  -p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}, --platform {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}
                         specify the platform for the Navigator layer file
                         (default = platform(s) specified in the YAML file).
                         Multiple platforms can be provided with extra
@@ -176,7 +176,7 @@ optional arguments:
 
 ```
 usage: dettect.py detection [-h] -ft FILE_TECH [-fd FILE_DS]
-                            [-p {all,Windows,Linux,PRE,macOS,AWS,GCP,Azure,Azure AD,Office 365,SaaS,Network}]
+                            [-p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}]
                             [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
                             [--all-scores] [-l] [-e] [-o] [-g]
                             [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [--health]
@@ -196,7 +196,7 @@ optional arguments:
                         path to the data source administration YAML file (used
                         in the overlay with visibility to add metadata on the
                         involved data sources)
-  -p {all,Windows,Linux,PRE,macOS,AWS,GCP,Azure,Azure AD,Office 365,SaaS,Network}, --platform {all,Windows,Linux,PRE,macOS,AWS,GCP,Azure,Azure AD,Office 365,SaaS,Network}
+  -p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}, --platform {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}
                         specify the platform for the Navigator layer file
                         (default = platform(s) specified in the YAML file).
                         Multiple platforms can be provided with extra
@@ -235,7 +235,7 @@ optional arguments:
 ```
 usage: dettect.py group [-h] [-g GROUPS] [-o OVERLAY]
                         [-t {group,visibility,detection}] [--software-group]
-                        [-p {all,Windows,Linux,PRE,macOS,AWS,GCP,Azure,Azure AD,Office 365,SaaS,Network}]
+                        [-p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}]
                         [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
                         [--all-scores] [-of OUTPUT_FILENAME] [-ln LAYER_NAME]
                         [--health] [--local-stix-path LOCAL_STIX_PATH]
@@ -269,8 +269,8 @@ optional arguments:
                         techniques the software supports (does not influence
                         the scores). If overlay group(s) are provided, only
                         software related to those group(s) are included
-  -p {all,Windows,Linux,PRE,macOS,AWS,GCP,Azure,Azure AD,Office 365,SaaS,Network}, --platform {all,Windows,Linux,PRE,macOS,AWS,GCP,Azure,Azure AD,Office 365,SaaS,Network}
-                        specify the platform (default = Windows). Multiple
+  -p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}, --platform {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}
+                        specify the platform (default = all). Multiple
                         platforms can be provided with extra '-p/--platform'
                         arguments
   -sd SEARCH_DETECTION, --search-detection SEARCH_DETECTION
