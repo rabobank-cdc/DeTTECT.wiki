@@ -58,9 +58,9 @@ optional arguments:
 
 ```
 usage: dettect.py datasource [-h] [-ft FILE_TECH] -fd FILE_DS
-                             [-p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}]
-                             [-s SEARCH] [-l] [-e] [-g] [-y] [-ya] [-u]
-                             [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [--health]
+                             [-a APPLICABLE_TO] [-s SEARCH] [-l] [-e] [-g]
+                             [-y] [-ya] [-u] [-of OUTPUT_FILENAME]
+                             [-ln LAYER_NAME] [--health]
                              [--local-stix-path LOCAL_STIX_PATH]
                              [--update-to-sub-techniques]
 
@@ -75,11 +75,12 @@ optional arguments:
                         visibility scores)
   -fd FILE_DS, --file-ds FILE_DS
                         path to the data source administration YAML file
-  -p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}, --platform {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}
-                        specify the platform for the Navigator layer file
-                        (default = platform(s) specified in the YAML file).
-                        Multiple platforms can be provided with extra
-                        '-p/--platform' arguments
+  -a APPLICABLE_TO, --applicable-to APPLICABLE_TO
+                        specify which data source objects to include by
+                        filtering on applicable to value(s) (used to define
+                        the type of system). You can provide multiple
+                        applicable to values with extra '-a/--applicable-to'
+                        arguments
   -s SEARCH, --search SEARCH
                         only include data sources which match the provided EQL
                         query
@@ -118,7 +119,7 @@ optional arguments:
 `python dettect.py visibility -h`
 
 ```
-usage: dettect.py visibility [-h] -ft FILE_TECH [-fd FILE_DS]
+usage: dettect.py visibility [-h] -ft FILE_TECH
                              [-p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}]
                              [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
                              [--all-scores] [-l] [-e] [-o] [-g]
@@ -135,9 +136,6 @@ optional arguments:
   -ft FILE_TECH, --file-tech FILE_TECH
                         path to the technique administration YAML file (used
                         to score the level of visibility)
-  -fd FILE_DS, --file-ds FILE_DS
-                        path to the data source administration YAML file (used
-                        to add metadata on the involved data sources)
   -p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}, --platform {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}
                         specify the platform for the Navigator layer file
                         (default = platform(s) specified in the YAML file).
@@ -175,7 +173,7 @@ optional arguments:
 `python dettect.py detection -h`
 
 ```
-usage: dettect.py detection [-h] -ft FILE_TECH [-fd FILE_DS]
+usage: dettect.py detection [-h] -ft FILE_TECH
                             [-p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}]
                             [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
                             [--all-scores] [-l] [-e] [-o] [-g]
@@ -192,10 +190,6 @@ optional arguments:
   -ft FILE_TECH, --file-tech FILE_TECH
                         path to the technique administration YAML file (used
                         to score the level of detection)
-  -fd FILE_DS, --file-ds FILE_DS
-                        path to the data source administration YAML file (used
-                        in the overlay with visibility to add metadata on the
-                        involved data sources)
   -p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}, --platform {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}
                         specify the platform for the Navigator layer file
                         (default = platform(s) specified in the YAML file).
