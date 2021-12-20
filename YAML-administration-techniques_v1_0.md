@@ -18,7 +18,7 @@ Current version: version [1.2](YAML-administration-techniques_v1_2)
 
 | Name         | Type              | Required | Description                                                                                                            |
 | ------------ | ----------------- | -------- | ---------------------------------------------------------------------------------------------------------------------- |
-| technique_id | string            | yes      | The technique ID according to MITRE ATT&CK. E.g. T1056.004.                                                            |
+| technique_id | string            | yes      | The technique ID according to MITRE ATT&CK. E.g. T1055.012.                                                            |
 | detection    | detection object  | yes      | Detection object containing information on the detection and score. See the description of the detection object below. |
 | visibility   | visibility object | yes      | Visibility object containing the visibility score. See the description of the visibility object below.                 |
 

@@ -12,12 +12,12 @@ techniques and groups. The following file types can be identified:
 
 ## Editing YAML files
 
-- To edit YAML files, use the [DeTT&CT Editor](https://rabobank-cdc.github.io/dettect-editor) or your favourite text editor.
-  - The Editor is entirely client-side.
-- The full YAML specification can be found
-  [here](https://yaml.org/spec/1.2/spec.html).
+- To edit YAML files, we highly recommend using the [DeTT&CT Editor](https://rabobank-cdc.github.io/dettect-editor).
+  - The Editor is operating entirely client-side.
 - For a description of the data fields and objects, check the
   documentation pages:
   - [Data sources administration](YAML-administration-data-sources)
   - [Techniques administration](YAML-administration-techniques_v1_2)
   - [Groups administration](YAML-administration-groups)
+- The full YAML specification can be found
+  [here](https://yaml.org/spec/1.2/spec.html).

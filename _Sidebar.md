@@ -7,8 +7,8 @@
    - [Docker](Installation-and-requirements#docker)
    - [Local installation](Installation-and-requirements#local-installation)
 4. [Getting started / How to](Getting-started)
-   - [The modes of DeTT&CT](Getting-started)
-   - [How to use the framework](Getting-started#how-to-use-the-framework)
+   - [DeTT&CT tools](DeTT&CT-tools)
+   - [How to use the framework](How-to-use-the-framework)
    - [`dettect.py` - help texts](Help-texts)
    - [EQL - exclude/include YAML objects](EQL)
 5. [Changelog](Changelog)
@@ -21,10 +21,11 @@
    - [What information can be recorded](Data-sources#what-information-can-be-recorded)
    - [Visualise in the ATT&CK Navigator](Data-sources#visualise-in-the-attck-navigator)
    - [Excel output](Data-sources#excel-output)
-2. [Data sources per platform](Data-sources-per-platform)
-3. [Data quality](Data-quality)
-4. [Scoring data quality](Data-quality-scoring)
-5. [Improvement graph](Data-sources-graph)
+2. [DeTT&CT data sources](DeTT&CT-data-sources)
+3. [Data sources per platform](Data-sources-per-platform)
+4. [Data quality](Data-quality)
+5. [Scoring data quality](Data-quality-scoring)
+6. [Improvement graph](Data-sources-graph)
 
 **Visibility Coverage**
 ---
@@ -62,5 +63,4 @@
 2. [Data sources](YAML-administration-data-sources)
 3. [Techniques](YAML-administration-techniques_v1_2)
 4. [Groups](YAML-administration-groups)
-5. [DeTT&CT Editor](DeTTECT-Editor)
-
+5. [DeTT&CT Editor](DeTT%CT-Editor)

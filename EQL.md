@@ -64,11 +64,11 @@ Take into account the following schema:
 Below you will find a few examples on how to get started using EQL in DeTT&CT.
 
 #### Filter on `applicable_to`
-Filter on the key-value pair `applicable_to` within the techniques administration YAML file. For example, to only include 'client endpoints':
+Filter on the key-value pair `applicable_to` within the techniques administration YAML file. For example, to only include 'Windows workstations':
 ```
-python dettect.py d -ft sample-data/techniques-administration-endpoints.yaml  --layer --search-detection "techniques where arrayContains(detection.applicable_to, 'client endpoints')"
+python dettect.py d -ft sample-data/techniques-administration-endpoints.yaml  --layer --search-detection "techniques where arrayContains(detection.applicable_to, 'Windows workstations')"
 ```
-Multiple `applicable_to` values can be provided by adding a comma after `'client endpoints'` and a new value.
+Multiple `applicable_to` values can be provided by adding a comma after `'Windows workstations'` and a new value.
 
 #### Only include detections implemented at a specific location
 The EQL query for including only detections implemented at a specific location can be achieved with a very similar query as used within filtering on `applicable_to`. Again we use the EQL function `arrayContains`:
@@ -98,14 +98,14 @@ python dettect.py ds -fd sample-data/data-sources-endpoints.yaml -l --search "da
 #### Visualise improvements in detection coverage over time
 Once you have built-up history on when detection/visibility scores have changed (within the `score_logbook`), you can visualise this change within an ATT&CK Navigator layer file using an EQL query. Of course, also without much history, this can be done purely based on when you have added new detections or visibility.
 
-First, we create a layer showing only the detections with a date before 2017-11-01. Be aware that in these cases you have to include the option `--all-scores`. Otherwise, the EQL query will only include the most recent detection [`score` objects](YAML-administration-techniques_v1_2#score-object) (from within a `score_logbook`) and thereby creating a false representation of your detection coverage. For the sample technique administration file, this would not make a difference. However, imagine that the detection for T1041 was improved after 2017-11-01 to a score level of 4. In this case, the whole detection for T1041 is not part of the Navigator layer file, as only the most recent `score` objects were included in the search.
+First, we create a layer showing only the detections with a date before 2021-10-01. Be aware that in these cases you have to include the option `--all-scores`. Otherwise, the EQL query will only include the most recent detection [`score` objects](YAML-administration-techniques_v1_2#score-object) (from within a `score_logbook`) and thereby creating a false representation of your detection coverage. (*For example, the detection for T1569.002 (as present in the [sample technique administration](https://github.com/rabobank-cdc/DeTTECT/blob/master/sample-data/techniques-administration-endpoints.yaml)) was improved after 2021-10-01 with a score of level 4. In this case, the whole detection for T1569.002 would not part of the Navigator layer file, as only the most recent `score` objects were included in the search*).
 
-Detection coverage before 2017-11-01:
+Detection coverage before 2021-10-01:
 ```
-python dettect.py d -ft sample-data/techniques-administration-endpoints.yaml -l --search-detection "techniques where detection.score_logbook.date < '2017-11-01'" --all-scores
+python dettect.py d -ft sample-data/techniques-administration-endpoints.yaml -l --search-detection "techniques where detection.score_logbook.date < '2021-10-01'" --all-scores
 ```
 
-<p><img src="images/detection_coverage_before_20171101.png" alt="Detection coverage before 2017-11-01" width=100% height=100%, align="left">
+<p><img src="images/detection_coverage_before_20211001.png" alt="Detection coverage before 2021-10-01" width=100% height=100%, align="left">
 
 &nbsp;<br><br>
 And then we create a Navigator layer showing the current detection coverage:
@@ -122,17 +122,18 @@ python dettect.py d -ft sample-data/techniques-administration-endpoints.yaml -l
 #### Data sources
 
 ```python
-{'data_sources': {'data_source_name': 'string',
-                  'date_registered': 'mixed',
-                  'date_connected': 'mixed',
-                  'products': ['string'],
+{'data_sources': {'applicable_to': 'string',
                   'available_for_data_analytics': 'boolean',
                   'comment': 'string',
-                  'data_quality': {'device_completeness': 'number',
+                  'data_quality': {'consistency': 'number',
                                    'data_field_completeness': 'number',
-                                   'timeliness': 'number',
-                                   'consistency': 'number',
-                                   'retention': 'number'}}}
+                                   'device_completeness': 'number',
+                                   'retention': 'number',
+                                   'timeliness': 'number'},
+                  'data_source_name': 'string',
+                  'date_connected': 'null',
+                  'date_registered': 'null',
+                  'products': ['string']}}
 ```
 
 #### Visibility

@@ -1,10 +1,10 @@
 # Future developments
-See below the list of possible future developments.
+See below a list of some possible future developments.
 
 ## DeTT&CT CLI
 
 - Data sources
-  - [ ] Can make use of `applicable_to` for data sources.
+  - [x] ~~Can make use of `applicable_to` for data sources.~~
   - [ ] Similar to the technique YAML file have `score_logbook` for data sources.
 - ATT&CK Mitigations
   - [ ] Add the possibility to administrate and score preventive and protective controls.
