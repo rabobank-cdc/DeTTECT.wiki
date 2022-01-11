@@ -20,7 +20,7 @@ You can record the following in the [YAML techniques administration file](YAML-a
 
 ### Visualise in the ATT&CK Navigator
 
-To generate a layer file for the [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) based on the technique administration file you can run the following command:
+To generate a layer file for the [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/#comment_underline=false) based on the technique administration file you can run the following command:
 ```
 python dettect.py v -ft sample-data/techniques-administration-endpoints.yaml -l
 ```

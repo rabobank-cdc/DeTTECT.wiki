@@ -16,4 +16,6 @@ DeTT&CT administrates all this information within different YAML files, and a [s
 - Excel files
 - Graphs
 
-For example, DeTT&CT can generate a layer file for the [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator), which shows you your visibility and detection coverage, or techniques and software used by certain threat actors.
+For example, DeTT&CT can generate a layer file for the [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/#comment_underline=false), which shows you your visibility and detection coverage, or techniques and software used by certain threat actors.
+
+*For layer files created by DeTT&CT, we recommend using this URL to the Navigator as it will make sure metadata in the layer file does not have a yellow underline: [https://mitre-attack.github.io/attack-navigator/#comment_underline=false](https://mitre-attack.github.io/attack-navigator/#comment_underline=false)*

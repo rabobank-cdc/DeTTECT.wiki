@@ -21,7 +21,7 @@ You can find an example data source administration YAML file [here](https://gith
 
 ### Visualise in the ATT&CK Navigator
 
-Based on the data sources defined and scored in the data source administration file. DeTT&CT can generate an [ATT&CK Navigator](https://github.com/mitre-attack/attack-navigator) layer file. The data sources are mapped to the ATT&CK techniques to visualise your rough visibility coverage. This gives you a rough overview of your potential visibility coverage. Often, this is the first step in getting an overview of your actual visibility coverage (see: [How to use the framework](How-to-use-the-framework)).
+Based on the data sources defined and scored in the data source administration file. DeTT&CT can generate an [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/#comment_underline=false) layer file. The data sources are mapped to the ATT&CK techniques to visualise your rough visibility coverage. This gives you a rough overview of your potential visibility coverage. Often, this is the first step in getting an overview of your actual visibility coverage (see: [How to use the framework](How-to-use-the-framework)).
 
 To generate a layer file for the ATT&CK Navigator based on the data sources administration file, you can run the following command:
 ```
