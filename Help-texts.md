@@ -11,13 +11,16 @@ Below you will find all the help texts present in `dettect.py`:
 `python dettect.py -h`
 
 ```
-usage: dettect.py [-h] [--version]  ...
+usage: dettect.py [-h] [--version] [-i]  ...
 
 Detect Tactics, Techniques & Combat Threats
 
-options:
-  -h, --help       show this help message and exit
-  --version        show program's version number and exit
+optional arguments:
+  -h, --help         show this help message and exit
+  --version          show program's version number and exit
+  -i, --interactive  launch the interactive menu, which has support for all
+                     modes but not all of the arguments that are available in
+                     the CLI
 
 MODE:
   Select the mode to use. Every mode has its own arguments and help info
@@ -25,16 +28,14 @@ MODE:
   generic} --help
 
   
-    editor (e)     DeTT&CT Editor
-    datasource (ds)
-                   data source mapping and quality
-    visibility (v)
-                   visibility coverage mapping based on techniques and data
-                   sources
-    detection (d)  detection coverage mapping based on techniques
-    group (g)      threat actor group mapping
-    generic (ge)   includes: statistics on ATT&CK data source and updates on
-                   techniques, groups and software
+    editor (e)       DeTT&CT Editor
+    datasource (ds)  data source mapping and quality
+    visibility (v)   visibility coverage mapping based on techniques and data
+                     sources
+    detection (d)    detection coverage mapping based on techniques
+    group (g)        threat actor group mapping
+    generic (ge)     includes: statistics on ATT&CK data source and updates on
+                     techniques, groups and software
 
 Source: https://github.com/rabobank-cdc/DeTTECT
 ```
@@ -47,7 +48,7 @@ usage: dettect.py editor [-h] [-p PORT]
 
 Start the DeTT&CT Editor for easy editing the YAML administration files
 
-options:
+optional arguments:
   -h, --help            show this help message and exit
   -p PORT, --port PORT  port where the webserver listens on (default is 8080)
 ```
@@ -61,11 +62,12 @@ usage: dettect.py datasource [-h] [-ft FILE_TECH] -fd FILE_DS
                              [-y] [-ya] [-u] [-of OUTPUT_FILENAME]
                              [-ln LAYER_NAME] [--health]
                              [--local-stix-path LOCAL_STIX_PATH]
+                             [--update-to-sub-techniques]
 
 Create a heat map based on data sources, output data sources to Excel or
 generate a data source improvement graph.
 
-options:
+optional arguments:
   -h, --help            show this help message and exit
   -ft FILE_TECH, --file-tech FILE_TECH
                         path to the technique administration YAML file (used
@@ -108,33 +110,37 @@ options:
   --local-stix-path LOCAL_STIX_PATH
                         path to a local STIX repository to use DeTT&CT offline
                         or to use a specific version of STIX objects
+  --update-to-sub-techniques
+                        Update the technique administration YAML file to
+                        ATT&CK with sub-techniques
 ```
 
 ### Visibility
 `python dettect.py visibility -h`
 
 ```
-usage: dettect.py visibility [-h] -ft FILE_TECH [-p PLATFORM]
+usage: dettect.py visibility [-h] -ft FILE_TECH
+                             [-p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}]
                              [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
                              [--all-scores] [-l] [-e] [-o] [-g]
                              [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [--health]
                              [--local-stix-path LOCAL_STIX_PATH]
+                             [--update-to-sub-techniques]
 
 Create a heat map based on visibility scores, overlay visibility with
 detections, output to Excel or check the health of the technique
 administration YAML file.
 
-options:
+optional arguments:
   -h, --help            show this help message and exit
   -ft FILE_TECH, --file-tech FILE_TECH
                         path to the technique administration YAML file (used
                         to score the level of visibility)
-  -p PLATFORM, --platform PLATFORM
+  -p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}, --platform {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}
                         specify the platform for the Navigator layer file
                         (default = platform(s) specified in the YAML file).
                         Multiple platforms can be provided with extra
-                        '-p/--platform' arguments. The available platforms can
-                        be listed from the generic mode: 'ge --list-platforms'
+                        '-p/--platform' arguments
   -sd SEARCH_DETECTION, --search-detection SEARCH_DETECTION
                         only include detection objects which match the
                         provided EQL query
@@ -158,33 +164,37 @@ options:
   --local-stix-path LOCAL_STIX_PATH
                         path to a local STIX repository to use DeTT&CT offline
                         or to use a specific version of STIX objects
+  --update-to-sub-techniques
+                        Update the technique administration YAML file to
+                        ATT&CK with sub-techniques
 ```
 
 ### Detection
 `python dettect.py detection -h`
 
 ```
-usage: dettect.py detection [-h] -ft FILE_TECH [-p PLATFORM]
+usage: dettect.py detection [-h] -ft FILE_TECH
+                            [-p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}]
                             [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
                             [--all-scores] [-l] [-e] [-o] [-g]
                             [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [--health]
                             [--local-stix-path LOCAL_STIX_PATH]
+                            [--update-to-sub-techniques]
 
 Create a heat map based on detection scores, overlay detections with
 visibility, generate a detection improvement graph, output to Excel or check
 the health of the technique administration YAML file.
 
-options:
+optional arguments:
   -h, --help            show this help message and exit
   -ft FILE_TECH, --file-tech FILE_TECH
                         path to the technique administration YAML file (used
                         to score the level of detection)
-  -p PLATFORM, --platform PLATFORM
+  -p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}, --platform {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}
                         specify the platform for the Navigator layer file
                         (default = platform(s) specified in the YAML file).
                         Multiple platforms can be provided with extra
-                        '-p/--platform' arguments. The available platforms can
-                        be listed from the generic mode: 'ge --list-platforms'
+                        '-p/--platform' arguments
   -sd SEARCH_DETECTION, --search-detection SEARCH_DETECTION
                         only include detection objects which match the
                         provided EQL query
@@ -208,23 +218,27 @@ options:
   --local-stix-path LOCAL_STIX_PATH
                         path to a local STIX repository to use DeTT&CT offline
                         or to use a specific version of STIX objects
+  --update-to-sub-techniques
+                        Update the technique administration YAML file to
+                        ATT&CK with sub-techniques
 ```
 
 ### Group
 `python dettect.py group -h`
 
 ```
-usage: dettect.py group [-h] [-g GROUPS] [-d {enterprise,ics}] [-o OVERLAY]
+usage: dettect.py group [-h] [-g GROUPS] [-o OVERLAY]
                         [-t {group,visibility,detection}] [--software-group]
-                        [-p PLATFORM] [-sd SEARCH_DETECTION]
-                        [-sv SEARCH_VISIBILITY] [--all-scores]
-                        [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [--health]
-                        [--local-stix-path LOCAL_STIX_PATH]
+                        [-p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}]
+                        [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
+                        [--all-scores] [-of OUTPUT_FILENAME] [-ln LAYER_NAME]
+                        [--health] [--local-stix-path LOCAL_STIX_PATH]
+                        [--update-to-sub-techniques]
 
 Create threat actor group heat maps, compare group(s) and compare group(s)
 with visibility and detection coverage.
 
-options:
+optional arguments:
   -h, --help            show this help message and exit
   -g GROUPS, --groups GROUPS
                         specify the ATT&CK Groups to include. Group can be its
@@ -232,10 +246,6 @@ options:
                         Groups can be provided with extra '-g/--group'
                         arguments. Another option is to provide a YAML file
                         with a custom group(s)
-  -d {enterprise,ics}, --domain {enterprise,ics}
-                        specify the ATT&CK domain (default = enterprise). This
-                        argument is ignored if a domain is specified in the
-                        Group YAML file.
   -o OVERLAY, --overlay OVERLAY
                         specify what to overlay on the group(s) (provided
                         using the arguments \-g/--groups\): group(s),
@@ -253,11 +263,10 @@ options:
                         techniques the software supports (does not influence
                         the scores). If overlay group(s) are provided, only
                         software related to those group(s) are included
-  -p PLATFORM, --platform PLATFORM
+  -p {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}, --platform {all,PRE,Windows,macOS,Linux,Office 365,Azure AD,Google Workspace,IaaS,SaaS,Network,Containers}
                         specify the platform (default = all). Multiple
                         platforms can be provided with extra '-p/--platform'
-                        arguments. The available platforms can be listed from
-                        the generic mode: 'ge --list-platforms'
+                        arguments
   -sd SEARCH_DETECTION, --search-detection SEARCH_DETECTION
                         only include detection objects which match the
                         provided EQL query
@@ -275,40 +284,29 @@ options:
   --local-stix-path LOCAL_STIX_PATH
                         path to a local STIX repository to use DeTT&CT offline
                         or to use a specific version of STIX objects
+  --update-to-sub-techniques
+                        Update the technique administration YAML file to
+                        ATT&CK with sub-techniques
 ```
 
 ### Generic
 `python dettect.py generic -h`
 
 ```
-usage: dettect.py generic [-h] [-ds [{enterprise,ics}]] [-p PLATFORM]
-                          [-m [{enterprise,ics,mobile}]]
-                          [--list-platforms [{enterprise,ics}]]
+usage: dettect.py generic [-h] [-ds] [-m {enterprise,mobile}]
                           [-u {techniques,groups,software}]
                           [--sort {modified,created}]
                           [--local-stix-path LOCAL_STIX_PATH]
 
 Generic functions which will output to stdout.
 
-options:
+optional arguments:
   -h, --help            show this help message and exit
-  -ds [{enterprise,ics}], --datasources [{enterprise,ics}]
-                        get a sorted count on how many ATT&CK techniquesare
-                        covered by a particular data source (default =
-                        enterprise data sources)
-  -p PLATFORM, --platform PLATFORM
-                        only include data sources for the provided ATT&CK
-                        platforms in the '-ds' argument (default = all).
-                        Multiple platforms can be provided with extra
-                        '-p/--platform' arguments. The available platforms can
-                        be listed using '--list-platforms'
-  -m [{enterprise,ics,mobile}], --mitigations [{enterprise,ics,mobile}]
+  -ds, --datasources    get a sorted count on how many ATT&CK Enterprise
+                        techniques are covered by a particular Data Source
+  -m {enterprise,mobile}, --mitigations {enterprise,mobile}
                         get a sorted count on how many ATT&CK Enterprise or
                         Mobile techniques are covered by a Mitigation
-  --list-platforms [{enterprise,ics}]
-                        list the ATT&CK Enterprise or ICS (default =
-                        Enterprise) platforms that can be used with the
-                        '-p/--platform' argument
   -u {techniques,groups,software}, --updates {techniques,groups,software}
                         get a sorted list for when updates were released for
                         techniques, groups or software

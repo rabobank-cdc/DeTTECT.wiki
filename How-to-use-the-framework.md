@@ -94,121 +94,133 @@ Two general comments we would like to make:
 Using the command `python dettect.py generic -ds`, you can determine which data sources within ATT&CK cover the most techniques. This can, for example, be useful to guide you in identifying which data sources will provide you with a lot of visibility and are hence a good candidate to have available in a SIEM (like) solution.
 
 ```
-Count  Data Source
---------------------------------------------------
-255    Command Execution
-206    Process Creation
-98     File Modification
-88     File Creation
-82     Network Traffic Flow
-78     OS API Execution
-70     Network Traffic Content
-58     Windows Registry Key Modification
-58     Network Connection Creation
-55     Application Log Content
-50     Module Load
-46     File Access
-46     Web [DeTT&CT data source]
-37     File Metadata
-32     Logon Session Creation
-26     Script Execution
-22     Response Content
-21     Internal DNS [DeTT&CT data source]
-20     User Account Authentication
-18     Process Access
-17     Windows Registry Key Creation
-17     Email [DeTT&CT data source]
-15     Service Creation
-15     Host Status
-13     Active Directory Object Modification
-12     Service Metadata
-11     Process Metadata
-10     Driver Load
-10     File Deletion
-9      Firmware Modification
-9      Logon Session Metadata
-9      Process Modification
-8      User Account Metadata
-7      Windows Registry Key Access
-7      Scheduled Job Creation
-7      Malware Metadata
-7      Active Directory Credential Request
-6      Container Creation
-6      Web Credential Usage
-6      Response Metadata
-6      User Account Creation
-6      Drive Modification
-6      User Account Modification
-5      Instance Creation
-5      Active DNS
-5      Passive DNS
-5      Network Share Access
-5      Drive Access
-5      Service Modification
-4      Image Creation
-4      Instance Start
-4      Active Directory Object Creation
-4      Malware Content
-4      Social Media
-4      Domain Registration
-4      Drive Creation
-4      Windows Registry Key Deletion
-3      Active Directory Object Access
-3      Instance Metadata
-3      Container Start
-3      Web Credential Creation
-3      Firewall Rule Modification
-3      Firewall Disable
-3      Instance Deletion
-3      Snapshot Creation
-3      Process Termination
-2      Cloud Storage Enumeration
-2      Cloud Storage Access
-2      Pod Metadata
-2      Active Directory Object Deletion
-2      Cloud Service Modification
-2      Cloud Service Disable
-2      Certificate Registration
-2      Cloud Storage Metadata
-2      Instance Modification
-2      Instance Stop
-2      Firewall Metadata
-2      Firewall Enumeration
-2      Group Enumeration
-2      Group Metadata
-2      Image Metadata
-2      Scheduled Job Metadata
-2      Scheduled Job Modification
-2      Kernel Module Load
-2      WMI Creation
-2      Group Modification
-2      Driver Metadata
-2      Snapshot Modification
-2      Snapshot Deletion
-2      Volume Deletion
-2      Cloud Storage Modification
-2      Cloud Service Enumeration
-1      Cluster Metadata
-1      Container Enumeration
-1      Container Metadata
-1      Pod Enumeration
-1      Pod Creation
-1      Pod Modification
-1      Instance Enumeration
-1      Snapshot Metadata
-1      Snapshot Enumeration
-1      Volume Metadata
-1      Volume Enumeration
-1      Named Pipe Metadata
-1      User Account Deletion
-1      Image Modification
-1      Volume Creation
-1      Volume Modification
-1      Cloud Storage Creation
-1      Cloud Service Metadata
-1      Image Deletion
-1      Cloud Storage Deletion
-1      DHCP [DeTT&CT data source]
+Count  Data Source                              Platform(s)
+------------------------------------------------------------------------------------------------------------------------
+255    Command Execution                        Containers, Linux, Network, Windows, macOS
+206    Process Creation                         Linux, Windows, macOS
+98     File Modification                        Linux, Network, Windows, macOS
+88     File Creation                            Linux, Network, Windows, macOS
+82     Network Traffic Flow                     IaaS, Linux, Windows, macOS
+78     OS API Execution                         Linux, Windows, macOS
+70     Network Traffic Content                  IaaS, Linux, Windows, macOS
+58     Windows Registry Key Modification        Windows
+58     Network Connection Creation              IaaS, Linux, Windows, macOS
+55     Application Log Content                  Google Workspace, IaaS, Linux, Office 365, SaaS, Windows, macOS
+50     Module Load                              Linux, Windows, macOS
+46     File Access                              Linux, Network, Windows, macOS
+46     Web [DeTT&CT data source]                Windows, macOS, Linux, IaaS, Office 365, Google Workspace, SaaS,
+                                                Network, Containers
+37     File Metadata                            Linux, Network, Windows, macOS
+32     Logon Session Creation                   Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows,
+                                                macOS
+26     Script Execution                         Windows
+22     Response Content                         PRE
+21     Internal DNS [DeTT&CT data source]       Windows, macOS, Linux, IaaS, Network, Containers
+20     User Account Authentication              Azure AD, Containers, Google Workspace, IaaS, Linux, Office 365, SaaS,
+                                                Windows, macOS
+18     Process Access                           Linux, Windows, macOS
+17     Windows Registry Key Creation            Windows
+17     Email [DeTT&CT data source]              Windows, macOS, Linux, Office 365, Google Workspace, SaaS
+15     Service Creation                         Linux, Windows, macOS
+15     Host Status                              Linux, Windows, macOS
+13     Active Directory Object Modification     Azure AD, Windows
+12     Service Metadata                         Linux, Windows, macOS
+11     Process Metadata                         Linux, Windows, macOS
+10     Driver Load                              Linux, Windows, macOS
+10     File Deletion                            Linux, Network, Windows, macOS
+9      Firmware Modification                    Linux, Windows, macOS
+9      Logon Session Metadata                   Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows,
+                                                macOS
+9      Process Modification                     Linux, Windows, macOS
+8      User Account Metadata                    Azure AD, Containers, Google Workspace, IaaS, Linux, Office 365, SaaS,
+                                                Windows, macOS
+7      Windows Registry Key Access              Windows
+7      Scheduled Job Creation                   Containers, Linux, Windows, macOS
+7      Malware Metadata                         PRE
+7      Active Directory Credential Request      Azure AD, Windows
+6      Container Creation                       Containers
+6      Web Credential Usage                     Azure AD, Google Workspace, Linux, Office 365, SaaS, Windows, macOS
+6      Response Metadata                        PRE
+6      User Account Creation                    Azure AD, Containers, Google Workspace, IaaS, Linux, Office 365, SaaS,
+                                                Windows, macOS
+6      Drive Modification                       Linux, Windows, macOS
+6      User Account Modification                Azure AD, Containers, Google Workspace, IaaS, Linux, Office 365, SaaS,
+                                                Windows, macOS
+5      Instance Creation                        IaaS
+5      Active DNS                               PRE
+5      Passive DNS                              PRE
+5      Network Share Access                     Linux, Windows, macOS
+5      Drive Access                             Linux, Windows, macOS
+5      Service Modification                     Linux, Windows, macOS
+4      Image Creation                           IaaS
+4      Instance Start                           IaaS
+4      Active Directory Object Creation         Azure AD, Windows
+4      Malware Content                          PRE
+4      Social Media                             PRE
+4      Domain Registration                      PRE
+4      Drive Creation                           Linux, Windows, macOS
+4      Windows Registry Key Deletion            Windows
+3      Active Directory Object Access           Azure AD, Windows
+3      Instance Metadata                        IaaS
+3      Container Start                          Containers
+3      Web Credential Creation                  Azure AD, Google Workspace, Linux, Office 365, SaaS, Windows, macOS
+3      Firewall Rule Modification               Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows,
+                                                macOS
+3      Firewall Disable                         Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows,
+                                                macOS
+3      Instance Deletion                        IaaS
+3      Snapshot Creation                        IaaS
+3      Process Termination                      Linux, Windows, macOS
+2      Cloud Storage Enumeration                IaaS
+2      Cloud Storage Access                     IaaS
+2      Pod Metadata                             Containers
+2      Active Directory Object Deletion         Azure AD, Windows
+2      Cloud Service Modification               Azure AD, Google Workspace, IaaS, Office 365, SaaS
+2      Cloud Service Disable                    Azure AD, Google Workspace, IaaS, Office 365, SaaS
+2      Certificate Registration                 PRE
+2      Cloud Storage Metadata                   IaaS
+2      Instance Modification                    IaaS
+2      Instance Stop                            IaaS
+2      Firewall Metadata                        Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows,
+                                                macOS
+2      Firewall Enumeration                     Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows,
+                                                macOS
+2      Group Enumeration                        Azure AD, Google Workspace, IaaS, Office 365, SaaS, Windows
+2      Group Metadata                           Azure AD, Google Workspace, IaaS, Office 365, SaaS, Windows
+2      Image Metadata                           IaaS
+2      Scheduled Job Metadata                   Containers, Linux, Windows, macOS
+2      Scheduled Job Modification               Containers, Linux, Windows, macOS
+2      Kernel Module Load                       Linux, macOS
+2      WMI Creation                             Windows
+2      Group Modification                       Azure AD, Google Workspace, IaaS, Office 365, SaaS, Windows
+2      Driver Metadata                          Linux, Windows, macOS
+2      Snapshot Modification                    IaaS
+2      Snapshot Deletion                        IaaS
+2      Volume Deletion                          IaaS, Linux, Windows, macOS
+2      Cloud Storage Modification               IaaS
+2      Cloud Service Enumeration                Azure AD, Google Workspace, IaaS, Office 365, SaaS
+1      Cluster Metadata                         Containers
+1      Container Enumeration                    Containers
+1      Container Metadata                       Containers
+1      Pod Enumeration                          Containers
+1      Pod Creation                             Containers
+1      Pod Modification                         Containers
+1      Instance Enumeration                     IaaS
+1      Snapshot Metadata                        IaaS
+1      Snapshot Enumeration                     IaaS
+1      Volume Metadata                          IaaS, Linux, Windows, macOS
+1      Volume Enumeration                       IaaS, Linux, Windows, macOS
+1      Named Pipe Metadata                      Linux, Windows, macOS
+1      User Account Deletion                    Azure AD, Containers, Google Workspace, IaaS, Linux, Office 365, SaaS,
+                                                Windows, macOS
+1      Image Modification                       IaaS
+1      Volume Creation                          IaaS, Linux, Windows, macOS
+1      Volume Modification                      IaaS, Linux, Windows, macOS
+1      Cloud Storage Creation                   IaaS
+1      Cloud Service Metadata                   Azure AD, Google Workspace, IaaS, Office 365, SaaS
+1      Image Deletion                           IaaS
+1      Cloud Storage Deletion                   IaaS
+1      DHCP [DeTT&CT data source]               Windows, macOS, Linux
 ```
 
 ### Add data sources and score data quality

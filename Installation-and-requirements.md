@@ -64,7 +64,7 @@ Execute the following steps to upgrade to a new version of DeTT&CT. Please note 
 ## Local installation
 #### Requirements
 
-- Python 3.6 and higher
+- Python 3.8 and higher
 - Have the following Python packages installed with its appropriate version: `attackcti`, `eql`, `pandas`, `plotly`, `ruamel.yaml`, `simplejson`, `taxii2-client` and `xlsxwriter`. See below on how to perform the installation using the `requirements.txt` file.
 
 #### Installation

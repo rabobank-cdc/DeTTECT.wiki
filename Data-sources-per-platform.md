@@ -1,3 +1,9 @@
+**Content:**
+- [Enterprise](#enterprise)
+- [ICS](#ics)
+
+
+## Enterprise
 The below mapping from data sources/data components to platforms is created on the information provided by MITRE within the [data source objects](https://attack.mitre.org/datasources/). Also, note that the below is only listing data components that are actually referenced by a technique. Therefore it does not include all data components as referenced in the [data source YAML files](https://github.com/mitre-attack/attack-datasources).
 
 | Data source | PRE | Windows | macOS | Linux | Office 365 | Azure AD | Google Workspace | SaaS | IaaS | Network | Containers | 
@@ -115,3 +121,54 @@ The below mapping from data sources/data components to platforms is created on t
 | Windows Registry: [Windows Registry Key Creation](https://attack.mitre.org/datasources/DS0024/#Windows%20Registry%20Key%20Creation) |    | X |   |   |   |   |   |   |   |   |   |
 | Windows Registry: [Windows Registry Key Deletion](https://attack.mitre.org/datasources/DS0024/#Windows%20Registry%20Key%20Deletion) |    | X |   |   |   |   |   |   |   |   |   |
 | Windows Registry: [Windows Registry Key Modification](https://attack.mitre.org/datasources/DS0024/#Windows%20Registry%20Key%20Modification) |    | X |   |   |   |   |   |   |   |   |   |
+
+## ICS
+
+**Official platform mapping is missing**
+
+An official mapping for ICS sources/data components to platforms is currently missing. Hence it's expected the below platform mapping will improve once available. The current mapping of data sources to platforms is determined in the following automated manner:
+- We check for every technique the listed data sources and note that down.
+- Besides noting down the data sources, we also take note of the platforms mentioned per technique.
+- The above two are combined to produce the final mapping.
+
+**DeTT&CT data sources**
+
+As we do not consider ourselves experts in the field of ICS, we have not included the DeTT&CT data sources. Any help and thus contributions on that matter are very much appreciated. *Possibly, with future developments of ATT&CK ICS, we could automate this part when Detection objects are introduced. However, it is not certain whether this will provide good results.*
+| Data source | Control Server | Data Historian | Device Configuration/Parameters | Engineering Workstation | Field Controller/RTU/PLC/IED | Human-Machine Interface | Input/Output Server | Safety Instrumented System/Protection Relay | Windows | None | 
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| Application Log Content |  X | X | X | X | X | X | X | X |   | X |
+| Asset Inventory |    |   |   | X |   |   |   |   |   |   |
+| Command Execution |  X | X |   | X | X | X | X | X |   |   |
+| Device Alarm |  X |   |   |   | X | X |   | X |   |   |
+| Device Configuration/Parameters |  X |   |   |   | X | X |   | X |   |   |
+| Drive Creation |  X | X |   |   |   | X |   |   |   |   |
+| Drive Modification |    |   |   |   | X |   |   |   |   |   |
+| File Access |  X | X |   | X | X | X |   | X |   |   |
+| File Creation |  X | X |   | X |   | X |   |   |   | X |
+| File Deletion |  X |   |   |   | X | X |   | X |   |   |
+| File Metadata |  X | X |   |   |   | X |   | X |   |   |
+| File Modification |  X | X |   | X | X | X |   | X |   |   |
+| Firmware Modification |    |   |   |   | X |   | X | X |   |   |
+| Logon Session Creation |  X | X |   | X | X | X | X | X |   |   |
+| Logon Session Metadata |  X | X |   |   | X | X | X | X |   |   |
+| Module Load |  X | X |   | X | X | X | X |   |   |   |
+| Network Connection Creation |  X | X | X | X | X | X | X | X |   | X |
+| Network Connections |    |   |   | X |   |   |   |   |   |   |
+| Network Flows |    |   |   | X |   |   |   |   |   |   |
+| Network Share Access |  X |   |   | X |   | X |   |   |   |   |
+| Network Traffic Content |  X | X | X | X | X | X | X | X |   | X |
+| Network Traffic Flow |  X | X | X | X | X | X | X | X |   | X |
+| OS API Execution |  X | X |   | X | X | X | X | X |   |   |
+| Process Creation |  X | X |   | X | X | X | X | X |   | X |
+| Process History/Live Data |  X |   | X |   | X | X | X | X |   |   |
+| Process Termination |  X | X | X | X | X | X | X |   |   |   |
+| Process/Event Alarm |  X |   | X | X | X | X | X | X |   |   |
+| Scheduled Job Metadata |  X |   |   |   |   | X |   |   |   |   |
+| Scheduled Job Modification |  X |   |   |   |   | X |   |   |   |   |
+| Script Execution |  X | X |   | X | X | X | X | X |   |   |
+| Service Creation |  X |   |   |   |   | X |   |   |   |   |
+| Service Metadata |  X | X |   | X |   | X |   |   |   |   |
+| Software/Firmware |    |   |   |   | X |   |   |   |   |   |
+| User Account Authentication |  X | X |   | X | X | X | X | X |   |   |
+| Windows Registry Key Deletion |    |   |   |   |   | X |   | X |   |   |
+| Windows Registry Key Modification |  X | X |   | X |   | X |   | X |   |   |

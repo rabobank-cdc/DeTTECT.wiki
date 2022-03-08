@@ -13,6 +13,7 @@
    - [EQL - exclude/include YAML objects](EQL)
 5. [Changelog](Changelog)
 6. [Future developments](Future-dev)
+7. [ICS - Inconsistencies](ICS-Inconsistencies)
 
 **Data sources**
 ---
