@@ -21,14 +21,4 @@ However, in the STIX objects we can find three additional assets:
 - None
 
 ### Group and Software IDs
-The Group and Software IDs used on the ICS wiki can not necessarily be found within its corresponding STIX objects. This is most likely done for two /asons:
-- Ensure consistency in the used IDs (from the perspective of STIX) when a Group or Software is present in both ICS and Enterprise.
-- Prevent the use of overlapping IDs when a Group or Software is unique to ICS.
-
-Examples:
-- The Group ALLANITE, which only exists in ICS, has the ID G0009 on the wiki but G1000 within STIX. Most likely done to prevent overlap with Enterprise were G0009 already exists and refers to Deep Panda instead of ALLANITE.
-
-  An example of Software would be ACAD/Medre.A (ICS wiki: S0018, ICS STIX: S1000).
-- The Group APT33 has the ID G0003 on the ICS wiki, but in STIX it has ID G0064. This makes sense from an ATT&CK Enterprise perspective where we can also find APT33, but with ID G0064 instead of G0003.
-
-  An example for Software would be Stuxnet (ICS wiki: S0010, ICS STIX: S0603, Enterprise STIX/wiki: S0603).
+The inconsistencies we found in the past for Group and Software IDs have been resolved because ATT&CK for ICS has joined attack.mitre.org.
