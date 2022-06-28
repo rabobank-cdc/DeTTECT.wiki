@@ -30,7 +30,7 @@ The below mapping from data sources/data components to platforms is created on t
 | Cloud Storage: [Cloud Storage Metadata](https://attack.mitre.org/datasources/DS0010/#Cloud%20Storage%20Metadata) |    |   |   |   |   |   |   |   | X |   |   |
 | Cloud Storage: [Cloud Storage Modification](https://attack.mitre.org/datasources/DS0010/#Cloud%20Storage%20Modification) |    |   |   |   |   |   |   |   | X |   |   |
 | Cluster: [Cluster Metadata](https://attack.mitre.org/datasources/DS0031/#Cluster%20Metadata) |    |   |   |   |   |   |   |   |   |   | X |
-| Command: [Command Execution](https://attack.mitre.org/datasources/DS0017/#Command%20Execution) |    | X | X | X |   |   |   |   |   | X | X |
+| Command: [Command Execution](https://attack.mitre.org/data-sources/DS0017/#Command%20Execution) |    | X | X | X |   |   |   |   |   | X | X |
 | Container: [Container Creation](https://attack.mitre.org/datasources/DS0032/#Container%20Creation) |    |   |   |   |   |   |   |   |   |   | X |
 | Container: [Container Enumeration](https://attack.mitre.org/datasources/DS0032/#Container%20Enumeration) |    |   |   |   |   |   |   |   |   |   | X |
 | Container: [Container Metadata](https://attack.mitre.org/datasources/DS0032/#Container%20Metadata) |    |   |   |   |   |   |   |   |   |   | X |
@@ -43,11 +43,11 @@ The below mapping from data sources/data components to platforms is created on t
 | Drive: [Drive Modification](https://attack.mitre.org/datasources/DS0016/#Drive%20Modification) |    | X | X | X |   |   |   |   |   |   |   |
 | Driver: [Driver Load](https://attack.mitre.org/datasources/DS0027/#Driver%20Load) |    | X | X | X |   |   |   |   |   |   |   |
 | Driver: [Driver Metadata](https://attack.mitre.org/datasources/DS0027/#Driver%20Metadata) |    | X | X | X |   |   |   |   |   |   |   |
-| File: [File Access](https://attack.mitre.org/datasources/DS0022/#File%20Access) |    | X | X | X |   |   |   |   |   | X |   |
-| File: [File Creation](https://attack.mitre.org/datasources/DS0022/#File%20Creation) |    | X | X | X |   |   |   |   |   | X |   |
-| File: [File Deletion](https://attack.mitre.org/datasources/DS0022/#File%20Deletion) |    | X | X | X |   |   |   |   |   | X |   |
-| File: [File Metadata](https://attack.mitre.org/datasources/DS0022/#File%20Metadata) |    | X | X | X |   |   |   |   |   | X |   |
-| File: [File Modification](https://attack.mitre.org/datasources/DS0022/#File%20Modification) |    | X | X | X |   |   |   |   |   | X |   |
+| File: [File Access](https://attack.mitre.org/data-sources/DS0022/#File%20Access) |    | X | X | X |   |   |   |   |   | X |   |
+| File: [File Creation](https://attack.mitre.org/data-sources/DS0022/#File%20Creation) |    | X | X | X |   |   |   |   |   | X |   |
+| File: [File Deletion](https://attack.mitre.org/data-sources/DS0022/#File%20Deletion) |    | X | X | X |   |   |   |   |   | X |   |
+| File: [File Metadata](https://attack.mitre.org/data-sources/DS0022/#File%20Metadata) |    | X | X | X |   |   |   |   |   | X |   |
+| File: [File Modification](https://attack.mitre.org/data-sources/DS0022/#File%20Modification) |    | X | X | X |   |   |   |   |   | X |   |
 | Firewall: [Firewall Disable](https://attack.mitre.org/datasources/DS0018/#Firewall%20Disable) |    | X | X | X | X | X | X | X | X |   |   |
 | Firewall: [Firewall Enumeration](https://attack.mitre.org/datasources/DS0018/#Firewall%20Enumeration) |    | X | X | X | X | X | X | X | X |   |   |
 | Firewall: [Firewall Metadata](https://attack.mitre.org/datasources/DS0018/#Firewall%20Metadata) |    | X | X | X | X | X | X | X | X |   |   |
@@ -134,41 +134,38 @@ An official mapping for ICS sources/data components to platforms is currently mi
 **DeTT&CT data sources**
 
 As we do not consider ourselves experts in the field of ICS, we have not included the DeTT&CT data sources. Any help and thus contributions on that matter are very much appreciated. *Possibly, with future developments of ATT&CK ICS, we could automate this part when Detection objects are introduced. However, it is not certain whether this will provide good results.*
-| Data source | Control Server | Data Historian | Device Configuration/Parameters | Engineering Workstation | Field Controller/RTU/PLC/IED | Human-Machine Interface | Input/Output Server | Safety Instrumented System/Protection Relay | Windows | None | 
-| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| Application Log Content |  X | X | X | X | X | X | X | X |   | X |
-| Asset Inventory |    |   |   | X |   |   |   |   |   |   |
-| Command Execution |  X | X |   | X | X | X | X | X |   |   |
-| Device Alarm |  X |   |   |   | X | X |   | X |   |   |
-| Device Configuration/Parameters |  X |   |   |   | X | X |   | X |   |   |
-| Drive Creation |  X | X |   |   |   | X |   |   |   |   |
-| Drive Modification |    |   |   |   | X |   |   |   |   |   |
-| File Access |  X | X |   | X | X | X |   | X |   |   |
-| File Creation |  X | X |   | X |   | X |   |   |   | X |
-| File Deletion |  X |   |   |   | X | X |   | X |   |   |
-| File Metadata |  X | X |   |   |   | X |   | X |   |   |
-| File Modification |  X | X |   | X | X | X |   | X |   |   |
-| Firmware Modification |    |   |   |   | X |   | X | X |   |   |
-| Logon Session Creation |  X | X |   | X | X | X | X | X |   |   |
-| Logon Session Metadata |  X | X |   |   | X | X | X | X |   |   |
-| Module Load |  X | X |   | X | X | X | X |   |   |   |
-| Network Connection Creation |  X | X | X | X | X | X | X | X |   | X |
-| Network Connections |    |   |   | X |   |   |   |   |   |   |
-| Network Flows |    |   |   | X |   |   |   |   |   |   |
-| Network Share Access |  X |   |   | X |   | X |   |   |   |   |
-| Network Traffic Content |  X | X | X | X | X | X | X | X |   | X |
-| Network Traffic Flow |  X | X | X | X | X | X | X | X |   | X |
-| OS API Execution |  X | X |   | X | X | X | X | X |   |   |
-| Process Creation |  X | X |   | X | X | X | X | X |   | X |
-| Process History/Live Data |  X |   | X |   | X | X | X | X |   |   |
-| Process Termination |  X | X | X | X | X | X | X |   |   |   |
-| Process/Event Alarm |  X |   | X | X | X | X | X | X |   |   |
-| Scheduled Job Metadata |  X |   |   |   |   | X |   |   |   |   |
-| Scheduled Job Modification |  X |   |   |   |   | X |   |   |   |   |
-| Script Execution |  X | X |   | X | X | X | X | X |   |   |
-| Service Creation |  X |   |   |   |   | X |   |   |   |   |
-| Service Metadata |  X | X |   | X |   | X |   |   |   |   |
-| Software/Firmware |    |   |   |   | X |   |   |   |   |   |
-| User Account Authentication |  X | X |   | X | X | X | X | X |   |   |
-| Windows Registry Key Deletion |    |   |   |   |   | X |   | X |   |   |
-| Windows Registry Key Modification |  X | X |   | X |   | X |   | X |   |   |
+| Data source | Control Server | Data Historian | Device Configuration/Parameters | Engineering Workstation | Field Controller/RTU/PLC/IED | Human-Machine Interface | Input/Output Server | Safety Instrumented System/Protection Relay | None | 
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| Application Log Content |  X | X | X | X | X | X | X | X | X |
+| Command Execution |  X | X |   | X | X | X | X | X |   |
+| Device Alarm |  X |   |   |   | X | X |   | X |   |
+| Device Configuration/Parameters |  X |   |   |   | X | X |   | X |   |
+| Drive Creation |  X | X |   |   |   | X |   |   |   |
+| Drive Modification |    |   |   |   | X |   |   |   |   |
+| File Access |  X | X |   | X | X | X |   | X |   |
+| File Creation |  X | X |   | X |   | X |   |   | X |
+| File Deletion |  X |   |   |   | X | X |   | X |   |
+| File Metadata |  X | X |   |   |   | X |   | X |   |
+| File Modification |  X | X |   | X | X | X |   | X |   |
+| Firmware Modification |    |   |   |   | X |   | X | X |   |
+| Logon Session Creation |  X | X |   | X | X | X | X | X |   |
+| Logon Session Metadata |  X | X |   |   | X | X | X | X |   |
+| Module Load |  X | X |   | X | X | X | X |   |   |
+| Network Connection Creation |  X | X | X | X | X | X | X | X | X |
+| Network Share Access |  X |   |   | X |   | X |   |   |   |
+| Network Traffic Content |  X | X | X | X | X | X | X | X | X |
+| Network Traffic Flow |  X | X | X | X | X | X | X | X | X |
+| OS API Execution |  X | X |   | X | X | X | X | X |   |
+| Process Creation |  X | X |   | X | X | X | X | X | X |
+| Process History/Live Data |  X |   | X |   | X | X | X | X |   |
+| Process Termination |  X | X | X | X | X | X | X |   |   |
+| Process/Event Alarm |  X |   | X | X | X | X | X | X |   |
+| Scheduled Job Metadata |  X |   |   |   |   | X |   |   |   |
+| Scheduled Job Modification |  X |   |   |   |   | X |   |   |   |
+| Script Execution |  X | X |   | X | X | X | X | X |   |
+| Service Creation |  X |   |   |   |   | X |   |   |   |
+| Service Metadata |  X | X |   | X |   | X |   |   |   |
+| Software/Firmware |    |   |   |   | X |   |   |   |   |
+| User Account Authentication |  X | X |   | X | X | X | X | X |   |
+| Windows Registry Key Deletion |    |   |   |   |   | X |   | X |   |
+| Windows Registry Key Modification |  X | X |   | X |   | X |   | X |   |
