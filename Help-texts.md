@@ -61,6 +61,7 @@ usage: dettect.py datasource [-h] [-ft FILE_TECH] -fd FILE_DS
                              [-y] [-ya] [-u] [-of OUTPUT_FILENAME]
                              [-ln LAYER_NAME] [--health]
                              [--local-stix-path LOCAL_STIX_PATH]
+                             [--layer-settings LAYER_SETTINGS]
 
 Create a heat map based on data sources, output data sources to Excel or
 generate a data source improvement graph.
@@ -108,6 +109,12 @@ options:
   --local-stix-path LOCAL_STIX_PATH
                         path to a local STIX repository to use DeTT&CT offline
                         or to use a specific version of STIX objects
+  --layer-settings LAYER_SETTINGS
+                        specific settings for the Navigator layer. Supported
+                        settings: showAggregateScores=True|False,
+                        layout=side|flat|mini. Multiple settings can be
+                        provided with extra --layer-settings arguments.
+                        Example: --layer-settings showAggregateScores=False
 ```
 
 ### Visibility
@@ -119,6 +126,7 @@ usage: dettect.py visibility [-h] -ft FILE_TECH [-p PLATFORM]
                              [--all-scores] [-l] [-e] [-o] [-g]
                              [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [--health]
                              [--local-stix-path LOCAL_STIX_PATH]
+                             [--layer-settings LAYER_SETTINGS]
 
 Create a heat map based on visibility scores, overlay visibility with
 detections, output to Excel or check the health of the technique
@@ -158,6 +166,12 @@ options:
   --local-stix-path LOCAL_STIX_PATH
                         path to a local STIX repository to use DeTT&CT offline
                         or to use a specific version of STIX objects
+  --layer-settings LAYER_SETTINGS
+                        specific settings for the Navigator layer. Supported
+                        settings: showAggregateScores=True|False,
+                        layout=side|flat|mini. Multiple settings can be
+                        provided with extra --layer-settings arguments.
+                        Example: --layer-settings showAggregateScores=False
 ```
 
 ### Detection
@@ -169,6 +183,7 @@ usage: dettect.py detection [-h] -ft FILE_TECH [-p PLATFORM]
                             [--all-scores] [-l] [-e] [-o] [-g]
                             [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [--health]
                             [--local-stix-path LOCAL_STIX_PATH]
+                            [--layer-settings LAYER_SETTINGS]
 
 Create a heat map based on detection scores, overlay detections with
 visibility, generate a detection improvement graph, output to Excel or check
@@ -208,6 +223,12 @@ options:
   --local-stix-path LOCAL_STIX_PATH
                         path to a local STIX repository to use DeTT&CT offline
                         or to use a specific version of STIX objects
+  --layer-settings LAYER_SETTINGS
+                        specific settings for the Navigator layer. Supported
+                        settings: showAggregateScores=True|False,
+                        layout=side|flat|mini. Multiple settings can be
+                        provided with extra --layer-settings arguments.
+                        Example: --layer-settings showAggregateScores=False
 ```
 
 ### Group
@@ -220,6 +241,7 @@ usage: dettect.py group [-h] [-g GROUPS] [-d {enterprise,ics}] [-o OVERLAY]
                         [-sv SEARCH_VISIBILITY] [--all-scores]
                         [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [--health]
                         [--local-stix-path LOCAL_STIX_PATH]
+                        [--layer-settings LAYER_SETTINGS]
 
 Create threat actor group heat maps, compare group(s) and compare group(s)
 with visibility and detection coverage.
@@ -275,6 +297,12 @@ options:
   --local-stix-path LOCAL_STIX_PATH
                         path to a local STIX repository to use DeTT&CT offline
                         or to use a specific version of STIX objects
+  --layer-settings LAYER_SETTINGS
+                        specific settings for the Navigator layer. Supported
+                        settings: showAggregateScores=True|False,
+                        layout=side|flat|mini. Multiple settings can be
+                        provided with extra --layer-settings arguments.
+                        Example: --layer-settings showAggregateScores=False
 ```
 
 ### Generic
