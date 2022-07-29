@@ -62,6 +62,6 @@
 
 1. [Introduction](YAML-introduction)
 2. [Data sources](YAML-administration-data-sources)
-3. [Techniques](YAML-administration-techniques_v1_2)
+3. [Techniques](YAML-administration-techniques)
 4. [Groups](YAML-administration-groups)
 5. [DeTT&CT Editor](DeTT&CT-Editor)
