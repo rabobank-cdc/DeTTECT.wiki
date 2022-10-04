@@ -1,12 +1,12 @@
 **Content:**
 - [Enterprise](#enterprise)
 - [ICS](#ics)
-- [Mobile](#mobile)
+
 
 ## Enterprise
 The below mapping from data sources/data components to platforms is created on the information provided by MITRE within the [data source objects](https://attack.mitre.org/datasources/). Also, note that the below is only listing data components that are actually referenced by a technique. Therefore it does not include all data components as referenced in the [data source YAML files](https://github.com/mitre-attack/attack-datasources).
 
-| Data source | PRE | Windows | macOS | Linux | Office 365 | Azure AD | Google Workspace | SaaS | IaaS | Network | Containers |
+| Data source | PRE | Windows | macOS | Linux | Office 365 | Azure AD | Google Workspace | SaaS | IaaS | Network | Containers | 
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | [DHCP](DeTT&CT-data-sources#DHCP) *[DeTT&CT data source]* |    | X | X | X |   |   |   |   |   |   |   |
 | [Email](DeTT&CT-data-sources#Email) *[DeTT&CT data source]* |    | X | X | X | X |   | X | X |   |   |   |
@@ -134,7 +134,7 @@ An official mapping for ICS sources/data components to platforms is currently mi
 **DeTT&CT data sources**
 
 As we do not consider ourselves experts in the field of ICS, we have not included the DeTT&CT data sources. Any help and thus contributions on that matter are very much appreciated. *Possibly, with future developments of ATT&CK ICS, we could automate this part when Detection objects are introduced. However, it is not certain whether this will provide good results.*
-| Data source | Control Server | Data Historian | Device Configuration/Parameters | Engineering Workstation | Field Controller/RTU/PLC/IED | Human-Machine Interface | Input/Output Server | Safety Instrumented System/Protection Relay | None |
+| Data source | Control Server | Data Historian | Device Configuration/Parameters | Engineering Workstation | Field Controller/RTU/PLC/IED | Human-Machine Interface | Input/Output Server | Safety Instrumented System/Protection Relay | None | 
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | Application Log Content |  X | X | X | X | X | X | X | X | X |
 | Command Execution |  X | X |   | X | X | X | X | X |   |
@@ -169,7 +169,3 @@ As we do not consider ourselves experts in the field of ICS, we have not include
 | User Account Authentication |  X | X |   | X | X | X | X | X |   |
 | Windows Registry Key Deletion |    |   |   |   |   | X |   | X |   |
 | Windows Registry Key Modification |  X | X |   | X |   | X |   | X |   |
-
-## Mobile
-
-ATT&CK has not yet implemented data sources for Mobile. This will come in a future release of ATT&CK. Once it's there, we will incorporate it in DeTT&CT.
