@@ -1,12 +1,4 @@
 
-## Version 1.7.0
-*Release 2022-10-04*
-
-- With the financial sponsorship of the Dutch National Police, we added support for [ATT&CK Mobile](https://attack.mitre.org/matrices/mobile/) to DeTT&CT.
-- Due to overlapping STIX ID's for threat actor groups in multiple ATT&CK matrices, some groups were not to be found. This issue is now solved.
-- Due to inconsistent name and alias lists for threat actor groups in ATT&CK STIX data, some groups were not to be found. This issue is now solved.
-- Within the Editor DeTT&CT data sources were visible for ICS (having platform=all), while those are not applicable to ICS.
-
 ## Version 1.6.0
 *Released 2022-02-08*
 

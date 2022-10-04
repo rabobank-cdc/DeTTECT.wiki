@@ -235,12 +235,12 @@ options:
 `python dettect.py group -h`
 
 ```
-usage: dettect.py group [-h] [-g GROUPS] [-d {enterprise,ics}] [-o OVERLAY]
-                        [-t {group,visibility,detection}] [--software-group]
-                        [-p PLATFORM] [-sd SEARCH_DETECTION]
-                        [-sv SEARCH_VISIBILITY] [--all-scores]
-                        [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [--health]
-                        [--local-stix-path LOCAL_STIX_PATH]
+usage: dettect.py group [-h] [-g GROUPS] [-d {enterprise,ics,mobile}]
+                        [-o OVERLAY] [-t {group,visibility,detection}]
+                        [--software-group] [-p PLATFORM]
+                        [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
+                        [--all-scores] [-of OUTPUT_FILENAME] [-ln LAYER_NAME]
+                        [--health] [--local-stix-path LOCAL_STIX_PATH]
                         [--layer-settings LAYER_SETTINGS]
 
 Create threat actor group heat maps, compare group(s) and compare group(s)
@@ -254,7 +254,7 @@ options:
                         Groups can be provided with extra '-g/--group'
                         arguments. Another option is to provide a YAML file
                         with a custom group(s)
-  -d {enterprise,ics}, --domain {enterprise,ics}
+  -d {enterprise,ics,mobile}, --domain {enterprise,ics,mobile}
                         specify the ATT&CK domain (default = enterprise). This
                         argument is ignored if a domain is specified in the
                         Group YAML file.
@@ -309,9 +309,9 @@ options:
 `python dettect.py generic -h`
 
 ```
-usage: dettect.py generic [-h] [-ds [{enterprise,ics}]] [-p PLATFORM]
+usage: dettect.py generic [-h] [-ds [{enterprise,ics,mobile}]] [-p PLATFORM]
                           [-m [{enterprise,ics,mobile}]]
-                          [--list-platforms [{enterprise,ics}]]
+                          [--list-platforms [{enterprise,ics,mobile}]]
                           [-u {techniques,groups,software}]
                           [--sort {modified,created}]
                           [--local-stix-path LOCAL_STIX_PATH]
@@ -320,7 +320,7 @@ Generic functions which will output to stdout.
 
 options:
   -h, --help            show this help message and exit
-  -ds [{enterprise,ics}], --datasources [{enterprise,ics}]
+  -ds [{enterprise,ics,mobile}], --datasources [{enterprise,ics,mobile}]
                         get a sorted count on how many ATT&CK techniquesare
                         covered by a particular data source (default =
                         enterprise data sources)
@@ -333,8 +333,8 @@ options:
   -m [{enterprise,ics,mobile}], --mitigations [{enterprise,ics,mobile}]
                         get a sorted count on how many ATT&CK Enterprise or
                         Mobile techniques are covered by a Mitigation
-  --list-platforms [{enterprise,ics}]
-                        list the ATT&CK Enterprise or ICS (default =
+  --list-platforms [{enterprise,ics,mobile}]
+                        list the ATT&CK Enterprise, ICS or Mobile (default =
                         Enterprise) platforms that can be used with the
                         '-p/--platform' argument
   -u {techniques,groups,software}, --updates {techniques,groups,software}
