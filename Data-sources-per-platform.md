@@ -29,7 +29,6 @@ The below mapping from data sources/data components to platforms is created on t
 | Cloud Storage: [Cloud Storage Enumeration](https://attack.mitre.org/datasources/DS0010/#Cloud%20Storage%20Enumeration) |    |   |   |   |   |   |   |   | X |   |   |
 | Cloud Storage: [Cloud Storage Metadata](https://attack.mitre.org/datasources/DS0010/#Cloud%20Storage%20Metadata) |    |   |   |   |   |   |   |   | X |   |   |
 | Cloud Storage: [Cloud Storage Modification](https://attack.mitre.org/datasources/DS0010/#Cloud%20Storage%20Modification) |    |   |   |   |   |   |   |   | X |   |   |
-| Cluster: [Cluster Metadata](https://attack.mitre.org/datasources/DS0031/#Cluster%20Metadata) |    |   |   |   |   |   |   |   |   |   | X |
 | Command: [Command Execution](https://attack.mitre.org/data-sources/DS0017/#Command%20Execution) |    | X | X | X |   |   |   |   |   | X | X |
 | Container: [Container Creation](https://attack.mitre.org/datasources/DS0032/#Container%20Creation) |    |   |   |   |   |   |   |   |   |   | X |
 | Container: [Container Enumeration](https://attack.mitre.org/datasources/DS0032/#Container%20Enumeration) |    |   |   |   |   |   |   |   |   |   | X |
@@ -70,32 +69,32 @@ The below mapping from data sources/data components to platforms is created on t
 | Internet Scan: [Response Content](https://attack.mitre.org/datasources/DS0035/#Response%20Content) |  X |   |   |   |   |   |   |   |   |   |   |
 | Internet Scan: [Response Metadata](https://attack.mitre.org/datasources/DS0035/#Response%20Metadata) |  X |   |   |   |   |   |   |   |   |   |   |
 | Kernel: [Kernel Module Load](https://attack.mitre.org/datasources/DS0008/#Kernel%20Module%20Load) |    |   | X | X |   |   |   |   |   |   |   |
-| Logon Session: [Logon Session Creation](https://attack.mitre.org/datasources/DS0028/#Logon%20Session%20Creation) |    | X | X | X | X | X | X | X | X |   |   |
-| Logon Session: [Logon Session Metadata](https://attack.mitre.org/datasources/DS0028/#Logon%20Session%20Metadata) |    | X | X | X | X | X | X | X | X |   |   |
-| Malware Repository: [Malware Content](https://attack.mitre.org/datasources/DS0004/#Malware%20Content) |  X |   |   |   |   |   |   |   |   |   |   |
-| Malware Repository: [Malware Metadata](https://attack.mitre.org/datasources/DS0004/#Malware%20Metadata) |  X |   |   |   |   |   |   |   |   |   |   |
+| Logon Session: [Logon Session Creation](https://attack.mitre.org/data-sources/DS0028/#Logon%20Session%20Creation) |    | X | X | X | X | X | X | X | X |   |   |
+| Logon Session: [Logon Session Metadata](https://attack.mitre.org/data-sources/DS0028/#Logon%20Session%20Metadata) |    | X | X | X | X | X | X | X | X |   |   |
+| Malware Repository: [Malware Content](https://attack.mitre.org/data-sources/DS0004/#Malware%20Content) |  X |   |   |   |   |   |   |   |   |   |   |
+| Malware Repository: [Malware Metadata](https://attack.mitre.org/data-sources/DS0004/#Malware%20Metadata) |  X |   |   |   |   |   |   |   |   |   |   |
 | Module: [Module Load](https://attack.mitre.org/datasources/DS0011/#Module%20Load) |    | X | X | X |   |   |   |   |   |   |   |
 | Named Pipe: [Named Pipe Metadata](https://attack.mitre.org/datasources/DS0023/#Named%20Pipe%20Metadata) |    | X | X | X |   |   |   |   |   |   |   |
 | Network Share: [Network Share Access](https://attack.mitre.org/datasources/DS0033/#Network%20Share%20Access) |    | X | X | X |   |   |   |   |   |   |   |
-| Network Traffic: [Network Connection Creation](https://attack.mitre.org/datasources/DS0029/#Network%20Connection%20Creation) |    | X | X | X |   |   |   |   | X |   |   |
-| Network Traffic: [Network Traffic Content](https://attack.mitre.org/datasources/DS0029/#Network%20Traffic%20Content) |    | X | X | X |   |   |   |   | X |   |   |
-| Network Traffic: [Network Traffic Flow](https://attack.mitre.org/datasources/DS0029/#Network%20Traffic%20Flow) |    | X | X | X |   |   |   |   | X |   |   |
+| Network Traffic: [Network Connection Creation](https://attack.mitre.org/data-sources/DS0029/#Network%20Connection%20Creation) |    | X | X | X |   |   |   |   | X |   |   |
+| Network Traffic: [Network Traffic Content](https://attack.mitre.org/data-sources/DS0029/#Network%20Traffic%20Content) |    | X | X | X |   |   |   |   | X |   |   |
+| Network Traffic: [Network Traffic Flow](https://attack.mitre.org/data-sources/DS0029/#Network%20Traffic%20Flow) |    | X | X | X |   |   |   |   | X |   |   |
 | Persona: [Social Media](https://attack.mitre.org/datasources/DS0021/#Social%20Media) |  X |   |   |   |   |   |   |   |   |   |   |
 | Pod: [Pod Creation](https://attack.mitre.org/datasources/DS0014/#Pod%20Creation) |    |   |   |   |   |   |   |   |   |   | X |
 | Pod: [Pod Enumeration](https://attack.mitre.org/datasources/DS0014/#Pod%20Enumeration) |    |   |   |   |   |   |   |   |   |   | X |
 | Pod: [Pod Metadata](https://attack.mitre.org/datasources/DS0014/#Pod%20Metadata) |    |   |   |   |   |   |   |   |   |   | X |
 | Pod: [Pod Modification](https://attack.mitre.org/datasources/DS0014/#Pod%20Modification) |    |   |   |   |   |   |   |   |   |   | X |
-| Process: [OS API Execution](https://attack.mitre.org/datasources/DS0009/#OS%20API%20Execution) |    | X | X | X |   |   |   |   |   |   |   |
-| Process: [Process Access](https://attack.mitre.org/datasources/DS0009/#Process%20Access) |    | X | X | X |   |   |   |   |   |   |   |
-| Process: [Process Creation](https://attack.mitre.org/datasources/DS0009/#Process%20Creation) |    | X | X | X |   |   |   |   |   |   |   |
-| Process: [Process Metadata](https://attack.mitre.org/datasources/DS0009/#Process%20Metadata) |    | X | X | X |   |   |   |   |   |   |   |
-| Process: [Process Modification](https://attack.mitre.org/datasources/DS0009/#Process%20Modification) |    | X | X | X |   |   |   |   |   |   |   |
-| Process: [Process Termination](https://attack.mitre.org/datasources/DS0009/#Process%20Termination) |    | X | X | X |   |   |   |   |   |   |   |
+| Process: [OS API Execution](https://attack.mitre.org/data-sources/DS0009/#OS%20API%20Execution) |    | X | X | X |   |   |   |   |   |   |   |
+| Process: [Process Access](https://attack.mitre.org/data-sources/DS0009/#Process%20Access) |    | X | X | X |   |   |   |   |   |   |   |
+| Process: [Process Creation](https://attack.mitre.org/data-sources/DS0009/#Process%20Creation) |    | X | X | X |   |   |   |   |   |   |   |
+| Process: [Process Metadata](https://attack.mitre.org/data-sources/DS0009/#Process%20Metadata) |    | X | X | X |   |   |   |   |   |   |   |
+| Process: [Process Modification](https://attack.mitre.org/data-sources/DS0009/#Process%20Modification) |    | X | X | X |   |   |   |   |   |   |   |
+| Process: [Process Termination](https://attack.mitre.org/data-sources/DS0009/#Process%20Termination) |    | X | X | X |   |   |   |   |   |   |   |
 | Scheduled Job: [Scheduled Job Creation](https://attack.mitre.org/datasources/DS0003/#Scheduled%20Job%20Creation) |    | X | X | X |   |   |   |   |   |   | X |
 | Scheduled Job: [Scheduled Job Metadata](https://attack.mitre.org/datasources/DS0003/#Scheduled%20Job%20Metadata) |    | X | X | X |   |   |   |   |   |   | X |
 | Scheduled Job: [Scheduled Job Modification](https://attack.mitre.org/datasources/DS0003/#Scheduled%20Job%20Modification) |    | X | X | X |   |   |   |   |   |   | X |
-| Script: [Script Execution](https://attack.mitre.org/datasources/DS0012/#Script%20Execution) |    | X |   |   |   |   |   |   |   |   |   |
-| Sensor Health: [Host Status](https://attack.mitre.org/datasources/DS0013/#Host%20Status) |    | X | X | X |   |   |   |   |   |   |   |
+| Script: [Script Execution](https://attack.mitre.org/data-sources/DS0012/#Script%20Execution) |    | X |   |   |   |   |   |   |   |   |   |
+| Sensor Health: [Host Status](https://attack.mitre.org/data-sources/DS0013/#Host%20Status) |    | X | X | X |   |   |   |   |   |   |   |
 | Service: [Service Creation](https://attack.mitre.org/datasources/DS0019/#Service%20Creation) |    | X | X | X |   |   |   |   |   |   |   |
 | Service: [Service Metadata](https://attack.mitre.org/datasources/DS0019/#Service%20Metadata) |    | X | X | X |   |   |   |   |   |   |   |
 | Service: [Service Modification](https://attack.mitre.org/datasources/DS0019/#Service%20Modification) |    | X | X | X |   |   |   |   |   |   |   |
@@ -104,11 +103,11 @@ The below mapping from data sources/data components to platforms is created on t
 | Snapshot: [Snapshot Enumeration](https://attack.mitre.org/datasources/DS0020/#Snapshot%20Enumeration) |    |   |   |   |   |   |   |   | X |   |   |
 | Snapshot: [Snapshot Metadata](https://attack.mitre.org/datasources/DS0020/#Snapshot%20Metadata) |    |   |   |   |   |   |   |   | X |   |   |
 | Snapshot: [Snapshot Modification](https://attack.mitre.org/datasources/DS0020/#Snapshot%20Modification) |    |   |   |   |   |   |   |   | X |   |   |
-| User Account: [User Account Authentication](https://attack.mitre.org/datasources/DS0002/#User%20Account%20Authentication) |    | X | X | X | X | X | X | X | X |   | X |
-| User Account: [User Account Creation](https://attack.mitre.org/datasources/DS0002/#User%20Account%20Creation) |    | X | X | X | X | X | X | X | X |   | X |
-| User Account: [User Account Deletion](https://attack.mitre.org/datasources/DS0002/#User%20Account%20Deletion) |    | X | X | X | X | X | X | X | X |   | X |
-| User Account: [User Account Metadata](https://attack.mitre.org/datasources/DS0002/#User%20Account%20Metadata) |    | X | X | X | X | X | X | X | X |   | X |
-| User Account: [User Account Modification](https://attack.mitre.org/datasources/DS0002/#User%20Account%20Modification) |    | X | X | X | X | X | X | X | X |   | X |
+| User Account: [User Account Authentication](https://attack.mitre.org/data-sources/DS0002/#User%20Account%20Authentication) |    | X | X | X | X | X | X | X | X |   | X |
+| User Account: [User Account Creation](https://attack.mitre.org/data-sources/DS0002/#User%20Account%20Creation) |    | X | X | X | X | X | X | X | X |   | X |
+| User Account: [User Account Deletion](https://attack.mitre.org/data-sources/DS0002/#User%20Account%20Deletion) |    | X | X | X | X | X | X | X | X |   | X |
+| User Account: [User Account Metadata](https://attack.mitre.org/data-sources/DS0002/#User%20Account%20Metadata) |    | X | X | X | X | X | X | X | X |   | X |
+| User Account: [User Account Modification](https://attack.mitre.org/data-sources/DS0002/#User%20Account%20Modification) |    | X | X | X | X | X | X | X | X |   | X |
 | Volume: [Volume Creation](https://attack.mitre.org/datasources/DS0034/#Volume%20Creation) |    | X | X | X |   |   |   |   | X |   |   |
 | Volume: [Volume Deletion](https://attack.mitre.org/datasources/DS0034/#Volume%20Deletion) |    | X | X | X |   |   |   |   | X |   |   |
 | Volume: [Volume Enumeration](https://attack.mitre.org/datasources/DS0034/#Volume%20Enumeration) |    | X | X | X |   |   |   |   | X |   |   |
