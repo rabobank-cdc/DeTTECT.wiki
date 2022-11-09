@@ -32,7 +32,6 @@ The below mapping from data sources/data components to platforms is created on t
 | Command: [Command Execution](https://attack.mitre.org/data-sources/DS0017/#Command%20Execution) |    | X | X | X |   |   |   |   |   | X | X |
 | Container: [Container Creation](https://attack.mitre.org/datasources/DS0032/#Container%20Creation) |    |   |   |   |   |   |   |   |   |   | X |
 | Container: [Container Enumeration](https://attack.mitre.org/datasources/DS0032/#Container%20Enumeration) |    |   |   |   |   |   |   |   |   |   | X |
-| Container: [Container Metadata](https://attack.mitre.org/datasources/DS0032/#Container%20Metadata) |    |   |   |   |   |   |   |   |   |   | X |
 | Container: [Container Start](https://attack.mitre.org/datasources/DS0032/#Container%20Start) |    |   |   |   |   |   |   |   |   |   | X |
 | Domain Name: [Active DNS](https://attack.mitre.org/datasources/DS0038/#Active%20DNS) |  X |   |   |   |   |   |   |   |   |   |   |
 | Domain Name: [Domain Registration](https://attack.mitre.org/datasources/DS0038/#Domain%20Registration) |  X |   |   |   |   |   |   |   |   |   |   |
@@ -82,7 +81,6 @@ The below mapping from data sources/data components to platforms is created on t
 | Persona: [Social Media](https://attack.mitre.org/datasources/DS0021/#Social%20Media) |  X |   |   |   |   |   |   |   |   |   |   |
 | Pod: [Pod Creation](https://attack.mitre.org/datasources/DS0014/#Pod%20Creation) |    |   |   |   |   |   |   |   |   |   | X |
 | Pod: [Pod Enumeration](https://attack.mitre.org/datasources/DS0014/#Pod%20Enumeration) |    |   |   |   |   |   |   |   |   |   | X |
-| Pod: [Pod Metadata](https://attack.mitre.org/datasources/DS0014/#Pod%20Metadata) |    |   |   |   |   |   |   |   |   |   | X |
 | Pod: [Pod Modification](https://attack.mitre.org/datasources/DS0014/#Pod%20Modification) |    |   |   |   |   |   |   |   |   |   | X |
 | Process: [OS API Execution](https://attack.mitre.org/data-sources/DS0009/#OS%20API%20Execution) |    | X | X | X |   |   |   |   |   |   |   |
 | Process: [Process Access](https://attack.mitre.org/data-sources/DS0009/#Process%20Access) |    | X | X | X |   |   |   |   |   |   |   |
@@ -136,35 +134,36 @@ As we do not consider ourselves experts in the field of ICS, we have not include
 | Data source | Control Server | Data Historian | Device Configuration/Parameters | Engineering Workstation | Field Controller/RTU/PLC/IED | Human-Machine Interface | Input/Output Server | Safety Instrumented System/Protection Relay | None | 
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | Application Log Content |  X | X | X | X | X | X | X | X | X |
+| Asset Inventory |  X |   | X | X | X | X |   | X |   |
 | Command Execution |  X | X |   | X | X | X | X | X |   |
-| Device Alarm |  X |   |   |   | X | X |   | X |   |
-| Device Configuration/Parameters |  X |   |   |   | X | X |   | X |   |
+| Device Alarm |  X |   | X | X | X | X | X | X |   |
 | Drive Creation |  X | X |   |   |   | X |   |   |   |
-| Drive Modification |    |   |   |   | X |   |   |   |   |
 | File Access |  X | X |   | X | X | X |   | X |   |
 | File Creation |  X | X |   | X |   | X |   |   | X |
 | File Deletion |  X |   |   |   | X | X |   | X |   |
-| File Metadata |  X | X |   |   |   | X |   | X |   |
+| File Metadata |  X | X |   |   | X | X | X | X |   |
 | File Modification |  X | X |   | X | X | X |   | X |   |
 | Firmware Modification |    |   |   |   | X |   | X | X |   |
 | Logon Session Creation |  X | X |   | X | X | X | X | X |   |
-| Logon Session Metadata |  X | X |   |   | X | X | X | X |   |
-| Module Load |  X | X |   | X | X | X | X |   |   |
-| Network Connection Creation |  X | X | X | X | X | X | X | X | X |
-| Network Share Access |  X |   |   | X |   | X |   |   |   |
+| Logon Session Metadata |  X | X |   | X | X | X | X | X |   |
+| Module Load |  X |   |   | X |   | X |   |   |   |
+| Network Connection Creation |  X |   |   | X |   | X |   |   | X |
+| Network Share Access |  X | X |   | X |   | X |   |   |   |
 | Network Traffic Content |  X | X | X | X | X | X | X | X | X |
 | Network Traffic Flow |  X | X | X | X | X | X | X | X | X |
 | OS API Execution |  X | X |   | X | X | X | X | X |   |
 | Process Creation |  X | X |   | X | X | X | X | X | X |
 | Process History/Live Data |  X |   | X |   | X | X | X | X |   |
+| Process Metadata |  X |   |   | X |   | X |   |   |   |
 | Process Termination |  X | X | X | X | X | X | X |   |   |
-| Process/Event Alarm |  X |   | X | X | X | X | X | X |   |
-| Scheduled Job Metadata |  X |   |   |   |   | X |   |   |   |
+| Process/Event Alarm |    |   | X |   | X |   | X | X |   |
+| Scheduled Job Creation |  X |   |   |   |   | X |   |   |   |
 | Scheduled Job Modification |  X |   |   |   |   | X |   |   |   |
-| Script Execution |  X | X |   | X | X | X | X | X |   |
-| Service Creation |  X |   |   |   |   | X |   |   |   |
+| Script Execution |  X | X |   | X | X | X |   | X |   |
+| Service Creation |  X |   |   |   | X | X |   |   |   |
 | Service Metadata |  X | X |   | X |   | X |   |   |   |
-| Software/Firmware |    |   |   |   | X |   |   |   |   |
+| Service Modification |  X |   |   |   |   | X |   |   |   |
+| Software |    |   |   |   | X |   |   |   |   |
 | User Account Authentication |  X | X |   | X | X | X | X | X |   |
 | Windows Registry Key Deletion |    |   |   |   |   | X |   | X |   |
-| Windows Registry Key Modification |  X | X |   | X |   | X |   | X |   |
+| Windows Registry Key Modification |  X | X |   | X | X | X |   | X |   |
