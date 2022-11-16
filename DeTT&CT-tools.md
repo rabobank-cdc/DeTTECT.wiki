@@ -1,6 +1,10 @@
 DeTT&CT tools consist of the CLI and the Editor.
 - [CLI](#cli)
 - [DeTT&CT Editor](#dettct-editor)
+- [Third party tool: Dettectinator](#third-party-tool-dettectinator)
+
+Third party tools:
+- [Dettectinator](https://github.com/siriussecurity/dettectinator/)
 
 ### CLI
 
@@ -39,3 +43,13 @@ Source: https://github.com/rabobank-cdc/DeTTECT
 The data source, technique and group YAML files can be edited using the [DeTT&CT Editor](https://rabobank-cdc.github.io/dettect-editor), or your favourite text editor. The DeTT&CT Editor is entirely client-side. Therefore, the content of your YAML file is not sent to a server.
 
 You can find more information on the Editor [here](DeTT&CT-editor).
+
+### Third party tool: Dettectinator
+
+Dettectinator - The Python library to your DeTT&CT YAML files.
+
+Dettectinator is built to be included in your SOC automation tooling. It can be included as a Python library or it can be used via the command line.
+
+Dettectinator provides plugins to read detections from your SIEM or EDR and create/update the DeTT&CT YAML file, so that you can use it to visualize your ATT&CK detection coverage in the ATT&CK Navigator.
+
+More information can be found on Github: [Dettectinator](https://github.com/siriussecurity/dettectinator/).

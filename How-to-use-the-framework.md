@@ -6,6 +6,9 @@
 - [Way of working](#way-of-working)
   - [ATT&CK Navigator - disable yellow underline](#attck-navigator---disable-yellow-underline)
   - [Applicable to / type of System](#applicable-to--type-of-system)
+    - [Single vs. multi YAML administration files](#single-vs-multi-yaml-administration-files)
+    - [Advantages of using single administration files, using applicable to / type of system](#advantages-of-using-single-administration-files-using-applicable-to--type-of-system)
+    - [Matching System / applicable to values](#matching-system--applicable-to-values)
 - [Examples](#examples)
   - [Which data source are covering the most techniques?](#which-data-source-are-covering-the-most-techniques)
   - [Add data sources and score data quality](#add-data-sources-and-score-data-quality)
@@ -17,6 +20,7 @@
   - [Threat actor group heat map](#threat-actor-group-heat-map)
   - [Compare group or red team exercise with detection/visibility coverage](#compare-group-or-red-team-exercise-with-detectionvisibility-coverage)
   - [Compare visibility and detection coverage](#compare-visibility-and-detection-coverage)
+  - [Automation](#automation)
 
 ## Definitions
 
@@ -360,3 +364,10 @@ python dettect.py d -ft sample-data/techniques-administration-endpoints.yaml -o
 
 python dettect.py v -ft sample-data/techniques-administration-endpoints.yaml -o
 ```
+
+### Automation
+To include DeTT&CT within your automation solution, you can use [Dettectinator](https://github.com/siriussecurity/dettectinator/). It can be included as a Python library (`pip install dettectinator`) or it can be used via the command line (`python dettectinator.py -h`).
+
+Dettectinator provides plugins to read detections from your SIEM or EDR and create/update the DeTT&CT YAML file, so that you can use it to visualize your ATT&CK detection coverage in the ATT&CK Navigator.
+
+More information can be found on Github: [Dettectinator](https://github.com/siriussecurity/dettectinator/).
