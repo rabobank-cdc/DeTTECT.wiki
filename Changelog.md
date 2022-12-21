@@ -1,5 +1,5 @@
 ## Version 1.8.0
-*Release 2022-12-XX*
+*Release 2022-12-21*
 
 - DeTT&CT now supports ATT&CK Campaigns. It's included within the Group mode of the DeTT&CT CLI that allows you to make heat maps and overlays for both groups and campaigns. Because of this, we changed the `--software-group option` to `--software` to also support campaigns.
 - We added a new option to the Group mode: `--include-software`. Thanks to [beerMT](https://github.com/beerMT). He came up with the [idea](https://github.com/rabobank-cdc/DeTTECT/issues/52) to include software techniques in the scores of the heat map when a threat actor uses specific software. Until now we only had the option to show what software is used (`--software -group`), but that option did not influence the score.
