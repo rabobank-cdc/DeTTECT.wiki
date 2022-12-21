@@ -235,9 +235,10 @@ options:
 `python dettect.py group -h`
 
 ```
-usage: dettect.py group [-h] [-g GROUPS] [-d {enterprise,ics,mobile}]
-                        [-o OVERLAY] [-t {group,visibility,detection}]
-                        [--software-group] [-p PLATFORM]
+usage: dettect.py group [-h] [-g GROUPS] [-c CAMPAIGNS]
+                        [-d {enterprise,ics,mobile}] [-o OVERLAY]
+                        [-t {group,campaign,visibility,detection}]
+                        [--software | --include-software] [-p PLATFORM]
                         [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
                         [--all-scores] [-of OUTPUT_FILENAME] [-ln LAYER_NAME]
                         [--health] [--local-stix-path LOCAL_STIX_PATH]
@@ -249,32 +250,47 @@ with visibility and detection coverage.
 options:
   -h, --help            show this help message and exit
   -g GROUPS, --groups GROUPS
-                        specify the ATT&CK Groups to include. Group can be its
-                        ID, name or alias (default is all groups). Multiple
-                        Groups can be provided with extra '-g/--group'
-                        arguments. Another option is to provide a YAML file
-                        with a custom group(s)
+                        specify the ATT&CK Groups to include. A group can be
+                        its ID, name or alias. If no group is specified, all
+                        groups are used (except when a -c/--campaign is
+                        specified). The -g/--groups and -c/--campaign options
+                        complement each other. Multiple Groups can be provided
+                        with extra -g/--group arguments. Another option is to
+                        provide a YAML file with a custom group(s)
+  -c CAMPAIGNS, --campaigns CAMPAIGNS
+                        specify the ATT&CK Campaigns to include. A campaign
+                        can be its ID or name. If no campaign is specified,
+                        all campaigns are used (except when a -g/--group is
+                        specified). The -c/--campaign and -g/--groups options
+                        complement each other. Multiple Campaigns can be
+                        provided with extra -c/--campaign arguments.
   -d {enterprise,ics,mobile}, --domain {enterprise,ics,mobile}
                         specify the ATT&CK domain (default = enterprise). This
                         argument is ignored if a domain is specified in the
                         Group YAML file.
   -o OVERLAY, --overlay OVERLAY
-                        specify what to overlay on the group(s) (provided
-                        using the arguments \-g/--groups\): group(s),
-                        visibility or detection. When overlaying a GROUP: the
-                        group can be its ATT&CK ID, name or alias. Multiple
-                        Groups can be provided with extra '-o/--overlay'
-                        arguments. Another option is to provide a YAML file
-                        with a custom group(s). When overlaying VISIBILITY or
-                        DETECTION provide a YAML with the technique
-                        administration.)
-  -t {group,visibility,detection}, --overlay-type {group,visibility,detection}
+                        specify what to overlay: group(s), campaign(s),
+                        visibility or detection. Default overlay type is
+                        Groups, to change it use -t/--overlay-type. When
+                        overlaying a Group: it can be its ATT&CK ID, name or
+                        alias. When overlaying a Campaign: it can be its ID or
+                        name. Multiple Groups or Campaigns can be provided
+                        with extra -o/--overlay arguments. Another option is
+                        to provide a YAML file with a custom group(s). When
+                        overlaying VISIBILITY or DETECTION provide a YAML with
+                        the technique administration.
+  -t {group,campaign,visibility,detection}, --overlay-type {group,campaign,visibility,detection}
                         specify the type of overlay (default = group)
-  --software-group      add techniques to the heat map by checking which
-                        software is used by group(s), and hence which
+  --software            add techniques to the heat map by checking which
+                        software is used by groups/campaigns, and hence which
                         techniques the software supports (does not influence
-                        the scores). If overlay group(s) are provided, only
-                        software related to those group(s) are included
+                        the scores). If overlay groups/campaigns are provided,
+                        only software related to those groups/campaigns are
+                        included. Cannot be used together with --include-
+                        software
+  --include-software    include techniques that software supports in the
+                        scores for groups/campaigns in scope. Cannot be used
+                        together with --software
   -p PLATFORM, --platform PLATFORM
                         specify the platform (default = all). Multiple
                         platforms can be provided with extra '-p/--platform'
