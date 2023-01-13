@@ -124,8 +124,8 @@ options:
 usage: dettect.py visibility [-h] -ft FILE_TECH [-p PLATFORM]
                              [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
                              [--all-scores] [-l] [-e] [-o] [-g]
-                             [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [--health]
-                             [--local-stix-path LOCAL_STIX_PATH]
+                             [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [-cd]
+                             [--health] [--local-stix-path LOCAL_STIX_PATH]
                              [--layer-settings LAYER_SETTINGS]
 
 Create a heat map based on visibility scores, overlay visibility with
@@ -162,6 +162,12 @@ options:
                         set the output filename
   -ln LAYER_NAME, --layer-name LAYER_NAME
                         set the name of the Navigator layer
+  -cd, --count-detections
+                        Show the number of detections instead of listing all
+                        detection locations in Layer metadata (when using an
+                        overlay with detection). Location prefix will be used
+                        to group detections. Location prefix can be used in
+                        the location field, e.g. "EDR: Rule 1".
   --health              check the YAML file for errors
   --local-stix-path LOCAL_STIX_PATH
                         path to a local STIX repository to use DeTT&CT offline
@@ -181,8 +187,8 @@ options:
 usage: dettect.py detection [-h] -ft FILE_TECH [-p PLATFORM]
                             [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
                             [--all-scores] [-l] [-e] [-o] [-g]
-                            [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [--health]
-                            [--local-stix-path LOCAL_STIX_PATH]
+                            [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [-cd]
+                            [--health] [--local-stix-path LOCAL_STIX_PATH]
                             [--layer-settings LAYER_SETTINGS]
 
 Create a heat map based on detection scores, overlay detections with
@@ -219,6 +225,11 @@ options:
                         set the output filename
   -ln LAYER_NAME, --layer-name LAYER_NAME
                         set the name of the Navigator layer
+  -cd, --count-detections
+                        Show the number of detections instead of listing all
+                        detection locations in Layer metadata. Location prefix
+                        will be used to group detections. Location prefix can
+                        be used in the location field, e.g. "EDR: Rule 1".
   --health              check the YAML file(s) for errors
   --local-stix-path LOCAL_STIX_PATH
                         path to a local STIX repository to use DeTT&CT offline
@@ -241,7 +252,7 @@ usage: dettect.py group [-h] [-g GROUPS] [-c CAMPAIGNS]
                         [--software | --include-software] [-p PLATFORM]
                         [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
                         [--all-scores] [-of OUTPUT_FILENAME] [-ln LAYER_NAME]
-                        [--health] [--local-stix-path LOCAL_STIX_PATH]
+                        [-cd] [--health] [--local-stix-path LOCAL_STIX_PATH]
                         [--layer-settings LAYER_SETTINGS]
 
 Create threat actor group heat maps, compare group(s) and compare group(s)
@@ -309,6 +320,12 @@ options:
                         set the output filename
   -ln LAYER_NAME, --layer-name LAYER_NAME
                         set the name of the Navigator layer
+  -cd, --count-detections
+                        Show the number of detections instead of listing all
+                        detection locations in Layer metadata (when using an
+                        overlay with detection). Location prefix will be used
+                        to group detections. Location prefix can be used in
+                        the location field, e.g. "EDR: Rule 1".
   --health              check the YAML file(s) for errors
   --local-stix-path LOCAL_STIX_PATH
                         path to a local STIX repository to use DeTT&CT offline
