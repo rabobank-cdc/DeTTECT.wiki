@@ -112,9 +112,10 @@ options:
   --layer-settings LAYER_SETTINGS
                         specific settings for the Navigator layer. Supported
                         settings: showAggregateScores=True|False,
-                        layout=side|flat|mini. Multiple settings can be
-                        provided with extra --layer-settings arguments.
-                        Example: --layer-settings showAggregateScores=False
+                        layout=side|flat|mini, showMetadata=True|False.
+                        Multiple settings can be provided with extra --layer-
+                        settings arguments. Example: --layer-settings
+                        showAggregateScores=False
 ```
 
 ### Visibility
@@ -175,9 +176,10 @@ options:
   --layer-settings LAYER_SETTINGS
                         specific settings for the Navigator layer. Supported
                         settings: showAggregateScores=True|False,
-                        layout=side|flat|mini. Multiple settings can be
-                        provided with extra --layer-settings arguments.
-                        Example: --layer-settings showAggregateScores=False
+                        layout=side|flat|mini, showMetadata=True|False.
+                        Multiple settings can be provided with extra --layer-
+                        settings arguments. Example: --layer-settings
+                        showAggregateScores=False
 ```
 
 ### Detection
@@ -237,9 +239,10 @@ options:
   --layer-settings LAYER_SETTINGS
                         specific settings for the Navigator layer. Supported
                         settings: showAggregateScores=True|False,
-                        layout=side|flat|mini. Multiple settings can be
-                        provided with extra --layer-settings arguments.
-                        Example: --layer-settings showAggregateScores=False
+                        layout=side|flat|mini, showMetadata=True|False.
+                        Multiple settings can be provided with extra --layer-
+                        settings arguments. Example: --layer-settings
+                        showAggregateScores=False
 ```
 
 ### Group
@@ -333,9 +336,10 @@ options:
   --layer-settings LAYER_SETTINGS
                         specific settings for the Navigator layer. Supported
                         settings: showAggregateScores=True|False,
-                        layout=side|flat|mini. Multiple settings can be
-                        provided with extra --layer-settings arguments.
-                        Example: --layer-settings showAggregateScores=False
+                        layout=side|flat|mini, showMetadata=True|False.
+                        Multiple settings can be provided with extra --layer-
+                        settings arguments. Example: --layer-settings
+                        showAggregateScores=False
 ```
 
 ### Generic
