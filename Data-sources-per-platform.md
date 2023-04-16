@@ -133,3 +133,37 @@ An official mapping for ICS sources/data components to platforms is currently mi
 As we do not consider ourselves experts in the field of ICS, we have not included the DeTT&CT data sources. Any help and thus contributions on that matter are very much appreciated. *Possibly, with future developments of ATT&CK ICS, we could automate this part when Detection objects are introduced. However, it is not certain whether this will provide good results.*
 | Data source | Control Server | Data Historian | Device Configuration/Parameters | Engineering Workstation | Field Controller/RTU/PLC/IED | Human-Machine Interface | Input/Output Server | Safety Instrumented System/Protection Relay | None | 
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| Application Log Content |  X | X | X | X | X | X | X | X | X |
+| Asset Inventory |  X |   | X | X | X | X |   | X |   |
+| Command Execution |  X | X |   | X | X | X | X | X |   |
+| Device Alarm |  X |   | X | X | X | X | X | X |   |
+| Drive Creation |  X | X |   |   |   | X |   |   |   |
+| File Access |  X | X |   | X | X | X |   | X |   |
+| File Creation |  X | X |   | X |   | X |   |   | X |
+| File Deletion |  X |   |   |   | X | X |   | X |   |
+| File Metadata |  X | X |   |   | X | X | X | X |   |
+| File Modification |  X | X |   | X | X | X |   | X |   |
+| Firmware Modification |    |   |   |   | X |   | X | X |   |
+| Logon Session Creation |  X | X |   | X | X | X | X | X |   |
+| Logon Session Metadata |  X | X |   | X | X | X | X | X |   |
+| Module Load |  X |   |   | X |   | X |   |   |   |
+| Network Connection Creation |  X |   |   | X |   | X |   |   | X |
+| Network Share Access |  X | X |   | X |   | X |   |   |   |
+| Network Traffic Content |  X | X | X | X | X | X | X | X | X |
+| Network Traffic Flow |  X | X | X | X | X | X | X | X | X |
+| OS API Execution |  X | X |   | X | X | X | X | X |   |
+| Process Creation |  X | X |   | X | X | X | X | X | X |
+| Process History/Live Data |  X |   | X |   | X | X | X | X |   |
+| Process Metadata |  X |   |   | X |   | X |   |   |   |
+| Process Termination |  X | X | X | X | X | X | X |   |   |
+| Process/Event Alarm |    |   | X |   | X |   | X | X |   |
+| Scheduled Job Creation |  X |   |   |   |   | X |   |   |   |
+| Scheduled Job Modification |  X |   |   |   |   | X |   |   |   |
+| Script Execution |  X | X |   | X | X | X |   | X |   |
+| Service Creation |  X |   |   |   | X | X |   |   |   |
+| Service Metadata |  X | X |   | X |   | X |   |   |   |
+| Service Modification |  X |   |   |   |   | X |   |   |   |
+| Software |    |   |   |   | X |   |   |   |   |
+| User Account Authentication |  X | X |   | X | X | X | X | X |   |
+| Windows Registry Key Deletion |    |   |   |   |   | X |   | X |   |
+| Windows Registry Key Modification |  X | X |   | X | X | X |   | X |   |
