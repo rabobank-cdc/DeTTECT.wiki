@@ -1,3 +1,8 @@
+## Version 1.9.0
+*Release 2023-05-11*
+
+- DeTT&CT now supports Mobile data sources which are introduced in MITRE ATT&CK version 13.
+
 ## Version 1.8.0
 *Release 2022-12-21*
 
