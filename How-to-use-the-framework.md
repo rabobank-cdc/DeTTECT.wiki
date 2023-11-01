@@ -38,7 +38,7 @@ When you have the right data sources with sufficient data quality and available 
 ## Way of working
 
 ### ATT&CK Navigator - disable yellow underline
-For layers files created by DeTT&CT, we recommend using this URL to the Navigator as it will make sure metadata in the layer file does not have a yellow underline: [https://mitre-attack.github.io/attack-navigator/#comment_underline=false](https://mitre-attack.github.io/attack-navigator/#comment_underline=false)
+For layers files created by DeTT&CT, we recommend using this URL to the Navigator as it will make sure metadata in the layer file does not have a yellow underline: [https://mitre-attack.github.io/attack-navigator/#comment_underline=false&metadata_underline=false](https://mitre-attack.github.io/attack-navigator/#comment_underline=false&metadata_underline=false)
 
 ### Applicable to / type of System
 Within both the [technique administration](YAML-administration-techniques) and in the [data source administration](YAML-administration-data-sources) file (as of version 1.1) you can specify the type of system(s) (e.g. Windows endpoints, Linux servers, Crown jewel X, etc.) a [detection](#detection), [visibility](#visibility) or [data source](#data-source) score apply to (including the other administrated properties).
@@ -242,7 +242,7 @@ Based on the YAML file you can generate an Excel sheet containing all your data 
 
 ### Map data sources
 
-Generate an [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/#comment_underline=false) layer file based on data sources recorded in the [YAML file](YAML-administration-data-sources). Based on the amount of data sources, techniques are mapped and visualised in the layer file. This gives you a rough overview of your visibility coverage. Often, this is the first step in getting an overview of your actual visibility coverage.
+Generate an [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/#comment_underline=false&metadata_underline=false) layer file based on data sources recorded in the [YAML file](YAML-administration-data-sources). Based on the amount of data sources, techniques are mapped and visualised in the layer file. This gives you a rough overview of your visibility coverage. Often, this is the first step in getting an overview of your actual visibility coverage.
 - `python dettect.py ds -fd sample-data/data-sources-endpoints.yaml -l`
 
 <img src="images/example_data_sources.png" alt="DeTT&CT - Data sources">
@@ -265,7 +265,7 @@ Visibility scores are rated from 0 to 4. You can find the explanation of the sco
 
 ### Visibility coverage
 
-Generate an [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/#comment_underline=false) layer file based on the [technique administration in the YAML file](YAML-administration-techniques_v1_2). The [visibility scores](Visibility-scoring#visibility-scores) defined in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your visibility coverage:
+Generate an [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/#comment_underline=false&metadata_underline=false) layer file based on the [technique administration in the YAML file](YAML-administration-techniques_v1_2). The [visibility scores](Visibility-scoring#visibility-scores) defined in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your visibility coverage:
 
 ```
 python dettect.py v -ft sample-data/techniques-administration-endpoints.yaml -l
@@ -318,7 +318,7 @@ Another use-case for the auto-update is when MITRE ATT&CK introduced new techniq
 
 Determen your detection score per technique in the [technique administration YAML file](YAML-administration-techniques_v1_2). This is a manual exercise. Detection scores are rated from -1 to 5. The explanation of the scores can be found here: [detection scores](Detection-scoring). Use the score that fits best. It is possible to have multiple scores per technique that apply to different systems using the [`applicable_to`](YAML-administration-techniques_v1_2#detection-object) property. (Please note that within the same technique, a system can only be part of one `applicable_to` key-value pair). In addition, you can keep track of changes in the scores by having multiple [`score` objects](YAML-administration-techniques_v1_2#score-object) within a [`score_logbook`](YAML-administration-techniques_v1_2#detection-object)
 
-A next step can be to generate an [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/#comment_underline=false) layer file based on your scores you have [determined](Detection-coverage) per technique in the [YAML administration file](YAML-administration-techniques_v1_2). The detection scores in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your detection coverage:
+A next step can be to generate an [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/#comment_underline=false&metadata_underline=false) layer file based on your scores you have [determined](Detection-coverage) per technique in the [YAML administration file](YAML-administration-techniques_v1_2). The detection scores in the YAML file are also used to colour the techniques in the layer file. This gives you an overview of your detection coverage:
 
 ```
 python dettect.py d -ft sample-data/techniques-administration-endpoints.yaml -l
@@ -328,7 +328,7 @@ python dettect.py d -ft sample-data/techniques-administration-endpoints.yaml -l
 
 ### Threat actor group heat map
 
-Generate an [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/#comment_underline=false) layer file based on threat actor group data in ATT&CK. Or your threat actor data stored in a [group YAML file](YAML-administration-groups).
+Generate an [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/#comment_underline=false&metadata_underline=false) layer file based on threat actor group data in ATT&CK. Or your threat actor data stored in a [group YAML file](YAML-administration-groups).
 
 The below-generated layer file contains a heat map based on all threat actor data within ATT&CK. The darker the colour in the heat map, the more often the technique is being used among groups. Please note that, like all data, there is bias. As very well explained by MITRE: [Building an ATT&CK Sightings Ecosystem](https://medium.com/mitre-attack/building-an-attack-sightings-ecosystem-b43d52cac151).
 - `python dettect.py g`
@@ -348,14 +348,14 @@ Read the help for `group` on all available functionality. Including how you can 
 
 ### Compare group or red team exercise with detection/visibility coverage
 
-You can compare a group YAML file with, for example, data on a red team exercise or a specific threat actor group with your detection or visibility. DeTT&CT can generate an [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/#comment_underline=false) layer file in which the differences are visually shown with a legend explaining the colours.
+You can compare a group YAML file with, for example, data on a red team exercise or a specific threat actor group with your detection or visibility. DeTT&CT can generate an [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/#comment_underline=false&metadata_underline=false) layer file in which the differences are visually shown with a legend explaining the colours.
 - `python dettect.py g -g sample-data/groups.yaml -o sample-data/techniques-administration-endpoints.yaml -t detection`
 
 <img src="images/example_group_red_team_overlay_detection.png" alt="DeTT&CT - Compare red team with detection">
 
 ### Compare visibility and detection coverage
 
-It is possible to compare your visibility and detection coverage in one [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/#comment_underline=false) layer file. This will give you insight into where you have visibility, detection and both.
+It is possible to compare your visibility and detection coverage in one [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/#comment_underline=false&metadata_underline=false) layer file. This will give you insight into where you have visibility, detection and both.
 
 ```
 python dettect.py d -ft sample-data/techniques-administration-endpoints.yaml -o
