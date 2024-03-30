@@ -129,21 +129,21 @@ The below mapping from data sources/data components to platforms is created on t
 At this moment we do not have any DeTT&CT data sources for Mobile. If there is a need or if you do have a suggestion, we will look into this.
 | Data source | Android | iOS | 
 | ---- | ---- | ---- |
-| Application Vetting: [API Calls](https://attack.mitre.org/datasources/DS0041/#API%20Calls) |  X | X |
-| Application Vetting: [Network Communication](https://attack.mitre.org/datasources/DS0041/#Network%20Communication) |  X | X |
-| Application Vetting: [Permissions Requests](https://attack.mitre.org/datasources/DS0041/#Permissions%20Requests) |  X | X |
-| Application Vetting: [Protected Configuration](https://attack.mitre.org/datasources/DS0041/#Protected%20Configuration) |  X | X |
-| Command: [Command Execution](https://attack.mitre.org/datasources/DS0017/#Command%20Execution) |  X | X |
-| Network Traffic: [Network Connection Creation](https://attack.mitre.org/datasources/DS0029/#Network%20Connection%20Creation) |  X | X |
-| Network Traffic: [Network Traffic Content](https://attack.mitre.org/datasources/DS0029/#Network%20Traffic%20Content) |  X | X |
-| Network Traffic: [Network Traffic Flow](https://attack.mitre.org/datasources/DS0029/#Network%20Traffic%20Flow) |  X | X |
-| Process: [Process Creation](https://attack.mitre.org/datasources/DS0009/#Process%20Creation) |  X | X |
-| Process: [Process Metadata](https://attack.mitre.org/datasources/DS0009/#Process%20Metadata) |  X | X |
-| Process: [Process Termination](https://attack.mitre.org/datasources/DS0009/#Process%20Termination) |  X | X |
-| Sensor Health: [Host Status](https://attack.mitre.org/datasources/DS0013/#Host%20Status) |  X | X |
-| User Interface: [Permissions Request](https://attack.mitre.org/datasources/DS0042/#Permissions%20Request) |  X | X |
-| User Interface: [System Notifications](https://attack.mitre.org/datasources/DS0042/#System%20Notifications) |  X | X |
-| User Interface: [System Settings](https://attack.mitre.org/datasources/DS0042/#System%20Settings) |  X | X |
+| Application Vetting: [API Calls](https://attack.mitre.org/datasources/DS0041/#API%20Calls) |    |   |
+| Application Vetting: [Network Communication](https://attack.mitre.org/datasources/DS0041/#Network%20Communication) |    |   |
+| Application Vetting: [Permissions Requests](https://attack.mitre.org/datasources/DS0041/#Permissions%20Requests) |    |   |
+| Application Vetting: [Protected Configuration](https://attack.mitre.org/datasources/DS0041/#Protected%20Configuration) |    |   |
+| Command: [Command Execution](https://attack.mitre.org/datasources/DS0017/#Command%20Execution) |    |   |
+| Network Traffic: [Network Connection Creation](https://attack.mitre.org/datasources/DS0029/#Network%20Connection%20Creation) |    |   |
+| Network Traffic: [Network Traffic Content](https://attack.mitre.org/datasources/DS0029/#Network%20Traffic%20Content) |    |   |
+| Network Traffic: [Network Traffic Flow](https://attack.mitre.org/datasources/DS0029/#Network%20Traffic%20Flow) |    |   |
+| Process: [Process Creation](https://attack.mitre.org/datasources/DS0009/#Process%20Creation) |    |   |
+| Process: [Process Metadata](https://attack.mitre.org/datasources/DS0009/#Process%20Metadata) |    |   |
+| Process: [Process Termination](https://attack.mitre.org/datasources/DS0009/#Process%20Termination) |    |   |
+| Sensor Health: [Host Status](https://attack.mitre.org/datasources/DS0013/#Host%20Status) |    |   |
+| User Interface: [Permissions Request](https://attack.mitre.org/datasources/DS0042/#Permissions%20Request) |    |   |
+| User Interface: [System Notifications](https://attack.mitre.org/datasources/DS0042/#System%20Notifications) |    |   |
+| User Interface: [System Settings](https://attack.mitre.org/datasources/DS0042/#System%20Settings) |    |   |
 
 ## ICS
 
