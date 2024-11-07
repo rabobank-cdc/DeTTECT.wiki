@@ -10,9 +10,9 @@ The below mapping from data sources/data components to platforms is created on t
 | Data source | PRE | Windows | macOS | Linux | Office Suite | SaaS | IaaS | Network | Containers | Identity Provider | 
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | [DHCP](DeTT&CT-data-sources#DHCP) *[DeTT&CT data source]* |    | X | X | X |   |   |   |   |   |   |
-| [Email](DeTT&CT-data-sources#Email) *[DeTT&CT data source]* |    | X | X | X |   | X |   |   |   |   |
+| [Email](DeTT&CT-data-sources#Email) *[DeTT&CT data source]* |    | X | X | X | X | X |   |   |   |   |
 | [Internal DNS](DeTT&CT-data-sources#Internal-DNS) *[DeTT&CT data source]* |    | X | X | X |   |   | X | X | X |   |
-| [Web](DeTT&CT-data-sources#Web) *[DeTT&CT data source]* |    | X | X | X |   | X | X | X | X |   |
+| [Web](DeTT&CT-data-sources#Web) *[DeTT&CT data source]* |    | X | X | X | X | X | X | X | X |   |
 | Active Directory: [Active Directory Credential Request](https://attack.mitre.org/datasources/DS0026/#Active%20Directory%20Credential%20Request) |    | X |   |   |   |   |   |   |   | X |
 | Active Directory: [Active Directory Object Access](https://attack.mitre.org/datasources/DS0026/#Active%20Directory%20Object%20Access) |    | X |   |   |   |   |   |   |   | X |
 | Active Directory: [Active Directory Object Creation](https://attack.mitre.org/datasources/DS0026/#Active%20Directory%20Object%20Creation) |    | X |   |   |   |   |   |   |   | X |
