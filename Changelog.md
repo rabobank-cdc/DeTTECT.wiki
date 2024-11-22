@@ -1,3 +1,12 @@
+## Version 2.0.0
+*Release 2024-11-22*
+
+- MITRE ATT&CK v16.1 support (including e.g. new Enterprise platforms)
+- Support for new MITRE ATT&CK TAXII server and STIX2.1 objects as described on https://medium.com/mitre-attack/introducing-taxii-2-1-and-a-fond-farewell-to-taxii-2-0-d9fca6ce4c58
+- If you use the --local-stix-path command line option, make sure you use the new STIX repository: https://github.com/mitre-attack/attack-stix-data
+- ARM docker support, thanks to @MrSeccubus https://github.com/rabobank-cdc/DeTTECT/pull/115
+- Navigator layer option showAggregateScores defaults to False
+
 ## Version 1.9.0
 *Release 2023-05-11*
 
