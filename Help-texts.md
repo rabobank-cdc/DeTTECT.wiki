@@ -59,7 +59,7 @@ options:
 usage: dettect.py datasource [-h] [-ft FILE_TECH] -fd FILE_DS
                              [-a APPLICABLE_TO] [-s SEARCH] [-l] [-e] [-g]
                              [-y] [-ya] [-u] [-of OUTPUT_FILENAME]
-                             [-ln LAYER_NAME] [--health]
+                             [--force-overwrite] [-ln LAYER_NAME] [--health]
                              [--local-stix-path LOCAL_STIX_PATH]
                              [--layer-settings LAYER_SETTINGS]
 
@@ -103,6 +103,7 @@ options:
                         same way as with the option: -y, --yaml
   -of OUTPUT_FILENAME, --output-filename OUTPUT_FILENAME
                         set the output filename
+  --force-overwrite     force overwriting the output file if it already exists
   -ln LAYER_NAME, --layer-name LAYER_NAME
                         set the name of the Navigator layer
   --health              check the YAML file(s) for errors
@@ -126,8 +127,9 @@ options:
 usage: dettect.py visibility [-h] -ft FILE_TECH [-p PLATFORM]
                              [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
                              [--all-scores] [-l] [-e] [-o] [-g]
-                             [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [-cd]
-                             [--health] [--local-stix-path LOCAL_STIX_PATH]
+                             [-of OUTPUT_FILENAME] [--force-overwrite]
+                             [-ln LAYER_NAME] [-cd] [--health]
+                             [--local-stix-path LOCAL_STIX_PATH]
                              [--layer-settings LAYER_SETTINGS]
 
 Create a heat map based on visibility scores, overlay visibility with
@@ -162,6 +164,7 @@ options:
   -g, --graph           generate a graph with visibility added through time
   -of OUTPUT_FILENAME, --output-filename OUTPUT_FILENAME
                         set the output filename
+  --force-overwrite     force overwriting the output file if it already exists
   -ln LAYER_NAME, --layer-name LAYER_NAME
                         set the name of the Navigator layer
   -cd, --count-detections
@@ -191,8 +194,9 @@ options:
 usage: dettect.py detection [-h] -ft FILE_TECH [-p PLATFORM]
                             [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
                             [--all-scores] [-l] [-e] [-o] [-g]
-                            [-of OUTPUT_FILENAME] [-ln LAYER_NAME] [-cd]
-                            [--health] [--local-stix-path LOCAL_STIX_PATH]
+                            [-of OUTPUT_FILENAME] [--force-overwrite]
+                            [-ln LAYER_NAME] [-cd] [--health]
+                            [--local-stix-path LOCAL_STIX_PATH]
                             [--layer-settings LAYER_SETTINGS]
 
 Create a heat map based on detection scores, overlay detections with
@@ -227,6 +231,7 @@ options:
   -g, --graph           generate a graph with detections added through time
   -of OUTPUT_FILENAME, --output-filename OUTPUT_FILENAME
                         set the output filename
+  --force-overwrite     force overwriting the output file if it already exists
   -ln LAYER_NAME, --layer-name LAYER_NAME
                         set the name of the Navigator layer
   -cd, --count-detections
@@ -257,8 +262,9 @@ usage: dettect.py group [-h] [-g GROUPS] [-c CAMPAIGNS]
                         [-t {group,campaign,visibility,detection}]
                         [--software | --include-software] [-p PLATFORM]
                         [-sd SEARCH_DETECTION] [-sv SEARCH_VISIBILITY]
-                        [--all-scores] [-of OUTPUT_FILENAME] [-ln LAYER_NAME]
-                        [-cd] [--health] [--local-stix-path LOCAL_STIX_PATH]
+                        [--all-scores] [-of OUTPUT_FILENAME]
+                        [--force-overwrite] [-ln LAYER_NAME] [-cd] [--health]
+                        [--local-stix-path LOCAL_STIX_PATH]
                         [--layer-settings LAYER_SETTINGS]
 
 Create threat actor group heat maps, compare group(s) and compare group(s)
@@ -324,6 +330,7 @@ options:
                         include the most recent 'score' objects
   -of OUTPUT_FILENAME, --output-filename OUTPUT_FILENAME
                         set the output filename
+  --force-overwrite     force overwriting the output file if it already exists
   -ln LAYER_NAME, --layer-name LAYER_NAME
                         set the name of the Navigator layer
   -cd, --count-detections
