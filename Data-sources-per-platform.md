@@ -30,7 +30,7 @@ The below mapping from data sources/data components to platforms is created on t
 | Cloud Storage: [Cloud Storage Enumeration](https://attack.mitre.org/datasources/DS0010/#Cloud%20Storage%20Enumeration) |    |   |   |   |   |   | X |   |   |   |
 | Cloud Storage: [Cloud Storage Metadata](https://attack.mitre.org/datasources/DS0010/#Cloud%20Storage%20Metadata) |    |   |   |   |   |   | X |   |   |   |
 | Cloud Storage: [Cloud Storage Modification](https://attack.mitre.org/datasources/DS0010/#Cloud%20Storage%20Modification) |    |   |   |   |   |   | X |   |   |   |
-| Command: [Command Execution](https://attack.mitre.org/datasources/DS0017/#Command%20Execution) |    | X | X | X |   |   |   | X | X |   |
+| Command: [Command Execution](https://attack.mitre.org/datasources/DS0017/#Command%20Execution) |    | X | X | X |   |   |   |   | X |   |
 | Container: [Container Creation](https://attack.mitre.org/datasources/DS0032/#Container%20Creation) |    |   |   |   |   |   |   |   | X |   |
 | Container: [Container Enumeration](https://attack.mitre.org/datasources/DS0032/#Container%20Enumeration) |    |   |   |   |   |   |   |   | X |   |
 | Container: [Container Start](https://attack.mitre.org/datasources/DS0032/#Container%20Start) |    |   |   |   |   |   |   |   | X |   |
@@ -42,11 +42,11 @@ The below mapping from data sources/data components to platforms is created on t
 | Drive: [Drive Modification](https://attack.mitre.org/datasources/DS0016/#Drive%20Modification) |    | X | X | X |   |   |   |   |   |   |
 | Driver: [Driver Load](https://attack.mitre.org/datasources/DS0027/#Driver%20Load) |    | X | X | X |   |   |   |   |   |   |
 | Driver: [Driver Metadata](https://attack.mitre.org/datasources/DS0027/#Driver%20Metadata) |    | X | X | X |   |   |   |   |   |   |
-| File: [File Access](https://attack.mitre.org/datasources/DS0022/#File%20Access) |    | X | X | X |   |   |   | X |   |   |
-| File: [File Creation](https://attack.mitre.org/datasources/DS0022/#File%20Creation) |    | X | X | X |   |   |   | X |   |   |
-| File: [File Deletion](https://attack.mitre.org/datasources/DS0022/#File%20Deletion) |    | X | X | X |   |   |   | X |   |   |
-| File: [File Metadata](https://attack.mitre.org/datasources/DS0022/#File%20Metadata) |    | X | X | X |   |   |   | X |   |   |
-| File: [File Modification](https://attack.mitre.org/datasources/DS0022/#File%20Modification) |    | X | X | X |   |   |   | X |   |   |
+| File: [File Access](https://attack.mitre.org/datasources/DS0022/#File%20Access) |    | X | X | X |   |   |   |   |   |   |
+| File: [File Creation](https://attack.mitre.org/datasources/DS0022/#File%20Creation) |    | X | X | X |   |   |   |   |   |   |
+| File: [File Deletion](https://attack.mitre.org/datasources/DS0022/#File%20Deletion) |    | X | X | X |   |   |   |   |   |   |
+| File: [File Metadata](https://attack.mitre.org/datasources/DS0022/#File%20Metadata) |    | X | X | X |   |   |   |   |   |   |
+| File: [File Modification](https://attack.mitre.org/datasources/DS0022/#File%20Modification) |    | X | X | X |   |   |   |   |   |   |
 | Firewall: [Firewall Disable](https://attack.mitre.org/datasources/DS0018/#Firewall%20Disable) |    | X | X | X | X | X | X |   |   | X |
 | Firewall: [Firewall Enumeration](https://attack.mitre.org/datasources/DS0018/#Firewall%20Enumeration) |    | X | X | X | X | X | X |   |   | X |
 | Firewall: [Firewall Metadata](https://attack.mitre.org/datasources/DS0018/#Firewall%20Metadata) |    | X | X | X | X | X | X |   |   | X |
@@ -138,6 +138,7 @@ At this moment we do not have any DeTT&CT data sources for Mobile. If there is a
 | Network Traffic: [Network Connection Creation](https://attack.mitre.org/datasources/DS0029/#Network%20Connection%20Creation) |  X | X |
 | Network Traffic: [Network Traffic Content](https://attack.mitre.org/datasources/DS0029/#Network%20Traffic%20Content) |  X | X |
 | Network Traffic: [Network Traffic Flow](https://attack.mitre.org/datasources/DS0029/#Network%20Traffic%20Flow) |  X | X |
+| Process: [OS API Execution](https://attack.mitre.org/datasources/DS0009/#OS%20API%20Execution) |  X | X |
 | Process: [Process Creation](https://attack.mitre.org/datasources/DS0009/#Process%20Creation) |  X | X |
 | Process: [Process Metadata](https://attack.mitre.org/datasources/DS0009/#Process%20Metadata) |  X | X |
 | Process: [Process Termination](https://attack.mitre.org/datasources/DS0009/#Process%20Termination) |  X | X |
