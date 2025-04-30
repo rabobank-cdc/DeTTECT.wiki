@@ -1,3 +1,8 @@
+## Version 2.1.0
+*Release 2025-04-30*
+
+- MITRE ATT&CK v17 support, thanks to @jeff-bb for contributing.
+
 ## Version 2.0.0
 *Release 2024-11-22*
 
