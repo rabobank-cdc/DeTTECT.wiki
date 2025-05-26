@@ -61,6 +61,7 @@ usage: dettect.py datasource [-h] [-ft FILE_TECH] -fd FILE_DS
                              [-y] [-ya] [-u] [-of OUTPUT_FILENAME]
                              [--force-overwrite] [-ln LAYER_NAME] [--health]
                              [--local-stix-path LOCAL_STIX_PATH]
+                             [--ignore-verify-tls]
                              [--layer-settings LAYER_SETTINGS]
 
 Create a heat map based on data sources, output data sources to Excel or
@@ -110,6 +111,7 @@ options:
   --local-stix-path LOCAL_STIX_PATH
                         path to a local STIX repository to use DeTT&CT offline
                         or to use a specific version of STIX objects
+  --ignore-verify-tls   Ignore TLS verification errors
   --layer-settings LAYER_SETTINGS
                         specific settings for the Navigator layer. Supported
                         settings: showAggregateScores=True|False,
@@ -130,6 +132,7 @@ usage: dettect.py visibility [-h] -ft FILE_TECH [-p PLATFORM]
                              [-of OUTPUT_FILENAME] [--force-overwrite]
                              [-ln LAYER_NAME] [-cd] [--health]
                              [--local-stix-path LOCAL_STIX_PATH]
+                             [--ignore-verify-tls]
                              [--layer-settings LAYER_SETTINGS]
 
 Create a heat map based on visibility scores, overlay visibility with
@@ -177,6 +180,7 @@ options:
   --local-stix-path LOCAL_STIX_PATH
                         path to a local STIX repository to use DeTT&CT offline
                         or to use a specific version of STIX objects
+  --ignore-verify-tls   Ignore TLS verification errors
   --layer-settings LAYER_SETTINGS
                         specific settings for the Navigator layer. Supported
                         settings: showAggregateScores=True|False,
@@ -197,6 +201,7 @@ usage: dettect.py detection [-h] -ft FILE_TECH [-p PLATFORM]
                             [-of OUTPUT_FILENAME] [--force-overwrite]
                             [-ln LAYER_NAME] [-cd] [--health]
                             [--local-stix-path LOCAL_STIX_PATH]
+                            [--ignore-verify-tls]
                             [--layer-settings LAYER_SETTINGS]
 
 Create a heat map based on detection scores, overlay detections with
@@ -243,6 +248,7 @@ options:
   --local-stix-path LOCAL_STIX_PATH
                         path to a local STIX repository to use DeTT&CT offline
                         or to use a specific version of STIX objects
+  --ignore-verify-tls   Ignore TLS verification errors
   --layer-settings LAYER_SETTINGS
                         specific settings for the Navigator layer. Supported
                         settings: showAggregateScores=True|False,
@@ -265,6 +271,7 @@ usage: dettect.py group [-h] [-g GROUPS] [-c CAMPAIGNS]
                         [--all-scores] [-of OUTPUT_FILENAME]
                         [--force-overwrite] [-ln LAYER_NAME] [-cd] [--health]
                         [--local-stix-path LOCAL_STIX_PATH]
+                        [--ignore-verify-tls]
                         [--layer-settings LAYER_SETTINGS]
 
 Create threat actor group heat maps, compare group(s) and compare group(s)
@@ -343,6 +350,7 @@ options:
   --local-stix-path LOCAL_STIX_PATH
                         path to a local STIX repository to use DeTT&CT offline
                         or to use a specific version of STIX objects
+  --ignore-verify-tls   Ignore TLS verification errors
   --layer-settings LAYER_SETTINGS
                         specific settings for the Navigator layer. Supported
                         settings: showAggregateScores=True|False,
@@ -363,6 +371,7 @@ usage: dettect.py generic [-h] [-ds [{enterprise,ics,mobile}]] [-p PLATFORM]
                           [-u {techniques,groups,software}]
                           [--sort {modified,created}]
                           [--local-stix-path LOCAL_STIX_PATH]
+                          [--ignore-verify-tls]
 
 Generic functions which will output to stdout.
 
@@ -394,4 +403,5 @@ options:
   --local-stix-path LOCAL_STIX_PATH
                         path to a local STIX repository to use DeTT&CT offline
                         or to use a specific version of STIX objects
+  --ignore-verify-tls   Ignore TLS verification errors
 ```
