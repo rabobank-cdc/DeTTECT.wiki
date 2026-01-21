@@ -1,3 +1,8 @@
+## Version 2.2.0
+*Release 2026-01-21*
+
+- MITRE ATT&CK v18 support. DeTT&CT now supports ATT&CK v18, including its updated data model. In v18, data sources have been removed and replaced entirely by data components. Data components are no longer linked directly to techniques; instead, they are associated with analytics. Analytics are linked to detection strategies, which in turn are linked to techniques. To preserve technique visibility, DeTT&CT maps data components to techniques through their associated analytics and detection strategies.
+
 ## Version 2.1.0
 *Release 2025-04-30*
 
