@@ -120,8 +120,6 @@ At this moment we do not have any DeTT&CT data sources for Mobile. If there is a
 | Data source | Android | iOS | 
 | ---- | ---- | ---- |
 | [API Calls](https://attack.mitre.org/datacomponents/DC0112/#API%20Calls) |  X | X |
-| [Application Assets](https://attack.mitre.org/datacomponents/DC0119/#Application%20Assets) |    | X |
-| [Application Log Content](https://attack.mitre.org/datacomponents/DC0038/#Application%20Log%20Content) |  X | X |
 | [Application Permission](https://attack.mitre.org/datacomponents/DC0114/#Application%20Permission) |  X | X |
 | [Application State](https://attack.mitre.org/datacomponents/DC0123/#Application%20State) |  X | X |
 | [Cloud Service Enumeration](https://attack.mitre.org/datacomponents/DC0083/#Cloud%20Service%20Enumeration) |  X | X |
@@ -129,10 +127,10 @@ At this moment we do not have any DeTT&CT data sources for Mobile. If there is a
 | [File Access](https://attack.mitre.org/datacomponents/DC0055/#File%20Access) |  X | X |
 | [File Creation](https://attack.mitre.org/datacomponents/DC0039/#File%20Creation) |  X | X |
 | [File Deletion](https://attack.mitre.org/datacomponents/DC0040/#File%20Deletion) |  X |   |
-| [File Metadata](https://attack.mitre.org/datacomponents/DC0059/#File%20Metadata) |  X |   |
+| [File Metadata](https://attack.mitre.org/datacomponents/DC0059/#File%20Metadata) |  X | X |
 | [File Modification](https://attack.mitre.org/datacomponents/DC0061/#File%20Modification) |  X | X |
 | [Host Status](https://attack.mitre.org/datacomponents/DC0018/#Host%20Status) |  X | X |
-| [Module Load](https://attack.mitre.org/datacomponents/DC0016/#Module%20Load) |  X | X |
+| [Module Load](https://attack.mitre.org/datacomponents/DC0016/#Module%20Load) |  X |   |
 | [Network Communication](https://attack.mitre.org/datacomponents/DC0113/#Network%20Communication) |  X | X |
 | [Network Connection Creation](https://attack.mitre.org/datacomponents/DC0082/#Network%20Connection%20Creation) |  X | X |
 | [Network Traffic Content](https://attack.mitre.org/datacomponents/DC0085/#Network%20Traffic%20Content) |  X | X |
@@ -141,6 +139,7 @@ At this moment we do not have any DeTT&CT data sources for Mobile. If there is a
 | [Permissions Request](https://attack.mitre.org/datacomponents/DC0116/#Permissions%20Request) |  X | X |
 | [Process Access](https://attack.mitre.org/datacomponents/DC0035/#Process%20Access) |  X | X |
 | [Process Creation](https://attack.mitre.org/datacomponents/DC0032/#Process%20Creation) |  X | X |
+| [Process Metadata](https://attack.mitre.org/datacomponents/DC0034/#Process%20Metadata) |  X |   |
 | [Protected Configuration](https://attack.mitre.org/datacomponents/DC0115/#Protected%20Configuration) |  X | X |
 | [Scheduled Job Creation](https://attack.mitre.org/datacomponents/DC0001/#Scheduled%20Job%20Creation) |  X | X |
 | [System Notifications](https://attack.mitre.org/datacomponents/DC0117/#System%20Notifications) |  X | X |
